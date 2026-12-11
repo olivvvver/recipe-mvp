@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "ba7aa1ee-5320-5e71-a4e1-d25765f87a18",
+    "name": "吐司",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "片",
+    "is_staple": false
+  },
+  {
+    "id": "52b5a642-ec74-50f0-8899-548ed50fa149",
+    "name": "大米",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": false
+  },
+  {
+    "id": "075cb83e-1b43-58a4-ae91-976778c463a6",
+    "name": "小米椒",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "颗",
+    "is_staple": false
+  },
+  {
+    "id": "166973a1-6c0c-5a24-92fa-1efbd2a510de",
+    "name": "小米辣",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "根",
+    "is_staple": false
+  },
+  {
+    "id": "90a939fb-d74b-50a7-b126-7b9dfab5f246",
+    "name": "燕麦",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "fd7963c4-3c54-5b0c-89d1-49f5aa4ab603",
+    "name": "玉米",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "89aec462-166d-540b-9dbb-481f18a6c95d",
+    "name": "米饭",
+    "category": "主食",
+    "aliases": [
+      "白米饭",
+      "剩米饭"
+    ],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "b7a0edff-d950-59da-bce1-0e1e5b68534e",
+    "name": "红薯粉丝",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "7c0f135a-8406-5084-b264-b8a5582c3351",
+    "name": "面条",
+    "category": "主食",
+    "aliases": [
+      "挂面",
+      "面"
+    ],
+    "default_unit": "把",
+    "is_staple": false
+  },
+  {
+    "id": "a4b7842a-2b7d-5d5e-8ae1-9bfd5b8b3a4e",
+    "name": "面粉",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "克",
+    "is_staple": false
+  },
+  {
+    "id": "8811fa06-67d0-5bdb-9a5b-0a242b1ab950",
+    "name": "黑椒粉",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "cebc3fd7-a90b-5115-96c2-2a9d1b06110b",
+    "name": "🍚 燕麦",
+    "category": "主食",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "d2af0732-8ae2-5f09-a01d-e9c92ffbddee",
+    "name": "per",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "b32d72c2-f9ba-535a-b2a9-f8af74b088b1",
+    "name": "可乐",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": false
+  },
+  {
+    "id": "443b07a6-0624-5a63-b887-c2436c5e0a4f",
+    "name": "啤酒",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "be626323-5b5e-5897-aa87-55a04103f21b",
+    "name": "洋葱 一头",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "b16f5fd8-00d8-546e-87c1-a6b0f8962a90",
+    "name": "火腿肠",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "397e138e-5677-5205-8564-bd806d2cef6f",
+    "name": "熟花生",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "5d3eb815-3cd8-50e2-89be-96938410712d",
+    "name": "生花生",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "e37a1b73-c03c-5b07-8c11-9518236a328d",
+    "name": "肋排",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "61c117d0-041c-5a0e-b08c-f020040454d4",
+    "name": "芝麻",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "023afa10-bd18-57e5-bc2b-244fb8724d2e",
+    "name": "芥末",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "6078508d-4736-506b-b0ca-51f19d9f6c06",
+    "name": "花生碎",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "f51f510f-b52d-5960-a2ba-8e3c84b268bf",
+    "name": "葱油酱汁",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": false
+  },
+  {
+    "id": "5e9800eb-c8f8-51f0-915c-1411e11baba3",
+    "name": "蒜蓉酱",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "ff3923cb-6efc-5af5-9dee-2af9eaced62e",
+    "name": "蜂蜜",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": false
+  },
+  {
+    "id": "338a11e5-aed5-5335-ba3c-ba1b978e6f69",
+    "name": "雪碧",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "瓶",
+    "is_staple": false
+  },
+  {
+    "id": "696ba1b7-1bd1-5598-8436-5a917bd99da5",
+    "name": "韩式辣酱",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": false
+  },
+  {
+    "id": "462ce836-15f1-5bf2-a89a-26bcde7bc1f4",
+    "name": "饮用水",
+    "category": "其他",
+    "aliases": [],
+    "default_unit": "升",
+    "is_staple": false
+  },
+  {
+    "id": "c4426755-48dc-5cbb-bd9e-03393f712d92",
+    "name": "活虾",
+    "category": "水产",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "be178f50-f862-5e8f-b92c-ec1813348ece",
+    "name": "海虾",
+    "category": "水产",
+    "aliases": [],
+    "default_unit": "只",
+    "is_staple": false
+  },
+  {
+    "id": "53f3ccdb-cb86-57d9-9639-5fd7573ffa50",
+    "name": "虾",
+    "category": "水产",
+    "aliases": [],
+    "default_unit": "只",
+    "is_staple": false
+  },
+  {
+    "id": "be79c632-85f2-5038-a0e3-0a0212b7856d",
+    "name": "虾仁",
+    "category": "水产",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "7d842759-10c1-5dfe-b3a3-415f51f774d0",
+    "name": "鲈鱼",
+    "category": "水产",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "f3bb1117-731e-5538-93fc-421b0d00c66d",
+    "name": "五花肉",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "f33b360d-1376-5076-b05d-1146b197c7d3",
+    "name": "午餐肉",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "1c346abc-3365-5a3e-bf5c-9ab450590b43",
+    "name": "卤肉",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "2b53eb67-a02c-52e1-a50c-ee7aa3fbee03",
+    "name": "培根",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "片",
+    "is_staple": false
+  },
+  {
+    "id": "f4d859af-9b2f-5a1b-8fc4-bc8bd99d1b01",
+    "name": "排骨",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "c5d76c3f-a8f6-5639-9249-62b658491fa5",
+    "name": "火腿",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "d4bcffd4-9b66-5e32-94b3-ef0d50040e6d",
+    "name": "火锅牛肉卷",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "卷",
+    "is_staple": false
+  },
+  {
+    "id": "700ed6e5-c4bd-5d27-8d8a-507ace4890e3",
+    "name": "牛肉",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "bda0217e-3eaf-5294-912f-ef16f26449ce",
+    "name": "牛腩",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "ceb2f69d-b9d5-539b-9a43-6346b6f63385",
+    "name": "猪肉末",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "d412fa51-7eae-569e-81d6-4e7bc27c1929",
+    "name": "瘦肉",
+    "category": "肉禽",
+    "aliases": [
+      "猪瘦肉"
+    ],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "8f8e55ca-560f-55d2-8d6d-874569ea08d6",
+    "name": "肉",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "83c5a8fe-f0bf-55c5-8d7f-c33263ebbe34",
+    "name": "肉丁",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "8c7e20a9-7474-5e12-b81d-10b241705120",
+    "name": "肉末",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "c5070187-1eda-581c-a02d-71977455bb03",
+    "name": "腊肠",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "51c0bed0-c9ae-5615-903e-07d223413853",
+    "name": "里脊肉",
+    "category": "肉禽",
+    "aliases": [
+      "里脊"
+    ],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "4113b789-e6c2-56e0-89d9-23d7997cf34d",
+    "name": "鸡翅",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "只",
+    "is_staple": false
+  },
+  {
+    "id": "05ec4c97-96d0-557a-be37-2b085d7f75c6",
+    "name": "鸡胸肉",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "ec1df747-d40b-5861-8918-a231264ed24d",
+    "name": "鸡腿",
+    "category": "肉禽",
+    "aliases": [],
+    "default_unit": "支",
+    "is_staple": false
+  },
+  {
+    "id": "04d077ff-b741-5d2f-ba91-697fdecdf512",
+    "name": "包菜",
+    "category": "蔬菜",
+    "aliases": [
+      "卷心菜",
+      "圆白菜"
+    ],
+    "default_unit": "颗",
+    "is_staple": false
+  },
+  {
+    "id": "28b84f78-6ce4-5177-b89a-da58df989681",
+    "name": "土豆",
+    "category": "蔬菜",
+    "aliases": [
+      "马铃薯"
+    ],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "f8425022-50c8-5557-b4d0-7380a38b4e65",
+    "name": "干紫菜",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "1fc23526-21dc-5c20-8fb1-cc5b9627456a",
+    "name": "朝天椒",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "条",
+    "is_staple": false
+  },
+  {
+    "id": "8b5cc189-8c5e-5278-ac71-68e09e655ca2",
+    "name": "木耳",
+    "category": "蔬菜",
+    "aliases": [
+      "黑木耳"
+    ],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "5b203dbd-8221-56f1-9afb-575dd753de52",
+    "name": "洋葱",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "31632ac3-9576-58d5-8d17-08b91e1fda4f",
+    "name": "生菜",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "棵",
+    "is_staple": false
+  },
+  {
+    "id": "9f7dc251-1eb6-58a5-88df-ea8448518a5a",
+    "name": "番茄",
+    "category": "蔬菜",
+    "aliases": [
+      "西红柿",
+      "洋柿子"
+    ],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "a69fa3cc-c31d-502f-b6df-725f15f25d54",
+    "name": "紫菜",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "f5bacc77-48be-5be7-b42c-5d4babef10bc",
+    "name": "红椒",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "15a02474-869c-5373-a195-65c070a5a88f",
+    "name": "胡萝卜",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "05cd9e62-3509-5619-8c55-9da7f673a354",
+    "name": "花菜",
+    "category": "蔬菜",
+    "aliases": [
+      "菜花"
+    ],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "9ea16bf7-d59f-522f-ae80-2f0232636ae9",
+    "name": "茄子",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "e6a04d0c-6b65-50ce-bbba-ffabee5533c9",
+    "name": "莴笋",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "1d4fc320-6a84-58b8-bccb-bc5ab6ecaff8",
+    "name": "菠菜",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "b2a1721c-ffe2-52fd-955e-83c2a0902420",
+    "name": "蒜苗",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "根",
+    "is_staple": false
+  },
+  {
+    "id": "e10665f3-4c09-5ec3-9313-68065c4fa30b",
+    "name": "蘑菇",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "cc23d97f-707a-5cc9-a16f-b5a964658f92",
+    "name": "西兰花",
+    "category": "蔬菜",
+    "aliases": [
+      "绿花菜"
+    ],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "27847257-1d6b-5f01-9ebf-300fe4ee313b",
+    "name": "西葫芦",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "e5cc1e2f-7189-527b-8e64-8892b57e7615",
+    "name": "豆皮",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "2f863134-1bdd-5e86-a17e-9b11d4da9b19",
+    "name": "豆腐",
+    "category": "蔬菜",
+    "aliases": [
+      "嫩豆腐",
+      "老豆腐"
+    ],
+    "default_unit": "盒",
+    "is_staple": false
+  },
+  {
+    "id": "b80cacbc-1d90-564a-ad8e-9fcb29f12866",
+    "name": "豆芽",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "把",
+    "is_staple": false
+  },
+  {
+    "id": "78a35d6b-f8bc-5815-b569-35974a296fd9",
+    "name": "豆豉",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "c0869140-fee9-542a-af37-aac87003afa6",
+    "name": "辣椒",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "根",
+    "is_staple": false
+  },
+  {
+    "id": "d703c595-7081-5284-b0cf-d7c8ef64efd9",
+    "name": "青椒",
+    "category": "蔬菜",
+    "aliases": [
+      "尖椒"
+    ],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "c50ffbf5-a08e-56b8-a466-7496dbded37c",
+    "name": "青红椒",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "1aa7498c-43bd-5239-bb1c-f9193f6138e4",
+    "name": "青红椒*注",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": false
+  },
+  {
+    "id": "35542368-8cb2-54b7-aab1-6337dbec4c19",
+    "name": "青豆",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "f9a8f75b-8540-5217-8533-f7901f153c65",
+    "name": "青辣椒",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "04e963fa-b575-5d85-b82a-44e4ad63998e",
+    "name": "韭菜",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "82fd2a73-9da4-5a86-bd0d-037a8c4446a5",
+    "name": "香干",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "38767ee1-e559-5295-a520-a58d3298acf1",
+    "name": "香菇",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "朵",
+    "is_staple": false
+  },
+  {
+    "id": "feafea67-b933-5ac0-8cea-1680887bddfd",
+    "name": "香菜",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "株",
+    "is_staple": false
+  },
+  {
+    "id": "782648bd-7daf-5df0-8075-69b264d55f3e",
+    "name": "黄瓜",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "克",
+    "is_staple": false
+  },
+  {
+    "id": "c1459afd-afdc-535e-8a1b-4758549e4d84",
+    "name": "黑椒碎",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "a7aee8b7-640a-5667-a57d-5780c04d9394",
+    "name": "黑胡椒",
+    "category": "蔬菜",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "40691bce-fe83-5ec8-88fb-3f9e57abc1be",
+    "name": "咸鸭蛋",
+    "category": "蛋奶",
+    "aliases": [],
+    "default_unit": "枚",
+    "is_staple": false
+  },
+  {
+    "id": "a6688072-ae66-5c91-a152-1af58accdeae",
+    "name": "牛奶",
+    "category": "蛋奶",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": false
+  },
+  {
+    "id": "21439e3f-7883-5e3d-9097-cab179e50120",
+    "name": "皮蛋",
+    "category": "蛋奶",
+    "aliases": [
+      "松花蛋"
+    ],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "899b669d-92a7-52c8-a4d1-cd5ea85de678",
+    "name": "蛋清",
+    "category": "蛋奶",
+    "aliases": [],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "83a7e42f-30db-549b-b2a9-72d4776e5562",
+    "name": "蛋黄酱",
+    "category": "蛋奶",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": false
+  },
+  {
+    "id": "496ff858-e225-577f-98c0-563d2492b391",
+    "name": "鸡蛋",
+    "category": "蛋奶",
+    "aliases": [
+      "鸡子"
+    ],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "703ee741-2bc0-5b64-8326-4dc7eb5692e7",
+    "name": "鹌鹑蛋",
+    "category": "蛋奶",
+    "aliases": [],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "c776e516-bb1c-5b7b-920f-56a9a7883ed4",
+    "name": "🍳 鸡蛋",
+    "category": "蛋奶",
+    "aliases": [],
+    "default_unit": "个",
+    "is_staple": false
+  },
+  {
+    "id": "35e4dbce-e8fd-5e42-8ec8-f7cefe20161e",
+    "name": "🥛 牛奶",
+    "category": "蛋奶",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": false
+  },
+  {
+    "id": "a3d86328-7783-5a7f-a5c4-cde2b03bd37e",
+    "name": "五香粉",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "f963ebb2-4e38-5628-9c8a-53e9371e67f1",
+    "name": "八角",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "6f968ac9-3f43-5600-badf-cb4ecfa2265d",
+    "name": "冰糖",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "克",
+    "is_staple": true
+  },
+  {
+    "id": "037025db-5fab-5078-ba46-5b665cf44a11",
+    "name": "味精",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "5505660b-c254-5206-92f4-c699d83da03a",
+    "name": "奶油",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "9c4fda6d-c091-5879-995f-aac825a934a3",
+    "name": "姜",
+    "category": "调料",
+    "aliases": [
+      "生姜",
+      "姜片",
+      "姜末"
+    ],
+    "default_unit": "片",
+    "is_staple": true
+  },
+  {
+    "id": "c02bdd83-6875-541c-af65-721722eacf28",
+    "name": "干辣椒",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "个",
+    "is_staple": true
+  },
+  {
+    "id": "96d9fd6f-70aa-5153-a590-f170317b0e03",
+    "name": "料酒",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "98b3a03f-1bbd-5548-90f3-56c12dd6ebfc",
+    "name": "桂皮",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "ba179356-6338-5616-b959-42958dcb0a80",
+    "name": "植物油",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "5654d88e-b9ab-54e9-bb7a-a702ffb01bf5",
+    "name": "水",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "18a34f04-ae34-52a9-9376-8721656683f1",
+    "name": "油泼辣子",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "0bda260e-50b1-5688-aa09-54a7499bc8f0",
+    "name": "淀粉",
+    "category": "调料",
+    "aliases": [
+      "生粉"
+    ],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "00c254f2-4088-5ffc-8d9a-e8a6e699ba41",
+    "name": "甜面酱",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "76f4324e-febb-5aae-aec6-0223c5b8732c",
+    "name": "生抽",
+    "category": "调料",
+    "aliases": [
+      "酱油"
+    ],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "cd4ce3d7-771b-5b6d-a0d8-79eb4fe3ad99",
+    "name": "番茄酱",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "577c7f62-b45c-552b-9e28-9585e9a45910",
+    "name": "白胡椒粉",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "3eb90b1a-5f89-5996-a553-89f50a61f9ad",
+    "name": "盐",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "67fea104-ccd2-5cb0-98ff-a14425498eaa",
+    "name": "糖",
+    "category": "调料",
+    "aliases": [
+      "白糖",
+      "砂糖"
+    ],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "f2f9f8b9-3fd8-592a-a717-ea679649b125",
+    "name": "老抽",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "d1f7191c-04ba-519f-ae86-93efa0d75e01",
+    "name": "胡椒粉",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "dedfcb76-9a53-55ee-b3a7-cade2db658d8",
+    "name": "芝麻油",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "b1b58df3-5320-547b-8227-4a0de1ebfc86",
+    "name": "花椒",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "43b7c297-ae4b-5c2d-9404-a777162247fd",
+    "name": "葱",
+    "category": "调料",
+    "aliases": [
+      "小葱",
+      "香葱",
+      "大葱",
+      "葱花"
+    ],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "974a56d7-b6bf-5c01-b4a6-27b8c39d543c",
+    "name": "蒜",
+    "category": "调料",
+    "aliases": [
+      "大蒜",
+      "蒜瓣",
+      "蒜末",
+      "蒜蓉"
+    ],
+    "default_unit": "瓣",
+    "is_staple": true
+  },
+  {
+    "id": "99a3810f-01c0-5989-8715-1b266c108d10",
+    "name": "蒜蓉辣酱",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "b4a26ddf-3d91-56c4-a154-0f12dbd55d27",
+    "name": "蒸鱼豉油",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "4227e53c-99a2-5aa0-ba5e-418164861692",
+    "name": "蚝油",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "82626c72-cea3-5795-9cee-2201fd4fd402",
+    "name": "豆瓣酱",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "26984a9d-0498-5afc-8e3a-56d8365816ac",
+    "name": "辣椒油",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "1c9938fd-1d0c-5fcd-85fa-cb443731b552",
+    "name": "郫县豆瓣酱",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "f4178852-5ad8-5882-8ef2-322e77a97715",
+    "name": "醋",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "d1eb3e5a-96da-559c-81cb-5a062ce1a750",
+    "name": "陈醋",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "6e4a0d5f-448a-59b7-a213-09264cb11e53",
+    "name": "食用油",
+    "category": "调料",
+    "aliases": [
+      "油"
+    ],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "3519b3cb-05bd-5e22-8d9f-9389e3e1aedc",
+    "name": "香叶",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "片",
+    "is_staple": true
+  },
+  {
+    "id": "3773dfac-d9fa-5fc6-9b99-42bf4457f4ba",
+    "name": "香油",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "a0bc3606-c5df-58bc-b557-3430d8fc8a67",
+    "name": "香辣酱",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": true
+  },
+  {
+    "id": "e96a9c51-8cab-5114-848c-692bedfdfa31",
+    "name": "香醋",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "ml",
+    "is_staple": true
+  },
+  {
+    "id": "7387c477-eb36-52d3-b63d-e490b3e5a750",
+    "name": "鸡精",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "d6b1b59a-a9a5-55be-a0da-b8067109cc76",
+    "name": "黄油",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "克",
+    "is_staple": true
+  },
+  {
+    "id": "ea0c1dd1-2a1c-5985-8a39-77e10703bf7b",
+    "name": "黄豆酱",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  },
+  {
+    "id": "6a81d23d-9790-5167-bae2-97ecf92bab04",
+    "name": "黄酒",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": null,
+    "is_staple": true
+  },
+  {
+    "id": "0d0322e5-40e2-5b2e-b17b-755d6333c1e6",
+    "name": "黑胡椒粉",
+    "category": "调料",
+    "aliases": [],
+    "default_unit": "g",
+    "is_staple": true
+  }
+]

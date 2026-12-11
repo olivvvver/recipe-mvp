@@ -1,0 +1,202 @@
+[
+  {
+    "path": "dishes/vegetable_dish/西红柿炒鸡蛋.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/酸辣土豆丝.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/地三鲜/地三鲜.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/手撕包菜/手撕包菜.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/干锅花菜/干锅花菜.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/蒜蓉西兰花.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/蚝油生菜.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/凉拌黄瓜.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/凉拌木耳/凉拌木耳.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/皮蛋豆腐.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/红烧茄子.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/虎皮青椒/虎皮青椒.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/韭菜炒蛋/韭菜炒蛋.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/vegetable_dish/糖拌西红柿/糖拌西红柿.md",
+    "category": "素菜"
+  },
+  {
+    "path": "dishes/meat_dish/可乐鸡翅.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/鱼香肉丝.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/回锅肉/回锅肉.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/辣椒炒肉.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/小炒肉.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/土豆炖排骨/土豆炖排骨.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/糖醋排骨/糖醋排骨.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/红烧肉/简易红烧肉.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/黄焖鸡.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/西红柿牛腩/西红柿牛腩.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/蚂蚁上树.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/meat_dish/香干肉丝.md",
+    "category": "荤菜"
+  },
+  {
+    "path": "dishes/staple/蛋炒饭.md",
+    "category": "主食"
+  },
+  {
+    "path": "dishes/staple/扬州炒饭/扬州炒饭.md",
+    "category": "主食"
+  },
+  {
+    "path": "dishes/staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面.md",
+    "category": "主食"
+  },
+  {
+    "path": "dishes/staple/葱油拌面.md",
+    "category": "主食"
+  },
+  {
+    "path": "dishes/staple/炸酱面.md",
+    "category": "主食"
+  },
+  {
+    "path": "dishes/staple/蛋包饭.md",
+    "category": "主食"
+  },
+  {
+    "path": "dishes/staple/韩式拌饭/韩式拌饭.md",
+    "category": "主食"
+  },
+  {
+    "path": "dishes/staple/照烧鸡腿饭.md",
+    "category": "主食"
+  },
+  {
+    "path": "dishes/soup/西红柿鸡蛋汤.md",
+    "category": "汤羹"
+  },
+  {
+    "path": "dishes/soup/紫菜蛋花汤.md",
+    "category": "汤羹"
+  },
+  {
+    "path": "dishes/soup/玉米排骨汤/玉米排骨汤.md",
+    "category": "汤羹"
+  },
+  {
+    "path": "dishes/soup/皮蛋瘦肉粥.md",
+    "category": "汤羹"
+  },
+  {
+    "path": "dishes/soup/番茄牛肉蛋花汤.md",
+    "category": "汤羹"
+  },
+  {
+    "path": "dishes/breakfast/太阳蛋.md",
+    "category": "早餐"
+  },
+  {
+    "path": "dishes/breakfast/美式炒蛋.md",
+    "category": "早餐"
+  },
+  {
+    "path": "dishes/breakfast/牛奶燕麦.md",
+    "category": "早餐"
+  },
+  {
+    "path": "dishes/breakfast/鸡蛋三明治.md",
+    "category": "早餐"
+  },
+  {
+    "path": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md",
+    "category": "水产"
+  },
+  {
+    "path": "dishes/aquatic/白灼虾/白灼虾.md",
+    "category": "水产"
+  },
+  {
+    "path": "dishes/aquatic/蒜蓉虾/蒜蓉虾.md",
+    "category": "水产"
+  }
+]

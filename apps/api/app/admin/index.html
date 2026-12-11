@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>家里有啥 · 管理后台</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <!-- 登录层：输入管理员令牌后才会显示后台 -->
+    <div id="login-view" class="login-view">
+      <form id="login-form" class="login-card">
+        <div class="login-logo">🍳</div>
+        <h1>家里有啥 · 管理后台</h1>
+        <p class="muted">请输入管理员令牌（.env 里的 ADMIN_TOKEN）</p>
+        <input id="token-input" type="password" placeholder="管理员令牌" autocomplete="current-password" />
+        <button type="submit">进入后台</button>
+        <p id="login-error" class="error"></p>
+      </form>
+    </div>
+
+    <!-- 后台主界面 -->
+    <div id="app-view" class="app-view hidden">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">🍳</span>
+          <div>
+            <strong>家里有啥</strong>
+            <small>管理后台</small>
+          </div>
+        </div>
+        <nav id="nav" class="nav">
+          <button class="nav-item active" data-tab="overview">概览</button>
+          <button class="nav-item" data-tab="users">用户</button>
+          <button class="nav-item" data-tab="recipes">菜谱</button>
+          <button class="nav-item" data-tab="reviews">审核</button>
+          <button class="nav-item" data-tab="settings">功能开关</button>
+        </nav>
+        <button id="logout-btn" class="logout">退出登录</button>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <h1 id="page-title">概览</h1>
+          <span id="token-status" class="token-status">已登录</span>
+        </header>
+
+        <!-- 概览 -->
+        <section id="tab-overview" class="tab">
+          <div id="stats-grid" class="stats-grid"></div>
+          <div class="panel">
+            <h2>最近待办</h2>
+            <p class="muted">审核队列、用户状态和功能开关都在左侧菜单里。</p>
+          </div>
+        </section>
+
+        <!-- 用户 -->
+        <section id="tab-users" class="tab hidden">
+          <div class="toolbar">
+            <input id="user-search" placeholder="搜昵称 / 邮箱 / 手机号" />
+            <button id="user-refresh" class="secondary">刷新</button>
+          </div>
+          <div class="panel table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>用户</th>
+                  <th>注册时间</th>
+                  <th>最近登录</th>
+                  <th>家庭</th>
+                  <th>收藏</th>
+                  <th>状态</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody id="user-rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 菜谱 -->
+        <section id="tab-recipes" class="tab hidden">
+          <div class="toolbar">
+            <input id="recipe-search" placeholder="搜菜名 / 简介" />
+            <button id="recipe-refresh" class="secondary">刷新</button>
+            <button id="new-recipe-btn">＋ 新增菜谱</button>
+          </div>
+
+          <form id="recipe-form" class="panel recipe-form hidden">
+            <h2>新增菜谱</h2>
+            <div class="form-grid">
+              <label>标题<input name="title" required placeholder="如：番茄炒蛋" /></label>
+              <label>分类
+                <select name="category">
+                  <option>素菜</option><option>荤菜</option><option>主食</option>
+                  <option>汤羹</option><option>早餐</option><option>水产</option><option>其他</option>
+                </select>
+              </label>
+              <label>难度
+                <select name="difficulty">
+                  <option>简单</option><option selected>中等</option><option>困难</option>
+                </select>
+              </label>
+              <label>准备时间（分钟）<input name="prep_min" type="number" value="5" min="0" /></label>
+              <label>烹饪时间（分钟）<input name="cook_min" type="number" value="15" min="0" /></label>
+              <label>份数<input name="servings" type="number" value="1" min="0.5" step="0.5" /></label>
+              <label>热量（大卡/份）<input name="calories" type="number" min="0" /></label>
+              <label>标签（逗号分隔）<input name="tags" placeholder="快手菜,下饭菜" /></label>
+            </div>
+            <label>简介<textarea name="description" rows="2" placeholder="一句话描述这道菜"></textarea></label>
+            <label>食材（每行：名称,数量,单位,角色）<textarea name="ingredients" rows="5" placeholder="番茄,2,个,主料&#10;鸡蛋,3,个,主料&#10;盐,2,g,调料"></textarea></label>
+            <label>步骤（每行一步）<textarea name="steps" rows="5" placeholder="番茄切块&#10;鸡蛋打散&#10;热锅炒蛋，再下番茄"></textarea></label>
+            <label class="checkbox"><input name="publish" type="checkbox" checked /> 保存后直接发布（取消则进入待审核）</label>
+            <div class="form-actions">
+              <button type="button" id="cancel-recipe" class="secondary">取消</button>
+              <button type="submit">保存菜谱</button>
+            </div>
+          </form>
+
+          <div class="panel table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>菜名</th>
+                  <th>分类</th>
+                  <th>状态</th>
+                  <th>审核</th>
+                  <th>食材/步骤</th>
+                  <th>收藏</th>
+                  <th>创建时间</th>
+                </tr>
+              </thead>
+              <tbody id="recipe-rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 审核 -->
+        <section id="tab-reviews" class="tab hidden">
+          <div class="toolbar">
+            <p class="muted">待审核的菜谱会出现在这里，通过后进入菜单广场。</p>
+            <button id="review-refresh" class="secondary">刷新</button>
+          </div>
+          <div id="review-list" class="review-list"></div>
+        </section>
+
+        <!-- 功能开关 -->
+        <section id="tab-settings" class="tab hidden">
+          <div class="panel settings-panel">
+            <h2>功能开关</h2>
+            <p class="muted">修改后立即生效，不需要重启后端。</p>
+            <label class="switch-row">
+              <span><strong>菜单广场</strong><small>关闭后 /feed/recipes 返回 404</small></span>
+              <input id="flag-plaza" type="checkbox" />
+            </label>
+            <label class="switch-row">
+              <span><strong>广告位</strong><small>控制前端是否展示广告占位</small></span>
+              <input id="flag-ads" type="checkbox" />
+            </label>
+            <label class="switch-row">
+              <span><strong>用户投稿</strong><small>主体升级、审核流程上线后再打开</small></span>
+              <input id="flag-ugc" type="checkbox" />
+            </label>
+            <button id="save-settings">保存开关</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="admin.js"></script>
+  </body>
+</html>

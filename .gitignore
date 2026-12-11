@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / uni-app
+node_modules/
+dist/
+unpackage/
+.npm/
+
+# Local data / secrets
+apps/api/data/dev.db
+apps/api/data/*.db
+apps/api/.env
+apps/mobile/.env
+.cache/
+data/raw/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

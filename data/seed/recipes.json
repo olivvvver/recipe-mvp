@@ -1,0 +1,5977 @@
+[
+  {
+    "id": "08900a1f-3603-5b6b-a64e-d21acda7219d",
+    "title": "西红柿炒鸡蛋",
+    "description": "一道酸甜开胃的家常菜肴，嫩滑的鸡蛋裹着软烂多汁的西红柿，是中国家庭餐桌上的经典味道。鸡蛋提供优质蛋白质，西红柿富含维生素 C 和番茄红素，营养均衡好吸收。步骤简单，原材料易得，特别适合厨房新手入门，从头备菜到盛盘出锅大约只需 15 分钟。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 252,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "番茄",
+        "raw_name": "西红柿",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 1.5,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 1.5,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "糖",
+        "raw_name": "糖",
+        "amount": 0.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱花",
+        "amount": 0.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 4.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      }
+    ],
+    "steps": [
+      "西红柿洗净",
+      "可选：去掉西红柿的外表皮（提示：开水烫表皮，然后将西红柿放入冷水，剥去外皮）",
+      "西红柿去蒂，切成边长不超过 4cm 的小块，即为 西红柿块",
+      "将鸡蛋打入碗中，加入 1g * 份数 的盐，搅匀，即为 鸡蛋液（提示：可以考虑向鸡蛋中加入 1ml 醋，这可以去除腥味，令鸡蛋更蓬松）",
+      "热锅，加入食用油",
+      "油热后，倒入 鸡蛋液。翻炒至鸡蛋结为固体且颜色微微发黄，即为 半熟鸡蛋",
+      "关火。将 半熟鸡蛋 盛盘，重新开火（提示：注意：不要洗锅）",
+      "加入 西红柿块，锅铲拍打并翻炒 20 秒，或至西红柿软烂",
+      "向锅中加入 半熟鸡蛋，翻炒均匀（提示：可以考虑加入 10ml 番茄酱和 50ml 清水，增加汤汁）（提示：可以额外加入一些其它熟肉和材料）",
+      "加入剩余的盐、糖（可选，如果倾向于甜味版本）、葱花（可选），翻炒均匀",
+      "关火，盛盘"
+    ]
+  },
+  {
+    "id": "1d146347-e884-5f51-b2fd-94d2a7ab1d2a",
+    "title": "酸辣土豆丝",
+    "description": "酸辣开胃的经典家常菜，口感脆爽，色泽鲜亮，属于大众喜爱的快手小炒。土豆提供碳水化合物和钾元素，辣椒富含维生素 C，有助于增进食欲。操作步骤简单明了，对新手十分友好，从备料到出锅大约只需 20 分钟。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 374,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E9%85%B8%E8%BE%A3%E5%9C%9F%E8%B1%86%E4%B8%9D.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "土豆",
+        "raw_name": "土豆",
+        "amount": 240.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "红椒",
+        "raw_name": "红椒",
+        "amount": 0.5,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "青椒",
+        "raw_name": "青椒",
+        "amount": 0.5,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "干辣椒",
+        "raw_name": "干辣椒",
+        "amount": 3.0,
+        "unit": "个",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": 1.0,
+        "unit": "根",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 4.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "陈醋",
+        "raw_name": "陈醋",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      }
+    ],
+    "steps": [
+      "土豆去皮、切丝（或用刨丝器）。",
+      "切好的土豆丝用清水清洗，去除多余的淀粉，然后对土豆丝焯水 10 秒。沥干，备用。",
+      "葱切成葱花；大蒜拍碎切成蒜末（分为两等份备用）；干辣椒切小段；青红椒切丝。",
+      "热锅，小火热油，下入一半的葱花（葱白部分）、一半的蒜末和干辣椒爆香。",
+      "加入青红椒翻炒几下，加入土豆丝翻炒至变色。",
+      "加 5ml 生抽，10ml 陈醋，倒入剩下的一半蒜末和 2g 盐快速翻炒均匀。",
+      "出锅前撒上剩余的葱花，翻匀即可装盘。"
+    ]
+  },
+  {
+    "id": "e8df7617-d4ef-51cb-8a1d-3dd22ba33595",
+    "title": "地三鲜",
+    "description": "![地三鲜成品](./地三鲜.jpg) 地三鲜是东北经典家常菜，茄子软糯、土豆绵香、尖椒清脆，酱香咸鲜十分下饭。食材搭配可提供丰富的维生素与膳食纤维，土豆还带来满足的碳水能量。这道菜需要油炸和快速翻炒，有一定技巧要求，新手需稍加练习，制作全程约需 40 分钟。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 35,
+    "total_min": 40,
+    "servings": 1,
+    "calories": 264,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E5%9C%B0%E4%B8%89%E9%B2%9C/%E5%9C%B0%E4%B8%89%E9%B2%9C.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "土豆",
+        "raw_name": "土豆",
+        "amount": 150.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "茄子",
+        "raw_name": "茄子",
+        "amount": 200.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "青椒",
+        "raw_name": "尖椒",
+        "amount": 3.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "淀粉",
+        "raw_name": "淀粉",
+        "amount": 8.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "糖",
+        "raw_name": "糖",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "豆瓣酱",
+        "raw_name": "豆瓣酱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 9
+      }
+    ],
+    "steps": [
+      "土豆、茄子、尖椒洗净。",
+      "土豆去皮。",
+      "茄子、土豆均切成 15g 的不规则的小块。",
+      "尖椒用手顺着纹路撕即可，撕成比土豆、茄子略大 25%的块。",
+      "尽可能除去青椒表面的水分，避免后续炸的时候炸水。考虑使用厨房纸或风干半小时。",
+      "葱切 0.5cm 小段，共取 5g。蒜剁碎成蒜蓉取 15g，分成两份，各 7.5g。姜切沫取 5g。",
+      "拿一个空碗，放入生抽 10ml、糖 10g、淀粉 8g，加入 80ml 清水，彻底搅拌均匀，作为调料碗，备用。",
+      "热锅，加入 150ml 油。",
+      "加入土豆，煎炸大约 3-4 分钟，以显示金黄色、筷子能轻松扎透为准。",
+      "捞出土豆，留下油。",
+      "加入茄子，煎炸大约 2-3 分钟，待其到大约 7 分熟，以茄子变软、边缘微焦且吐出多余油脂为准。",
+      "捞出茄子，留下油。（也可能没有残余的油了）",
+      "如果锅内已经没有流动的油，可以考虑补充 15ml 油。",
+      "加入尖椒块，煎炸大约 15 秒，边缘稍微起虎皮后，立刻捞出。倒出锅里的油。",
+      "重新热锅，重新加入 15ml 新底油。",
+      "放入葱 5g，姜 5g，蒜 7.5g。中小火爆香。",
+      "放入豆瓣酱 15ml。转小火，炒出红油和酱香味。",
+      "倒入调料碗。立刻转大火，高速搅拌避免糊锅！大约 10 秒后汤汁就会开始冒泡并变得黏稠。",
+      "立刻放入之前准备好的全部土豆、茄子和尖椒。",
+      "翻炒 20 秒，让浓稠的酱汁均匀挂在食材上。",
+      "关火，撒入 7.5g 蒜。翻拌均匀，盛盘。"
+    ]
+  },
+  {
+    "id": "bd3834a2-ce98-5315-bd48-08acd73a2847",
+    "title": "手撕包菜",
+    "description": "手撕包菜是一道酸辣脆爽的经典湘菜，成菜包菜脆嫩入味，五花肉干香不腻，开胃下饭。包菜富含维生素 C 和膳食纤维，搭配五花肉能提供蛋白质和能量。制作时需要掌握大火快炒的火候，对新手稍有挑战，但按步骤操作也能成功。从备料到出锅大约 20 分钟。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 1663,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "五花肉",
+        "raw_name": "五花肉",
+        "amount": 200.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "包菜",
+        "raw_name": "包菜",
+        "amount": 1.0,
+        "unit": "颗",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "小米辣",
+        "raw_name": "小米辣",
+        "amount": 2.0,
+        "unit": "根",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "蒜苗",
+        "raw_name": "蒜苗",
+        "amount": 0.5,
+        "unit": "根",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜",
+        "amount": 2.0,
+        "unit": "片",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜头",
+        "amount": 2.0,
+        "unit": "粒",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 60.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "香醋",
+        "raw_name": "香醋",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "鸡精",
+        "raw_name": "鸡精",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 11
+      }
+    ],
+    "steps": [
+      "包菜对半切开，去掉中间白色部分【参见图一】",
+      "手撕包菜，碗中放入 2 g 盐，清洗包菜并沥干备用【参见图二】",
+      "姜片、蒜头、小米辣、蒜苗处理后备用【参见图三】",
+      "五花肉切片，清水清洗后备用",
+      "锅中加入 30 ml 食用油，倒入包菜翻炒，大火翻炒 1 分钟 后，加入 3 g 盐 ，继续翻炒 2 分钟 后取出备用",
+      "锅中加入 30 ml 食用油，倒入五花肉，大火翻炒 1 分钟",
+      "倒入姜片等材料，翻炒 1 分钟",
+      "倒入包菜翻炒后，加入 香醋、料酒、鸡精、料酒，大火继续翻炒，2 分钟 后出锅 ![手撕包菜-预览图-1](./1.jpeg) ![手撕包菜-预览图-2](./2.jpeg) ![手撕包菜-预览图-3](./3.jpeg) ![手撕包菜-预览图-4](./4.jpeg)"
+    ]
+  },
+  {
+    "id": "9ad1cb88-3a82-5730-93ac-f2b2ce66c13a",
+    "title": "干锅花菜",
+    "description": "![干锅花菜成品](./干锅花菜.jpg) 干锅花菜是一道湘味家常菜，口感脆嫩干香，五花肉焦香四溢，带着微微辣意。花菜富含维生素 C 和膳食纤维，搭配五花肉补充蛋白质与能量。制作难度适中，只需注意焯水后充分沥干并把五花肉煸出油脂，适合有一定基础的烹饪新手。从准备到出锅大约需要 40 分钟。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 35,
+    "total_min": 40,
+    "servings": 1,
+    "calories": 759,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "五花肉",
+        "raw_name": "五花肉",
+        "amount": 100.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "花菜",
+        "raw_name": "花菜",
+        "amount": 400.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "辣椒",
+        "raw_name": "辣椒",
+        "amount": 1.0,
+        "unit": "根",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜瓣",
+        "amount": 3.0,
+        "unit": "个",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "食用油",
+        "raw_name": "油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      }
+    ],
+    "steps": [
+      "花菜朵朝下，没入淡盐水中浸泡 20 分钟。然后洗净用小刀拆成小朵",
+      "入开水锅中焯水 1 分钟，捞出立即用冷水冲淋至完全凉透，沥水备用",
+      "五花肉切成薄片，大蒜白色切下用刀背拍扁，小红辣椒切成段",
+      "锅烧热放油，油热下大葱白爆香",
+      "下五花肉片入锅，用中火煸炒至表面全部变色，继续煸炒一会儿，把肥肉部分的油份逼出一部分",
+      "倒入红辣椒段和花菜，翻炒几下",
+      "加入 10 ml 生抽",
+      "再加入 5 g 白糖，转大火不断翻炒 1 分钟",
+      "把大蒜叶部分切成段，放入锅中，翻炒几下后，关火盖上盖子焖 1 分钟即可"
+    ]
+  },
+  {
+    "id": "e1208604-2540-5856-99c2-1b0ad56f1207",
+    "title": "蒜蓉西兰花",
+    "description": "这道家常蔬菜以蒜香浓郁、调味简单见长，西兰花焯水后软嫩或微脆，清淡鲜美。富含维生素 C、膳食纤维和多种抗氧化物质，是营养均衡的快手素菜。制作过程不难，新手也能轻松掌握，从备料到出锅一般约 15 分钟即可完成。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 187,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E8%A5%BF%E5%85%B0%E8%8A%B1.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "西兰花",
+        "raw_name": "西兰花",
+        "amount": 200.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 1
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 3.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      }
+    ],
+    "steps": [
+      "将 西兰花 切成小朵，清洗干净。",
+      "将 大蒜 去皮，切成蒜末，备用。",
+      "锅中加入 1000 ml 饮用水，大火烧开。",
+      "放入 西兰花，保持大火 煮 2-3 分钟，至 西兰花 颜色变翠绿，口感变软。",
+      "将 煮好的 西兰花 捞出，沥干水分，摆入盘中，备用。",
+      "热锅，加入 10 ml 食用油。油温升高后，放入 大蒜末，小火煸炒出香味。",
+      "加入 10 ml 生抽，5 ml 蚝油，2 g 白糖，加入 30 ml 饮用水。",
+      "将锅中汤汁烧开。",
+      "将烧好的蒜蓉汁 均匀淋在盘中的 西兰花 上。"
+    ]
+  },
+  {
+    "id": "91ef99df-b414-5c0e-ab15-ca4b3d786bdf",
+    "title": "蚝油生菜",
+    "description": "蚝油生菜是一道爽口鲜香的家常菜，脆嫩的生菜淋上蒜香蚝油汁，咸中带甜，属于粤菜和川菜馆都很常见的快手素菜。富含维生素和膳食纤维，有助于促进消化。做法对新手非常友好，从洗菜到出锅大约只需 15 分钟即可完成。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 125,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E7%94%9F%E8%8F%9C.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "生菜",
+        "raw_name": "生菜",
+        "amount": 1.0,
+        "unit": "棵",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 6.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 1
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 0.5,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 1.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 4.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 6.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      }
+    ],
+    "steps": [
+      "生菜洗净并去掉烂菜叶。",
+      "热锅，先放 1 L 清水（凉），然后在锅内放入 2 ml - 3 ml 食用油和 0.5 g 盐，等待锅中的水煮沸。",
+      "水沸后，放入生菜，将每一片生菜叶都焯水 10 s。",
+      "捞出生菜，控干水份，摆盘 。",
+      "调汁：将生抽 10 ml 、蚝油 6-8 ml 、盐 0.5 g 、 白糖 1 g 放入碗中调匀，并加入 10-15 ml 清水（凉）搅拌均匀。",
+      "再开火，热锅，放入食用油 5-8 ml，油热放入蒜泥。",
+      "等待有蒜香飘出，倒入调好的汁，煮沸即可，立马关火。",
+      "将锅中的汤汁均匀地浇在生菜上。"
+    ]
+  },
+  {
+    "id": "d7485229-fb00-59f2-beb4-dfe1caa866b2",
+    "title": "凉拌黄瓜",
+    "description": "这是一道清爽开胃的家常凉菜，口感脆嫩，酸香适口。黄瓜富含水分和维生素，有助于清热解暑、美容养颜。做法非常简单，对新手友好，只需拍碎、调味、腌制 15 分钟，全程约 20 分钟即可完成。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "简单",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 107,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E9%BB%84%E7%93%9C.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜",
+      "新手友好"
+    ],
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "raw_name": "黄瓜",
+        "amount": 200.0,
+        "unit": "克",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "生抽",
+        "raw_name": "酱油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 1
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 0.4,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜",
+        "amount": 3.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "醋",
+        "raw_name": "醋",
+        "amount": 7.5,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "香油",
+        "raw_name": "香油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      }
+    ],
+    "steps": [
+      "用菜刀将黄瓜拍扁，再剁成长 3 厘米的碎块",
+      "将碎黄瓜装入碗中",
+      "将蒜拍碎切成碎末",
+      "将碗中放入 5 克白糖，搅拌均匀腌制 15 分钟（用糖腌制更好吃，且成色更好不会蔫）",
+      "将醋，酱油，盐，蚝油和蒜依次倒入碗中搅拌均匀",
+      "将香油倒入碗中并均匀搅拌"
+    ]
+  },
+  {
+    "id": "be5afcb5-ed67-5e74-b9ae-2dbca58b5ae8",
+    "title": "凉拌木耳",
+    "description": "凉拌木耳，由于发放物资中有很多干货，木耳是较为健康的食物。且凉拌木耳的烹饪方式也相对简单。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 129,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "小米辣",
+        "raw_name": "小米辣",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "木耳",
+        "raw_name": "干木耳",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "芥末",
+        "raw_name": "芥末",
+        "amount": null,
+        "unit": null,
+        "role": "secondary",
+        "sort_order": 2
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜瓣",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "醋",
+        "raw_name": "醋",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "香油",
+        "raw_name": "香油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "糖",
+        "raw_name": "糖",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "optional",
+        "sort_order": 8
+      }
+    ],
+    "steps": [
+      "泡发干木耳, 水量约为 400ml, 泡发约 45 分钟。 （湿木耳跳过此步骤）",
+      "将泡发好的木耳, 进行去根处理（如图 4, 5, 6）, 并彻底洗净。",
+      "起锅烧水，水开后放入木耳, 大火煮 1.5-2 分钟。",
+      "将蒜瓣、小米辣切碎放入碗中 （可选取中大碗）, 并依次加入盐、糖、生抽、醋、香油、芥末, 用量如上。",
+      "木耳盛出后沥水, 放入上一步碗中。",
+      "搅拌充分，端盘。 ![干木耳](1.jpg) ![木耳](2.jpg) ![泡发后](3.jpg) ![木耳根](4.jpg) ![木耳根](5.jpg) ![剪去部分](6.jpg) ![水煮1.5-2分钟](7.jpg) ![蒜瓣和干辣椒](8.jpg) ![调料拌匀](9.jpg) ![凉拌木耳-预览图-10](10.jpg)"
+    ]
+  },
+  {
+    "id": "869cd97e-e2e5-5da1-ab6b-028b9ecc6d73",
+    "title": "皮蛋豆腐",
+    "description": "皮蛋豆腐是一道清爽开胃的凉拌家常菜，松花蛋 Q 弹滑嫩，嫩豆腐入口即化，咸香微酸的口味特别下饭。豆腐富含优质植物蛋白和钙，皮蛋则提供铁、维生素 A 等营养素，搭配食用易于消化吸收。制作过程几乎零门槛，新手也能轻松完成，从备料到上桌仅需 大约 5 分钟。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "简单",
+    "prep_min": 3,
+    "cook_min": 5,
+    "total_min": 5,
+    "servings": 1,
+    "calories": 566,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E7%9A%AE%E8%9B%8B%E8%B1%86%E8%85%90.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜",
+      "新手友好"
+    ],
+    "ingredients": [
+      {
+        "name": "皮蛋",
+        "raw_name": "皮蛋",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "花生碎",
+        "raw_name": "花生碎",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "豆腐",
+        "raw_name": "内酯豆腐",
+        "amount": 1.0,
+        "unit": "盒",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "香菜",
+        "raw_name": "香菜",
+        "amount": 1.0,
+        "unit": "株",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "糖",
+        "raw_name": "白砂糖",
+        "amount": 2.5,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱花",
+        "amount": 15.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "辣椒油",
+        "raw_name": "辣椒油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "醋",
+        "raw_name": "醋",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "香油",
+        "raw_name": "香油",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      }
+    ],
+    "steps": [
+      "先把皮蛋剥壳，切成四瓣。",
+      "嫩豆腐切块或者切片放中间。",
+      "将生抽、白砂糖、醋、香油、辣椒油调成酱汁，淋上去。",
+      "最后可选撒上花生碎、葱花、香菜。"
+    ]
+  },
+  {
+    "id": "2320f356-4a31-5847-9dd2-d64f95508788",
+    "title": "红烧茄子",
+    "description": "红烧茄子是一道咸香浓郁的家常下饭菜，软糯的茄块吸饱汤汁，搭配柿子椒和番茄，酸辣适口。茄子富含膳食纤维和维生素 P，炸过的茄块香而不腻。制作需要挂糊油炸并慢烧入味，步骤略多但对新手仍可尝试，专注细节就能成功。从备料到出锅大约需要 45 分钟。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 40,
+    "total_min": 45,
+    "servings": 1,
+    "calories": 547,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E8%8C%84%E5%AD%90.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "洋葱",
+        "raw_name": "洋葱",
+        "amount": 0.3,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "番茄",
+        "raw_name": "西红柿",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "茄子",
+        "raw_name": "青茄子的数量",
+        "amount": 0.7,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "青辣椒",
+        "raw_name": "青辣椒",
+        "amount": 0.5,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "面粉",
+        "raw_name": "面粉",
+        "amount": 150.0,
+        "unit": "克",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 5
+      },
+      {
+        "name": "淀粉",
+        "raw_name": "淀粉",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "生抽",
+        "raw_name": "酱油",
+        "amount": 7.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "葱",
+        "raw_name": "大葱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 3.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 10
+      }
+    ],
+    "steps": [
+      "青茄子、青辣椒、西红柿、洋葱、大葱洗净。",
+      "大葱切 5 毫米宽的葱花，大蒜扒皮并拍碎，西红柿切 6 立方厘米的块，青辣椒、洋葱切 5g 的块。",
+      "茄子切菱形块（先切 2 公分厚的片，然后再把片切成 2 公分的条，最后斜刀切块儿...）。",
+      "将面粉倒入盆中，依次加入少量水，搅拌均匀，呈粘稠糊状。",
+      "加入淀粉，加入 30 克水，搅拌均匀。",
+      "将鸡蛋打到盆中，加入（面粉 / 20）克的盐，搅拌均匀。",
+      "将茄块倒入面糊中，搅拌使茄块的每一面都能沾上面糊。",
+      "开大火，热锅，加入 500 毫升的油，当能看到锅里的油冒出一丝烟时，调至小火，将茄块用筷子夹入到油锅，待所有的茄块下锅之后，调至中火，直到茄块变金黄色时捞出，将油倒出。",
+      "加入（份数 * 5）g 的油，放入大蒜、葱花，翻炒 15 秒，放入青辣椒块翻炒 30 秒，放入西红柿翻炒 30 秒。",
+      "放入炸好的茄块，加水面高度为锅内食材的 0.8 倍。",
+      "放入酱油和（份数 * 3）g 的盐。",
+      "等待，直到汤汁呈粘稠状（水位大概为剩余食材高度的 0.2-0.3 倍），开盖，盛出菜，关火。"
+    ]
+  },
+  {
+    "id": "d6789d07-fc07-5b58-a347-e68b345de074",
+    "title": "虎皮青椒",
+    "description": "虎皮青椒是一道家常小菜，外皮微焦起皱，口感软嫩带脆，咸鲜中透着酸甜，十分开胃下饭。青椒富含维生素 C 和膳食纤维，有助于增强免疫力、促进消化。制作过程简单明了，只需掌握按压和火候，对新手也比较友好，一般约 15 分钟就能完成。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 341,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "青椒",
+        "raw_name": "青椒",
+        "amount": 5.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 1
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 4.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 15.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 2.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "醋",
+        "raw_name": "醋",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "食用油",
+        "raw_name": "油",
+        "amount": 20.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "香醋",
+        "raw_name": "香醋",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      }
+    ],
+    "steps": [
+      "去掉青椒蒂，用自来水冲洗干净。",
+      "青椒切长片，平均一个青椒纵向切成 3-4 片即可。",
+      "大蒜去皮，切成碎末，体积在 2mm x 2mm x 2mm 即可。",
+      "调料 1：拿一个小碗倒入 20ml 油，将大蒜末放入其中。",
+      "调料 2：白糖、生抽、醋、盐全部倒入砵（碗）等容器，搅拌。",
+      "将 调料 1 倒入锅中，开火加热 5 成放入青椒，青椒片不要叠在一起，单独成片放置锅中。",
+      "用锅铲不停的按压青椒，合适的时候翻面。",
+      "翻炒约 2 分钟，待青椒表皮出现褶皱时，倒入 调料 2。",
+      "加大火候继续翻炒 30s 后即可出锅盛入盘中。"
+    ]
+  },
+  {
+    "id": "3e2607e1-527a-5107-afec-e42136a7019c",
+    "title": "韭菜炒蛋",
+    "description": "韭菜炒蛋是一道经典的家常菜，韭菜香气浓郁，鸡蛋嫩滑鲜美，简单易做，营养丰富。韭菜含有丰富的维生素和纤维素，鸡蛋提供优质蛋白质。这道菜制作简单，原材料易得，特别适合厨房新手入门，从头备菜到盛盘出锅大约只需 10 分钟。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 3,
+    "cook_min": 7,
+    "total_min": 10,
+    "servings": 1,
+    "calories": 180,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E9%9F%AD%E8%8F%9C%E7%82%92%E8%9B%8B/%E9%9F%AD%E8%8F%9C%E7%82%92%E8%9B%8B.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "韭菜",
+        "raw_name": "韭菜",
+        "amount": 100.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 3
+      }
+    ],
+    "steps": [
+      "韭菜洗净，沥干水分",
+      "韭菜切成约 3cm 长的小段，即为 韭菜段",
+      "将鸡蛋打入碗中，搅匀，即为 鸡蛋液",
+      "热锅，加入食用油",
+      "油热后，倒入 鸡蛋液，快速翻炒至鸡蛋凝固成块，盛出备用，即为 炒好的鸡蛋",
+      "锅中再加 5ml 食用油，放入 韭菜段，大火快速翻炒 30 秒",
+      "向锅中加入 炒好的鸡蛋，翻炒均匀",
+      "加入盐，翻炒均匀",
+      "关火，盛盘"
+    ]
+  },
+  {
+    "id": "2efd8cab-8f69-5578-89e4-216ab6b688f3",
+    "title": "菠菜炒鸡蛋",
+    "description": "菠菜炒鸡蛋是一道清淡爽口的家常快手菜，菠菜软嫩、鸡蛋鲜香，属于南北皆宜的大众风味。菠菜富含铁、叶酸和维生素，鸡蛋提供优质蛋白与卵磷脂，搭配食用有助于补血养气、增强体质。整道菜操作简单，非常适合烹饪新手，从备料到出锅大约只需 15 分钟。 ![菠菜炒鸡蛋-预览图-1](./菠菜炒鸡蛋.jpg)",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 350,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "菠菜",
+        "raw_name": "菠菜",
+        "amount": 350.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "盐",
+        "raw_name": "食用盐",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 3
+      }
+    ],
+    "steps": [
+      "菠菜去根，洗净，放在篮子里，焯水",
+      "将鸡蛋打入碗中，搅匀",
+      "热锅，加入 10ml 油",
+      "油热后，倒入鸡蛋液，中火翻炒 15 秒，先煎成蛋饼，然后再用锅铲切成小块",
+      "关火，将鸡蛋块 盛到盘子中，不要洗锅",
+      "重新开火，倒入 5ml 油，油热后，放入菠菜，大火 翻炒 15 秒后，倒入鸡蛋块，翻炒均匀",
+      "加入 5g 盐、100ml 饮用水，大火 翻炒 10 秒",
+      "关火，盛盘"
+    ]
+  },
+  {
+    "id": "77fce098-e357-5eea-ab0e-ff42dfbc7ef6",
+    "title": "糖拌西红柿",
+    "description": "![糖拌西红柿-预览图-1](./火山飘雪.jpg) 这是一道适合夏季的家常凉菜，酸甜爽口，制作简便。西红柿富含维生素 C，开胃解腻。新手也能轻松完成，整个过程（包含冷藏）约 15 分钟即可上桌。",
+    "cover_image": null,
+    "category": "素菜",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 104,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "素菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "番茄",
+        "raw_name": "西红柿",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "糖",
+        "raw_name": "白砂糖",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 1
+      }
+    ],
+    "steps": [
+      "用刀将西红柿皮米字型划开",
+      "用筷子插入西红柿的菊花，在燃气上转动烤 10 秒（或用开水冲 30 秒），直到西红柿皮卷边",
+      "把西红柿的衣服脱光",
+      "再西红柿大卸八块（沿纹路切可以更多的留汁水），去掉头部根蒂部，备用",
+      "全部切好后，将西红柿在盘子中均匀码一层",
+      "撒上白糖，重复上面一步直到全部西红柿放完",
+      "放入冰箱冷藏 10 分钟",
+      "一盘糖拌西红柿就好了，营养美味，酸甜爽口，夏日解暑又解腻"
+    ]
+  },
+  {
+    "id": "5f27c48d-25d5-581e-9e8e-e4e59d76f102",
+    "title": "可乐鸡翅",
+    "description": "可乐鸡翅色泽红亮、口感嫩滑，味道咸甜适口，是一道流行于家庭餐桌的创意菜肴。鸡翅富含优质蛋白质与脂肪，搭配可乐烹煮后肉质更为软烂。制作过程需要掌握煎制与收汁的火候，对新手有一定挑战，但跟随步骤仍可成功。从备料到完成大约耗时 40 分钟。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 35,
+    "total_min": 40,
+    "servings": 1,
+    "calories": 960,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "可乐",
+        "raw_name": "可乐",
+        "amount": 500.0,
+        "unit": "ml",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "鸡翅",
+        "raw_name": "鸡翅",
+        "amount": 10.0,
+        "unit": "只",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "啤酒",
+        "raw_name": "啤酒",
+        "amount": null,
+        "unit": null,
+        "role": "secondary",
+        "sort_order": 2
+      },
+      {
+        "name": "姜",
+        "raw_name": "生姜",
+        "amount": 2.0,
+        "unit": "片",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 20.0,
+        "unit": "毫升",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 15.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 10.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 3.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "葱",
+        "raw_name": "小葱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 9
+      }
+    ],
+    "steps": [
+      "鸡翅入锅，倒入冷水淹没。放生姜 1 片和料酒 10 ～ 20 毫升。大火煮开（ 大约 2 分钟 ）后，撇去浮沫，沥出水分（提示：这一步针对冰鲜鸡翅，刚买来的鸡翅直接改刀用生抽进行腌制即可。）",
+      "捞出鸡翅，可用刀将两边各划上两口改刀。生抽约 10 克腌制鸡翅 10 分钟（生抽能完全包裹鸡翅表面入味就行）",
+      "锅重新小火起油，先将剩余姜片爆香，然后下入腌好的鸡翅。将鸡翅煎至金黄翻面（直到两面金黄），用炒菜勺子翻动一下鸡翅，与姜片一起翻炒 4～5 下（目的是防止鸡翅和姜片粘黏）。",
+      "鸡翅金黄，倒入可乐没过鸡翅，开大火将锅中可乐煮沸，然后撇去漂浮的黑色浮沫（包含血水）。此时加入葱结。",
+      "调味：加入食用盐 2 克，白糖 10 克，生抽 3 克调味（可以适当用老抽调底色，3 克）。",
+      "等到葱结变黄，和姜片一起捞出，转中火继续慢煮可乐鸡翅。",
+      "等到可乐呈现挂丝状态，关小火让汁牢牢挂在鸡翅上。出锅，装盘。"
+    ]
+  },
+  {
+    "id": "6a74d956-5468-5556-aecc-175c110f04a8",
+    "title": "宫保鸡丁",
+    "description": "这道川味名菜以糊辣荔枝味见长，小酸甜中透着干辣椒与花椒的香气，鸡丁嫩滑、花生酥脆，口感层次丰富。富含优质蛋白和不饱和脂肪酸，开胃下饭。做法分成简易和进阶两版，对新手比较友好，提前规划好腌制时间即可。从备料到出锅大约需要 1.5 小时。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 1790,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "熟花生",
+        "raw_name": "熟花生",
+        "amount": 150.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "莴笋",
+        "raw_name": "莴笋",
+        "amount": 250.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "鸡腿",
+        "raw_name": "手枪腿",
+        "amount": 1.0,
+        "unit": "支",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "生花生",
+        "raw_name": "生花生",
+        "amount": null,
+        "unit": null,
+        "role": "secondary",
+        "sort_order": 3
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜片",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "干辣椒",
+        "raw_name": "干辣椒",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 15.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "植物油",
+        "raw_name": "植物油",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "油泼辣子",
+        "raw_name": "油泼辣子",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "淀粉",
+        "raw_name": "淀粉",
+        "amount": 15.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽酱油",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 11
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 12
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽酱油",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 13
+      },
+      {
+        "name": "芝麻油",
+        "raw_name": "芝麻油",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 14
+      },
+      {
+        "name": "花椒",
+        "raw_name": "花椒",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 15
+      },
+      {
+        "name": "葱",
+        "raw_name": "大葱",
+        "amount": 1.0,
+        "unit": "根",
+        "role": "seasoning",
+        "sort_order": 16
+      },
+      {
+        "name": "豆瓣酱",
+        "raw_name": "豆瓣酱",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 17
+      },
+      {
+        "name": "香醋",
+        "raw_name": "香醋",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 18
+      },
+      {
+        "name": "鸡精",
+        "raw_name": "鸡精",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 19
+      }
+    ],
+    "steps": [
+      "手枪腿用剪刀去骨，鸡肉面用刀背拍打一遍，切条后切至 1.5cm 见方肉丁；泡于清水 10 分钟，捞出控干备用（若是鸡胸脯肉，则可以直接进行切丁以及之后的动作）",
+      "取大葱葱绿与姜片 5g 于碗中，倒入 50g 开水备用；葱白切 1.5cm 圆粒备用；取花生放入微波炉高火 5 分钟焙干备用",
+      "鸡丁中加入盐 2g，老抽酱油 5g，料酒 15g，淀粉 15g 搅拌均匀，至微微发干；缓慢加入部分葱姜水，搅拌鸡丁至粘手；保鲜膜密封，放入冰箱腌制 1 小时",
+      "干辣椒切段；起锅，大火烧热转小火；放入干辣椒焙干至微微发糊，捞起备用；花椒焙干至有香味，捞起备用",
+      "转大火，倒入 20g 植物油，7 成热（竹筷子起泡）下入鸡丁，煎至上面开始发白，用锅铲翻面，煎 30s 后翻炒均匀",
+      "下入葱粒翻炒，加入余下葱姜水不够 100g 再加一点清水（务必是热水）；盖上锅盖，转中小火焖 2 分钟；",
+      "转大火，下入熟花生，干辣椒和花椒；加入鸡精 2g，香醋 5g，白糖 2g，翻炒均匀；",
+      "淀粉 10g 加 50g 清水调成水淀粉，加入锅中，翻炒均匀，收汁到自己想要的浓度",
+      "关火，淋入芝麻油 10g，即可出锅 相较于简单版本，这里更加推荐使用二荆条与生花生。并且加入了莴笋陪衬花生的香脆与鸡肉的松软",
+      "莴笋去皮切至 1cm 见方的小块，备用；",
+      "二荆条切成 1cm 长段；",
+      "手枪腿用剪刀去骨，鸡肉面用刀背拍打一遍，切条后切至 1.5cm 见方肉丁；泡于清水 10 分钟，捞出控干备用（若是鸡胸脯肉，则可以直接进行切丁以及之后的动作）；",
+      "取大葱葱绿与姜片 5g 于碗中，倒入 50g 开水备用；葱白切 1.5cm 圆粒备用",
+      "鸡丁中加入盐 2g，老抽酱油 5g，料酒 15g，淀粉 15g 搅拌均匀，至微微发干；缓慢加入部分葱姜水，搅拌鸡丁至粘手；保鲜膜密封，放入冰箱腌制 1 小时",
+      "转中火，倒入 20g 植物油，放入生花生翻炒至其表面微微焦糊，捞起花生但是油留在锅内；",
+      "继续加热，7 成热（竹筷子起泡）下入鸡丁，放入豆瓣酱，翻炒大概 1 分钟；",
+      "加入备好的莴笋丁，继续翻炒 1 分钟；",
+      "下入葱粒翻炒，加入余下葱姜水不够 100g 再加一点清水（务必是热水）；加入二荆条段；盖上锅盖，转中小火焖 2 分钟；",
+      "转大火，下入先前捞起来备用的花生，花椒；加入鸡精 2g，香醋 5g，白糖 2g，翻炒均匀；",
+      "淀粉 10g 加 50g 清水调成水淀粉，加入锅中，翻炒均匀，收汁到自己想要的浓度",
+      "关火，淋入芝麻油 10g 与油泼辣子 5g 再翻炒 10s，即可出锅 ![宫保鸡丁](./宫保鸡丁.jpg)"
+    ]
+  },
+  {
+    "id": "cfc1815d-8956-5de9-a03f-bdb7e3ae4d24",
+    "title": "鱼香肉丝",
+    "description": "鱼香肉丝是一道经典川菜，口味酸甜微辣，肉丝滑嫩，配以胡萝卜、青椒和木耳，口感丰富。富含蛋白质和多种维生素，荤素搭配，营养均衡。制作有一定难度，需要调好鱼香汁并掌握翻炒火候，新手建议严格按步骤操作。预计制作时长约 40 分钟（不含木耳泡发时间）。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 35,
+    "total_min": 40,
+    "servings": 1,
+    "calories": 421,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%B1%BC%E9%A6%99%E8%82%89%E4%B8%9D.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "木耳",
+        "raw_name": "木耳",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "胡萝卜",
+        "raw_name": "胡萝卜",
+        "amount": 100.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "蛋清",
+        "raw_name": "蛋清",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "里脊肉",
+        "raw_name": "里脊肉",
+        "amount": 200.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "青椒",
+        "raw_name": "青椒",
+        "amount": 100.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "淀粉",
+        "raw_name": "淀粉",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 11
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜",
+        "amount": 2.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 12
+      },
+      {
+        "name": "豆瓣酱",
+        "raw_name": "豆瓣酱",
+        "amount": 15.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 13
+      },
+      {
+        "name": "醋",
+        "raw_name": "醋",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 14
+      }
+    ],
+    "steps": [
+      "制作腌料：将下列原料混合：（提示：生抽 5ml）（提示：料酒 5ml）（提示：淀粉 5g）（提示：水 20ml）（提示：蛋清 1 个）",
+      "制作香汁：将下列原料混合：（提示：生抽 5ml）（提示：醋 15ml）（提示：白糖 10 克）（提示：盐 1 克）（提示：淀粉 5g）（提示：水 20ml）",
+      "用腌料腌制里脊肉 15-30 分钟。注意将肉抓匀。",
+      "干木耳泡 4 个小时，洗净，切成小块。",
+      "青椒洗净，去蒂，切成丝。",
+      "胡萝卜洗净，切成丝，将胡萝卜丝[焯水](../../tips/learn/学习焯水.md)。",
+      "姜、蒜切沫。",
+      "葱切成 5mm 的小段。",
+      "将锅烧热，加入 15ml 油。",
+      "向锅内倒入准备好的腌肉，快速滑散至变白，盛出备用。",
+      "将锅烧热，加入 5ml 油。",
+      "倒入全部葱、姜、蒜、豆瓣酱。",
+      "倒入全部胡萝卜，翻炒 20s 后，放入青椒和木耳，翻炒 2 分钟。",
+      "倒入炒过的肉。快速翻炒均匀。注意不要炒超过 20 秒。",
+      "倒入香汁。快速翻炒均匀。注意不要炒超过 15 秒。",
+      "关火，盛盘。"
+    ]
+  },
+  {
+    "id": "2c692d5d-84ed-5eeb-9be7-3fb5a42a7f56",
+    "title": "回锅肉",
+    "description": "回锅肉是四川传统名菜，以二刀肉或五花肉为主料，成菜色泽红亮，肥肉透明微卷、瘦肉干香不柴，口感肥而不腻，咸鲜微辣，带有蒜苗与豆瓣酱的复合香气。猪肉富含优质蛋白和必需脂肪酸，搭配青红椒、蒜苗可补充维生素。这道菜步骤稍多，包含煮、切、煸炒，对火候和刀工有一定要求，但按流程操作新手也能成功，预计全程耗时约 40 分钟。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 35,
+    "total_min": 40,
+    "servings": 1,
+    "calories": 997,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%9B%9E%E9%94%85%E8%82%89/%E5%9B%9E%E9%94%85%E8%82%89.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "五花肉",
+        "raw_name": "五花肉的用量为",
+        "amount": 0.5,
+        "unit": "斤",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "蒜苗",
+        "raw_name": "蒜苗",
+        "amount": 1.0,
+        "unit": "把",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "青红椒",
+        "raw_name": "青红椒",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "青红椒*注",
+        "raw_name": "青红椒*注",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "味精",
+        "raw_name": "味精",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "姜",
+        "raw_name": "生姜",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "葱",
+        "raw_name": "小葱",
+        "amount": 2.0,
+        "unit": "棵",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "豆瓣酱",
+        "raw_name": "豆瓣酱",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      }
+    ],
+    "steps": [
+      "锅烧热，用手将五花肉紧紧压在锅上炙皮（提示：这一步是为了处理猪皮上的汗腺（或者买肉的时候让师傅烧一下皮，喜欢汗腺的可以无视））",
+      "用钢丝球把皮刷干净，至黑色部分碳化部分被完全去除，不刷干净会有苦味",
+      "将五花肉放入锅中，放入能淹没五花肉的冷水，放入生姜片、料酒和小葱（取 2 棵小葱打结）",
+      "开大火煮，水开后撇去浮沫，继续煮 15 分钟，煮至瘦肉部分可以用筷子轻松刺穿",
+      "青红椒切圈",
+      "蒜苗切段",
+      "生姜切小薄片",
+      "将 5ml 豆瓣酱和 5ml 生抽提前混合",
+      "将煮熟的五花肉捞出放入冷水晾凉",
+      "擦干五花肉的水，切成上肥下瘦的 2mm 的薄片（切厚了口感不好，而且很油） 注意，此步骤操作要迅速，小心糊锅",
+      "锅烧热，放入一层底油滑锅",
+      "放入五花肉煸炒至肥肉透明，肉片微卷（欲称起灯盏窝），二刀肉效果最佳。",
+      "倒入豆瓣生抽混合物，5g 味精翻炒 15 秒",
+      "放入青红椒圈和小姜片，放入另 5ml 豆瓣酱翻炒 30 秒",
+      "放入蒜苗翻炒 60 秒",
+      "出锅",
+      "选用冰冻五花肉常量放置 0.5 小时 或者鲜五花肉放冰箱冷藏 1 个小时，切成 2-5 mm 薄片",
+      "开中火，辣椒放过锅中干煸 30-45 秒后取出",
+      "锅烧热，放入一层底油滑锅，放入姜片煸炒 15 秒",
+      "倒入五花肉，间隔 10 S 翻炒一次，待五花肉出现焦黄色（翻炒时间越久五花肉口感越硬）",
+      "倒入之前干煸过的辣椒、10ml 豆瓣酱，生抽调味，继续翻炒 60 秒",
+      "倒入切成段的蒜苗翻炒 10 秒",
+      "出锅 ![回锅肉-预览图-1](./1.jpeg) ![回锅肉-预览图-2](./2.jpeg)"
+    ]
+  },
+  {
+    "id": "f380f35b-2fc3-5328-98b0-85e505bf332c",
+    "title": "辣椒炒肉",
+    "description": "辣椒炒肉是一道湘味浓郁的家常菜，辣椒干香微焦，肉片滑嫩入味，咸鲜微辣十分下饭。猪肉富含优质蛋白质和 B 族维生素，青椒则提供丰富的维生素 C。这道菜需要掌握干煸和快炒的火候，适合有一定烹饪基础的朋友尝试。从备料到出锅，大约需要 30 分钟。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 25,
+    "total_min": 30,
+    "servings": 1,
+    "calories": 425,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E8%BE%A3%E6%A4%92%E7%82%92%E8%82%89.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "瘦肉",
+        "raw_name": "猪瘦肉",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "肉",
+        "raw_name": "肉量",
+        "amount": 200.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "豆豉",
+        "raw_name": "豆豉",
+        "amount": 3.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "青椒",
+        "raw_name": "青椒的数量",
+        "amount": 3.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "姜",
+        "raw_name": "生姜",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 3.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐量",
+        "amount": 3.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 3.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      }
+    ],
+    "steps": [
+      "将青椒洗净，去除青椒把以及青椒籽，再用滚刀手法切好备用。",
+      "大蒜用刀拍一下，再横切成蒜瓣，生姜切碎成姜末。",
+      "将猪瘦肉切成肉片（顺着猪肉的纹理切，即刀和肉的纹理呈水平线，出来的肉片，纹路呈“川”字）。",
+      "将切好的猪肉洗净，放入空碗，再加入计算好的生抽、蚝油、盐搅拌均匀，腌制 10 分钟。",
+      "热锅，不用倒油，把切好的青椒放入锅中，大火干煸至虎皮状后，再加 2g盐继续翻炒 1 分钟 后捞起。",
+      "不用洗锅，大火热锅，加入份数 * 8ml油，等待 30s，加入蒜瓣、姜末翻炒 15s。",
+      "加入腌制好的猪肉倒入锅内翻炒 2 分钟，再加入干煸过的青椒翻炒 1 分钟。",
+      "根据个人口味喜好加入豆豉，最后加入酱油，继续翻炒 30s。",
+      "出锅，盛盘。"
+    ]
+  },
+  {
+    "id": "8e099042-8116-515f-a19c-9c4d27e134e6",
+    "title": "小炒肉",
+    "description": "小炒肉是一道香辣下饭的经典湘式家常菜，五花肉片焦香不腻，搭配鲜辣椒与豆豉、豆瓣酱炒出浓郁酱香。富含优质蛋白质和脂肪，辣椒能提供丰富的维生素 C，有助开胃暖身。制作难度中等，适合有一定基础的新手尝试，需注意肉片腌制和火候把控。从备料到出锅大约需要 1 小时，其中腌制 30 分钟，炒制过程约 15 分钟。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 25,
+    "total_min": 30,
+    "servings": 1,
+    "calories": 2873,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%B0%8F%E7%82%92%E8%82%89.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "五花肉",
+        "raw_name": "五花肉",
+        "amount": 500.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "小米椒",
+        "raw_name": "小米椒",
+        "amount": 4.0,
+        "unit": "颗",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "朝天椒",
+        "raw_name": "朝天椒",
+        "amount": 4.0,
+        "unit": "条",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "豆豉",
+        "raw_name": "豆豉",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "淀粉",
+        "raw_name": "淀粉",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 1.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": 0.5,
+        "unit": "根",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜",
+        "amount": 2.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "豆瓣酱",
+        "raw_name": "豆瓣酱",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 10
+      }
+    ],
+    "steps": [
+      "五花肉切片",
+      "把肉放入器皿内，加入淀粉、老抽、盐搅拌腌制半小时",
+      "葱切段",
+      "小米椒、朝天椒斜刀切好",
+      "热锅、倒油",
+      "油热后加入五花肉煸炒。炒至变色后盛出来",
+      "向锅中加蒜，煸出香味，加入豆豉，翻炒均匀",
+      "加入豆瓣酱翻炒均匀",
+      "加入炒好的五花肉继续的翻炒均匀",
+      "加入小米椒、朝天椒、葱段翻炒 40 秒",
+      "出锅。"
+    ]
+  },
+  {
+    "id": "0cdafae0-5b68-53b5-8488-67c40644fd1a",
+    "title": "麻婆豆腐",
+    "description": "![麻婆豆腐-预览图-1](./1.jpeg) 这道香辣滑嫩的豆腐菜以咸鸭蛋替代传统豆瓣酱，咸鲜中带着微麻微辣，格外开胃下饭。富含优质蛋白和钙、铁等多种微量元素。制作难度适中，对新手友好，全程约需 40 分钟。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 35,
+    "total_min": 40,
+    "servings": 1,
+    "calories": 476,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "五花肉",
+        "raw_name": "五花肉",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "咸鸭蛋",
+        "raw_name": "咸鸭蛋",
+        "amount": 1.0,
+        "unit": "枚",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "小米辣",
+        "raw_name": "小米辣",
+        "amount": 5.0,
+        "unit": "根",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "豆腐",
+        "raw_name": "内脂豆腐",
+        "amount": 1.0,
+        "unit": "盒",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "姜",
+        "raw_name": "生姜",
+        "amount": 2.0,
+        "unit": "片",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "生抽",
+        "raw_name": "酱油",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "盐",
+        "raw_name": "食盐",
+        "amount": 3.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "花椒",
+        "raw_name": "花椒",
+        "amount": 20.0,
+        "unit": "颗",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 2,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "蒜蓉辣酱",
+        "raw_name": "蒜蓉辣酱",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "香辣酱",
+        "raw_name": "香辣酱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "小米椒",
+        "raw_name": "小米椒",
+        "amount": null,
+        "unit": null,
+        "role": "optional",
+        "sort_order": 11
+      }
+    ],
+    "steps": [
+      "大蒜和生姜切碎，备用",
+      "小米辣切成辣椒圈，备用",
+      "五花肉切成肉糜（本来就是买的肉糜的跳过）",
+      "肉糜中加入一半的食盐和味极鲜酱油，搅拌均匀，备用",
+      "鸭蛋用菜刀竖着对半切开（注意安全），去除蛋黄（一定要去除，不然会腥），剩下的蛋白捣碎成大约 2 mm * 2 mm 大小，不用太碎，备用",
+      "打开豆腐包装，用水果刀将在盒子中的豆腐划成大约 2.5 cm * 3 cm 大小，备用",
+      "热锅，锅内放入 10ml - 15ml 食用油。等待 10 秒让油温升高",
+      "调成小火，放入大蒜、生姜、辣椒圈、花椒、咸鸭蛋、蒜蓉辣酱翻炒 20 秒，炒出香味",
+      "调成中火，放入肉糜，翻炒大约 1 分钟，肉炒变色",
+      "调成小火，放入豆腐，将剩下的食盐、味极鲜酱油酱油均匀的洒在豆腐上",
+      "从锅边倒入开水（不然豆腐容易破），没过豆腐即可",
+      "开大火，水沸腾后立马转入中火，等待大约 10 分钟",
+      "等到水只剩 1/5 并且豆腐表面已经入色，关火，盛盘"
+    ]
+  },
+  {
+    "id": "176a6054-c343-592b-a6b7-7ead22993d15",
+    "title": "土豆炖排骨",
+    "description": "排骨软烂脱骨，土豆绵软入味，酱香浓郁微甜微辣，是一道典型的北方家常炖菜。富含蛋白质、钙质和碳水化合物，营养均衡。制作略有难度，需掌握炒糖色与火候，但步骤清晰，新手也能尝试，全程大约 1.5 小时。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 991,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "土豆",
+        "raw_name": "土豆",
+        "amount": 300.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "肋排",
+        "raw_name": "肋排",
+        "amount": 750.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "八角",
+        "raw_name": "八角",
+        "amount": 1.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜",
+        "amount": 30.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "干辣椒",
+        "raw_name": "干辣椒",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 25.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "桂皮",
+        "raw_name": "桂皮",
+        "amount": 1.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "水",
+        "raw_name": "开水",
+        "amount": 700.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 3.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 11
+      },
+      {
+        "name": "花椒",
+        "raw_name": "花椒",
+        "amount": 1.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 12
+      },
+      {
+        "name": "葱",
+        "raw_name": "小葱",
+        "amount": 25.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 13
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 14
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 20.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 15
+      },
+      {
+        "name": "黄豆酱",
+        "raw_name": "黄豆酱",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 16
+      }
+    ],
+    "steps": [
+      "处理土豆： 将 300g 土豆去皮，切成不规则的滚刀块 。切好后立刻泡入一盆清水中，隔绝氧气防止表面氧化发黑，备用。",
+      "处理葱姜： 将 30g 姜全部切成薄片（分成两份 15g）。将 25g 小葱处理好：15g 挽成一个葱结，剩余 10g 切成细小葱花备用。",
+      "封装酱汁碗（一键调用）： 拿一个小碗，依次加入 10ml 生抽、5ml 老抽、5ml 蚝油、5ml 黄豆酱，彻底搅拌均匀，放在灶台触手可及处备用。",
+      "封装香料碟（一键调用）： 拿一个小碟，放入 5g 干辣椒、1g 八角（约 1-2 颗）、1g 花椒（约 10 粒）、1g 桂皮（一小块），以及刚才切好的 15g 姜片，备用。",
+      "开启异步水程： 按下电热水壶开关，开始烧制 700ml 开水。（确保炒制完成时，开水刚好就绪）。",
+      "冷水焯水： 将 750g 肋排冷水下锅，加入 15g 葱结、15g 姜片、15ml 料酒。大火煮沸后，继续保持沸腾焯水 2 分钟，逼出内部血沫。",
+      "热洗冷防： 捞出排骨，必须用热水将排骨表面残留的浮沫清洗干净（遇冷水肉质会剧烈收缩变硬）。",
+      "绝对脱水（防爆防溅）： 洗净的排骨必须用厨房纸彻底吸干表面水分，装盘放在炒锅旁边备用（防止后续下入高温糖色时发生剧烈炸锅）。",
+      "炒制糖色： 热锅凉油，加入 20ml 食用油。将 10g 白糖倒入锅中，中小火不停搅拌。翻炒至白糖完全融化冒泡，并呈现红棕色的焦糖色 。",
+      "上色煎制： 迅速加入彻底脱水的 750g 排骨，转中大火翻炒。煎制约 2-3 分钟，至排骨两面微微金黄，且均匀裹满焦糖色。",
+      "一键爆香： 在锅中拨出一小块空地，直接倒入【香料碟】。利用锅底的热油爆香约 10 秒，激发出香料的脂溶性香气。",
+      "一键调味： 顺着热锅边缘淋入剩余的 10ml 料酒激发出锅气。紧接着直接倒入【酱汁碗】，翻炒约 30 秒，让酱料完全包裹排骨并炒出浓郁酱香。",
+      "加水长炖： 此时电热水壶已沸腾，直接加入 700ml 滚烫的开水（水量需没过排骨），大火烧开。随后盖上锅盖，转小火持续焖煮 40 分钟。",
+      "加入土豆： 40 分钟后打开锅盖，将泡在水里的 300g 土豆捞出沥干，下入锅中。重新盖上锅盖，继续小火焖煮 15-20 分钟，直到用筷子能轻松扎透土豆块。",
+      "调味收汁： 打开锅盖，加入 3g 盐（此时可尝一下汤汁，根据个人口味酌情微调）。转大火开始翻炒收汁，大约需要 3-5 分钟。直到汤汁变得浓稠，均匀地挂在排骨和土豆上即可关火。",
+      "点缀出锅： 盛盘出锅，在表面均匀撒上预处理好的 10g 葱花作为 UI 点缀即可。"
+    ]
+  },
+  {
+    "id": "75f2ceb1-c1cb-5874-8ef9-7b9e85d97a74",
+    "title": "糖醋排骨",
+    "description": "糖醋排骨是一道酸甜可口、外酥里嫩的传统名菜，广受欢迎。排骨富含优质蛋白和钙质，有较好的滋补效果。这道菜涉及焯水、油炸、炒糖色和收汁等多个步骤，对火候和调味有一定要求，不算特别适合新手，但按照优化后的流程操作成功率较高。预计制作时长为 大约 45 分钟。 ![糖醋排骨-预览图-1](./1.jpeg) ![糖醋排骨-预览图-2](./2.jpeg)",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 40,
+    "total_min": 45,
+    "servings": 1,
+    "calories": 1022,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "排骨",
+        "raw_name": "排骨",
+        "amount": 300.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "芝麻",
+        "raw_name": "芝麻",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "五香粉",
+        "raw_name": "五香粉",
+        "amount": 0.5,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜片",
+        "amount": 2.0,
+        "unit": "片",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "番茄酱",
+        "raw_name": "番茄酱",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "糖",
+        "raw_name": "白砂糖",
+        "amount": 30.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 300.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "香醋",
+        "raw_name": "香醋",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "鸡精",
+        "raw_name": "鸡精",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 11
+      }
+    ],
+    "steps": [
+      "排骨与姜片放入冷水中，大火加热至水沸腾、出现大量泡沫后转中火，待水持续沸腾时再转小火焯水 2–3 分钟，捞出备用。",
+      "用开水反复清洗排骨 2–3 遍，确保彻底去除血沫。",
+      "在锅中倒入足够量的食用油进行深炸（油量依据锅具大小而定，建议约 300 ml 供一般家庭使用），待油温升至约 170°C 后，下排骨炸制 3–5 分钟，直至表面略呈金黄色，捞出控油。",
+      "另取干净锅，置于小火上加热 50 ml 热水，加入白砂糖 30 g，轻轻搅拌直至糖完全溶解，并略呈淡黄色。此步骤的重点在于观察糖溶解情况，无需过分依赖颜色变化。",
+      "将炸好的排骨倒入炒制糖水的锅中，迅速翻炒 30 秒后，依次加入香醋 5 ml、生抽 5 ml、蚝油 5 ml、鸡精 2 g、番茄酱 10 g、五香粉 0.5 g，再次翻炒 30 秒，使调料均匀裹覆排骨，然后加入开水至刚好没过排骨。",
+      "用大火将锅中液体煮沸后，加入老抽 5 ml 进行上色，并快速收汁；若排骨块较大，可转小火焖煮 5–10 分钟以便更好地入味，切勿采用中火长时间炖煮 20 分钟，以免损伤口感。",
+      "起锅装盘，撒上芝麻 2 g，即可享用。"
+    ]
+  },
+  {
+    "id": "62d1f559-d499-53bc-9b5c-41c6d475157d",
+    "title": "简易红烧肉",
+    "description": "这道家常美味色泽红润油亮，口感软糯，肥而不腻，酱香浓郁，搭配米饭特别过瘾。五花肉提供优质蛋白质和必需脂肪酸，加上鹌鹑蛋或豆皮，营养更全面。做法对新手相当友好，从备料到出锅大约需要 1.5 小时。 ![红烧肉成品](./000.jpg) ![红烧肉成品](./001.jpg)",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 2775,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E8%82%89/%E7%AE%80%E6%98%93%E7%BA%A2%E7%83%A7%E8%82%89.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "五花肉",
+        "raw_name": "猪五花肉",
+        "amount": 3.0,
+        "unit": "斤",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "八角",
+        "raw_name": "八角",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "seasoning",
+        "sort_order": 1
+      },
+      {
+        "name": "冰糖",
+        "raw_name": "冰糖",
+        "amount": 15.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜",
+        "amount": 6.0,
+        "unit": "片",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "水",
+        "raw_name": "开水",
+        "amount": 600.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "香叶",
+        "raw_name": "香叶",
+        "amount": 3.0,
+        "unit": "片",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "豆皮",
+        "raw_name": "豆皮",
+        "amount": 0.0,
+        "unit": "g",
+        "role": "optional",
+        "sort_order": 10
+      },
+      {
+        "name": "鹌鹑蛋",
+        "raw_name": "鹌鹑蛋",
+        "amount": 0.0,
+        "unit": "个",
+        "role": "optional",
+        "sort_order": 11
+      }
+    ],
+    "steps": [
+      "猪五花肉切大块（约 4.5cm ，冷冻半小时至一小时更好切）",
+      "豆皮切 2cm 的宽度",
+      "生姜切片（每片厚度约 3mm ）",
+      "水烧开",
+      "鹌鹑蛋煮熟并用叉子/牙签扎孔（尽量多些好入味）",
+      "大葱大葱白色的部分葱白",
+      "冷水锅中放入切好的猪五花肉，加入料酒与葱姜，煮 15 分钟去掉血腥",
+      "锅中放入两片生姜提味",
+      "开中小火后直接加入五花肉，不需要放入食用油，每块五花肉六个面都煎一下，煎至出油即可",
+      "将煎出的油倒出备用，并将五花肉推至一边，加入 15g 冰糖，翻炒至冰糖融化；",
+      "融化后将五花肉与冰糖炒至融合上色，加入（提示：生抽 10ml）（提示：老抽 15ml）（提示：料酒 5ml）（提示：翻炒至上色；）",
+      "加入烧好的开水炖煮 40 分钟（刀工差的同学切的过大请自觉延长炖煮时间），并放入（提示：生姜 2 片）（提示：香叶 3 片）（提示：八角 2 个）",
+      "盖上锅盖煮至沸腾后，加入煮好扎好孔的鹌鹑蛋和豆皮，开中小火，等待 40 分钟。（中途可适当翻搅防止粘锅）；",
+      "打开锅盖，待汤汁快没有的时候开大火收汁（切记不可收干）；",
+      "加入 2-3g 盐，翻炒一下，就可以出锅了。"
+    ]
+  },
+  {
+    "id": "4d2a16f9-b668-5553-b4ae-edc42016902c",
+    "title": "黄焖鸡",
+    "description": "黄焖鸡是一道以鸡腿、香菇、青椒为主料的家常菜，汤汁浓郁，鸡肉滑嫩，咸鲜微甜，十分下饭。富含优质蛋白质和菌菇多糖等营养。炒糖色环节稍有挑战，但可用老抽替代，整体难度不高，新手也能顺利掌握。从备菜到出锅，大约需要 40 分钟。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 35,
+    "total_min": 40,
+    "servings": 1,
+    "calories": 766,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%BB%84%E7%84%96%E9%B8%A1.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "青椒",
+        "raw_name": "青椒",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "香菇",
+        "raw_name": "香菇",
+        "amount": 5.0,
+        "unit": "朵",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "鸡腿",
+        "raw_name": "鸡腿",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "味精",
+        "raw_name": "味精",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "姜",
+        "raw_name": "生姜片",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "干辣椒",
+        "raw_name": "干辣椒",
+        "amount": 6.0,
+        "unit": "个",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "生抽",
+        "raw_name": "酱油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "白胡椒粉",
+        "raw_name": "白胡椒粉",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "土豆",
+        "raw_name": "土豆",
+        "amount": null,
+        "unit": null,
+        "role": "optional",
+        "sort_order": 11
+      }
+    ],
+    "steps": [
+      "鸡腿洗净，剁成4cm大小的块",
+      "生姜切片、干辣椒切成小圈",
+      "香菇切片，青椒切成细长的马蹄状，若为干香菇，洗净灰尘后泡一晚上并留香菇水备用",
+      "若有土豆，切为与鸡肉大小类似的滚刀块",
+      "炒糖色：锅里倒入底油，冷油时放入白糖（有一定难度，新手可跳至鸡肉炒制并使用老抽替代）",
+      "小火慢慢加热，待油温逐渐升高，白糖开始融化并变成较深的棕色（期间要不断搅拌，防止糊锅）",
+      "迅速倒入鸡块，转大火，快速翻炒！烹入料酒，继续翻炒片刻",
+      "将生姜片和干辣椒倒入",
+      "放入酱油，炒匀",
+      "倒入香菇水或清水，以能淹住鸡肉为准",
+      "倒入香菇片，白胡椒粉，盐，土豆",
+      "翻炒均匀后，盖上锅盖焖煮，转中小火15——20分钟，有条件可以转至砂锅",
+      "待鸡肉软烂，汤汁浓稠后（汤汁不要收的太干），最后放入青椒",
+      "放入味精，兜炒均匀后，关火！青椒基本断生即可，不要炒时间久了"
+    ]
+  },
+  {
+    "id": "1585676d-198b-5a0e-a3f4-aaa45862e5b6",
+    "title": "香菇滑鸡",
+    "description": "![香菇滑鸡](./香菇滑鸡.jpg) 香菇滑鸡是一道以鸡腿肉和香菇为主料的家常菜，鸡腿肉经过煸炒和焖煮后口感滑嫩，搭配香菇独特的菌香，汤汁浓郁鲜美，属于老少皆宜的粤式风味。鸡肉富含优质蛋白质和多种氨基酸，香菇含有香菇多糖和膳食纤维，有助于增强免疫力和促进消化。这道菜需要一些刀工和火候控制，对新手有一定挑战，整体制作约需 1 小时。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 608,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "香菇",
+        "raw_name": "干香菇",
+        "amount": 5.0,
+        "unit": "粒",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "鸡腿",
+        "raw_name": "大鸡腿",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜",
+        "amount": 2.0,
+        "unit": "片",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "水",
+        "raw_name": "温水",
+        "amount": 150.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 30.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 1.5,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "糖",
+        "raw_name": "糖",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": 2.0,
+        "unit": "颗",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜",
+        "amount": 2.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "香油",
+        "raw_name": "香油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 11
+      }
+    ],
+    "steps": [
+      "温水泡发干香菇",
+      "姜切小块，葱切段，蒜对半切小粒",
+      "鸡腿去骨（不去骨也可，只是略影响程序员吃饭的效率而已），切成小块",
+      "泡发的香菇一分为四，香菇水留着备用",
+      "鸡腿肉焯水 1 分钟，去除血沫和杂质",
+      "鸡腿肉中加料酒 15ml、生抽 15ml、盐 1.5g、老抽 15ml，抓匀",
+      "油温 3 成，下入鸡腿肉煸炒，等鸡腿肉金黄后盛出备用",
+      "锅留底油，下入葱、姜、蒜炒香，香菇入锅，大火翻匀",
+      "等待 20 秒会有香菇香味从锅中飘出，此时下入煸炒过的鸡腿肉，下入香菇水（全部，本程序员认为的灵魂操作）、糖 15ml、生抽 30ml",
+      "转中火不盖盖，咕嘟 2 分钟收浓汤汁，淋入香油 5ml，撒上葱花后即可关火、装盘"
+    ]
+  },
+  {
+    "id": "5e2dd8c1-52ef-5d97-b86a-707e7e51a5bb",
+    "title": "西红柿牛腩",
+    "description": "西红柿牛腩汤汁浓厚酸甜可口，牛肉软绵醇香，是道开胃下饭的家常菜。富含蛋白质、维生素和番茄红素，营养均衡。对新手有一定挑战，需要掌握炖肉火候和番茄炒汁的技巧。一般初学者大约需要 90 分钟完成。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 85,
+    "total_min": 90,
+    "servings": 1,
+    "calories": 1569,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%89%9B%E8%85%A9/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%89%9B%E8%85%A9.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "牛腩",
+        "raw_name": "牛腩",
+        "amount": 500.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "番茄",
+        "raw_name": "西红柿",
+        "amount": 3.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜片",
+        "amount": 2,
+        "unit": "片",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "白胡椒粉",
+        "raw_name": "白胡椒粉",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱花",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 20.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "黄酒",
+        "raw_name": "黄酒",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 8
+      }
+    ],
+    "steps": [
+      "牛腩切条、切块成长宽高均 2cm ，冷水下锅，开锅煮制 2 分钟去除血水，捞出冲洗干净",
+      "另起锅 2L 水烧开，加入 2cm 两段葱段、两片姜片、八角、料/黄酒 5-10ml，放入焯好的牛肉，盖盖炖制（砂锅 1 小时，高压锅炖肉模式 45 分钟），筷子能轻松插透就证明炖好了",
+      "西红柿去皮：西红柿头部滑十字至腰线，筷子/刀叉从果蒂捅入，煤气灶小火，一边转动一边烤，及时拿下来查看，起皮后撕下来，切块。越小越好（提示：撕皮小心烫，去皮后的西红柿特别滑，慢切注意安全）",
+      "起锅烧油，油温 7 成热，葱、姜各 10g，番茄下锅，炒透炒出番茄红色，加入煮好的牛腩和原汤，原汤刚刚没过牛肉即可",
+      "根据个人口味放入盐、糖、生抽调味盖盖",
+      "开锅后大火继续炒制 3-5 分钟",
+      "待番茄汁呈中等粘稠程度后关火，散入葱花，盛盘"
+    ]
+  },
+  {
+    "id": "6032a008-094b-5f5b-8ebe-0e0465b2daa6",
+    "title": "蚂蚁上树",
+    "description": "蚂蚁上树是一道经典的川味家常菜，咸香微辣，粉丝软滑吸汁，肉末细嫩鲜香。以红薯粉丝和肉末为主料，富含碳水化合物与蛋白质，能快速补充能量。制作难度中等，步骤清晰，对新手比较友好，全程约需 20 分钟即可完成。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 791,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E8%9A%82%E8%9A%81%E4%B8%8A%E6%A0%91.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "快手菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "猪肉末",
+        "raw_name": "猪肉末",
+        "amount": 150.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "红薯粉丝",
+        "raw_name": "红薯粉丝",
+        "amount": 80.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜末",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "水",
+        "raw_name": "清水",
+        "amount": 300.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜末",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "郫县豆瓣酱",
+        "raw_name": "郫县豆瓣酱",
+        "amount": 15.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "葱",
+        "raw_name": "小葱",
+        "amount": null,
+        "unit": null,
+        "role": "optional",
+        "sort_order": 9
+      }
+    ],
+    "steps": [
+      "红薯粉丝提前泡软，泡水时间为 20 分钟，备用",
+      "将蒜、姜分别剁碎，备用",
+      "锅烧热，加入 10ml 食用油，加入蒜末、姜末炒香",
+      "加入猪肉末翻炒至肉色发白且微微出油",
+      "加入郫县豆瓣酱，炒至红油析出",
+      "加入生抽和老抽，翻炒均匀",
+      "倒入 300ml 清水，煮沸",
+      "放入泡软沥干的粉丝，用筷子轻轻拨动防止粘连",
+      "中小火煮约 5 分钟，直至粉丝完全吸收汤汁、呈现微微收干状态",
+      "依据口味可撒入小葱末，关火装盘"
+    ]
+  },
+  {
+    "id": "7e2a28fb-797e-54d9-ac52-4590aa2ade26",
+    "title": "香干肉丝",
+    "description": "香干肉丝是一道咸香下饭的家常小炒，肉丝嫩滑，香干柔韧，青椒爽脆。富含动物性与植物性双重蛋白质，搭配青椒补充维生素。难度适中，新手稍加练习即可掌握，预计制作时长约 30 分钟。",
+    "cover_image": null,
+    "category": "荤菜",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 25,
+    "total_min": 30,
+    "servings": 1,
+    "calories": 472,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%82%89%E4%B8%9D.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "荤菜",
+      "下饭菜"
+    ],
+    "ingredients": [
+      {
+        "name": "肉",
+        "raw_name": "肉量",
+        "amount": 100.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "青椒",
+        "raw_name": "青椒的数量",
+        "amount": 5.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "香干",
+        "raw_name": "香干",
+        "amount": 75.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "淀粉",
+        "raw_name": "淀粉",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐量",
+        "amount": 3.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "鸡精",
+        "raw_name": "鸡精",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      }
+    ],
+    "steps": [
+      "肉丝（没有肉丝，自己切）用生抽(3ml)，生粉混合均匀待用。",
+      "将青椒洗净，再用滚刀手法切好备用。",
+      "大蒜横切成片，香干切丝。",
+      "淀粉与水(10ml)混合，搅拌均匀。",
+      "干净锅 15ml 油，不用等油热就倒入肉丝慢慢划散，肉丝熟了，立马捞出，留油到锅里。",
+      "将蒜片和香干放入锅中，加入 2ml 生抽，翻炒均匀。",
+      "2-3 分钟，看火大小，将青椒丝放入锅中混合，翻炒。",
+      "1 分钟后，放入肉丝混合。",
+      "倒入淀粉与水的混合物勾芡，加入盐 3g，鸡精 2g，翻炒 2-3 分钟出锅。",
+      "成品。 注意，不同的锅具或者灶台，会影响翻炒的时间，建议，不确定是否熟了，可以试吃下。"
+    ]
+  },
+  {
+    "id": "a341da40-95e3-5fb4-8d3c-10d694f9798c",
+    "title": "蛋炒饭",
+    "description": "一道家常蛋炒饭，金黄的蛋丝裹着粒粒分明的米饭，搭配火腿、胡萝卜和黄瓜，口感丰富，咸香适口。鸡蛋提供优质蛋白，胡萝卜增添维生素，碳水化合物带来充足能量。制作步骤稍多，但新手按流程操作也能成功，全程大约需要 25 分钟。",
+    "cover_image": null,
+    "category": "主食",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 20,
+    "total_min": 25,
+    "servings": 1,
+    "calories": 853,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E8%9B%8B%E7%82%92%E9%A5%AD.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "主食"
+    ],
+    "ingredients": [
+      {
+        "name": "午餐肉",
+        "raw_name": "午餐肉",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "卤肉",
+        "raw_name": "卤肉...等熟肉",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "火腿",
+        "raw_name": "火腿",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "米饭",
+        "raw_name": "冷饭",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "腊肠",
+        "raw_name": "腊肠",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 5
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "胡椒粉",
+        "raw_name": "胡椒粉",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "葱",
+        "raw_name": "香葱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "食用油",
+        "raw_name": "油",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "胡萝卜",
+        "raw_name": "胡萝卜",
+        "amount": null,
+        "unit": null,
+        "role": "optional",
+        "sort_order": 11
+      },
+      {
+        "name": "黄瓜",
+        "raw_name": "黄瓜",
+        "amount": null,
+        "unit": null,
+        "role": "optional",
+        "sort_order": 12
+      }
+    ],
+    "steps": [
+      "米饭提前用铲子铲成小块",
+      "火腿肠、胡萝卜、黄瓜等根据需求切片或者块状",
+      "如果家里有熟肉 准备好味道更佳",
+      "将蛋白，蛋黄分开，分别打入一个大碗里，各自搅匀。注意，不要在这一步加盐。",
+      "大火热锅，待锅里冒烟放入食用油，放入蛋白，待主体凝固后盛出备用。",
+      "如果油够，则直接放入蛋黄，如果油不够则放入食用油并等其升温到大火热锅",
+      "待主体凝固后，将火调至中小火，倒入火腿肠、熟肉，胡萝卜、黄瓜等备料、翻炒 10 秒钟（到爆香）",
+      "重新倒入蛋白，翻炒 5s 钟，迅速倒入米饭大火翻炒，为的就是每一粒饭都裹上鸡蛋。",
+      "翻炒过程中将米饭的块状捣碎、这一步过程会比较长、待米饭全部捣碎再翻炒均匀即可",
+      "调至小火、加盐、胡椒粉、生抽",
+      "进一步翻炒均匀，能看到一些米饭在锅里有“跳起来”的时候其实就已经差不多了",
+      "最后倒入香葱再翻炒 10s",
+      "关火、盛入碗中"
+    ]
+  },
+  {
+    "id": "ee7c6a18-bb4d-5cbb-b642-52e53f2f411d",
+    "title": "扬州炒饭",
+    "description": "这是一道配料丰富的升级版炒饭，米饭粒粒分明，鸡蛋嫩滑，搭配虾仁、午餐肉和蔬菜丁，口感层次鲜明，属于淮扬菜系中的经典主食。富含优质蛋白、碳水化合物和多种维生素，营养均衡。步骤虽多但操作直观，对初级烹饪者也较为友好，只需耐心备料。预计制作时长约 1 小时。",
+    "cover_image": null,
+    "category": "主食",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 1769,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E6%89%AC%E5%B7%9E%E7%82%92%E9%A5%AD/%E6%89%AC%E5%B7%9E%E7%82%92%E9%A5%AD.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "主食",
+      "快手菜"
+    ],
+    "ingredients": [
+      {
+        "name": "午餐肉",
+        "raw_name": "午餐肉罐头",
+        "amount": 150.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "玉米",
+        "raw_name": "玉米粒",
+        "amount": 30.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "米饭",
+        "raw_name": "冷饭",
+        "amount": 500.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "胡萝卜",
+        "raw_name": "胡萝卜",
+        "amount": 30.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "虾",
+        "raw_name": "冷冻去头去皮基围虾",
+        "amount": 10.0,
+        "unit": "只",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "青豆",
+        "raw_name": "青豆",
+        "amount": 30.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 5
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 6
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 12.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": 1.0,
+        "unit": "根",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "食用油",
+        "raw_name": "油",
+        "amount": 30.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      }
+    ],
+    "steps": [
+      "胡萝卜切丁 0.2cm*0.2cm*0.2cm，备用",
+      "午餐肉切丁 0.2cm*0.2cm*0.2cm，备用",
+      "葱分别取葱白和葱绿，各切成 0.25-0.5cm 的小段，分开备用",
+      "在碗中打入鸡蛋液，均匀搅拌，备用",
+      "将胡萝卜，青豆，玉米粒煮熟捞出，备用（水别倒）",
+      "将虾煮熟，捞出备用（水可以倒了）",
+      "热锅热油，可以参考[学习炒与煎](https://howtocook.aiursoft.com/Tips/Detail/10)中的热锅双油（提示：第二次倒油需使用 20-30ml 油，等到第二次凉油热了以后，缓慢倒入鸡蛋（控制碗到油直接的流注直径大约在 0.5cm）不要搅拌）",
+      "鸡蛋凝固后立刻捞出，备用",
+      "将午餐肉，青豆，胡萝卜，玉米粒，虾倒入锅中翻炒 1-2 分钟，装盘备用",
+      "水冲一下锅，将杂物冲干净，保证锅内干净（可以有油但是不能有杂质）",
+      "热锅热油(10ml)，将葱白放入爆香",
+      "调至小火（如果油温过高可以关火 1-2 分钟），放入米饭，用铲子快速砸击米饭并翻炒，保证米饭均匀沾到油且粒粒分明",
+      "倒入鸡蛋，继续砸击，使鸡蛋碎开并与米饭充分混合",
+      "转大火，倒入其他所有备用配料，快速翻炒 1-2 分钟",
+      "撒入盐，并翻炒至充分混合",
+      "撒入葱绿，翻炒 1 分钟",
+      "关火，装盘"
+    ]
+  },
+  {
+    "id": "54992fa2-9b9c-568d-91d1-0016782fb6c3",
+    "title": "西红柿鸡蛋挂面",
+    "description": "西红柿鸡蛋挂面是一道家常快手面食，酸甜咸鲜，汤汁浓郁，面条劲道，属于融入北方风味的日常主食。鸡蛋提供优质蛋白，西红柿富含番茄红素和维生素，搭配碳水主食，营养均衡。操作简单，步骤清晰，对新手友好，从备料到完成大约只需 20 分钟。",
+    "cover_image": null,
+    "category": "主食",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 654,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%8C%82%E9%9D%A2/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%8C%82%E9%9D%A2.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "主食",
+      "快手菜"
+    ],
+    "ingredients": [
+      {
+        "name": "番茄",
+        "raw_name": "西红柿",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "青椒",
+        "raw_name": "青椒",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "面条",
+        "raw_name": "挂面",
+        "amount": 1.0,
+        "unit": "把",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "生抽",
+        "raw_name": "酱油",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "糖",
+        "raw_name": "白砂糖",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油的用量为",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "香油",
+        "raw_name": "香油",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "鸡精",
+        "raw_name": "鸡精",
+        "amount": 3.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 11
+      }
+    ],
+    "steps": [
+      "小葱洗净并切成葱花",
+      "西红柿切块儿，如果不太会切建议先百度一下~",
+      "青椒切成菱形块",
+      "生鸡蛋打入一个小碗并打散，如果鸡蛋有点腥味可以加 2g 白醋去腥 ![食材预处理](./pretreatFood.jpg)",
+      "起锅烧热，倒入 15~20g 食用油，鸡蛋炒嫩滑就得多一点油，同时为后面煸炒西红柿留一些底油",
+      "待油温到七成热时（手掌隔大概 10cm，能感觉到热），倒入蛋液快速划散",
+      "鸡蛋滑到凝固后，一点不会有蛋液了后倒入小碗备用，此处留一些底油 ![炒熟的鸡蛋](./fryEgg.jpg) > 鸡蛋没有拍照用网图来代替吧",
+      "锅中留底油后先加入葱白、蒜末炒香",
+      "加入西红柿块、青椒，待西红柿炒出一点汁水",
+      "此时速速加入 5g 酱油和 2g 白砂糖",
+      "翻炒十几秒后加入一碗清水（刚刚好即将没过西红柿即可）",
+      "煮沸后加入炒好的鸡蛋，加入蚝油 5g 或者 2g 鸡精用于提鲜",
+      "中小火收汁，期间要搅拌防止粘锅，收汁到下图后加一点葱花（剩下的葱绿部分）和香油（不加也可以），臊子制作完成 ![西红柿鸡蛋臊子](./tomato.jpg)",
+      "可以不用洗锅，直接加清水 500ml",
+      "煮沸加入挂面，挂面煮软后加入 100ml 清水",
+      "再次煮沸后，若面条飘起来了，再加入 100ml 清水",
+      "煮沸后看面条两侧是否呈透明状，透明状则熟了",
+      "捞面到臊子碗中，拌面即可啦~ ![西红柿鸡蛋面](./tomatoNoodle.jpg)"
+    ]
+  },
+  {
+    "id": "0ed63305-9f3a-5027-8599-a473e499a439",
+    "title": "葱油拌面",
+    "description": "葱油拌面是一道经典的上海家常面点，以独特的葱油香味著称，做法简单快捷。富含碳水化合物和脂肪，能快速补充能量。一般初学者只需 20 分钟即可完成，非常适合作为日常快手晚餐。",
+    "cover_image": null,
+    "category": "主食",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 355,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E8%91%B1%E6%B2%B9%E6%8B%8C%E9%9D%A2.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "主食",
+      "快手菜"
+    ],
+    "ingredients": [
+      {
+        "name": "葱油酱汁",
+        "raw_name": "葱油酱汁",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "面条",
+        "raw_name": "干面条",
+        "amount": 80.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 60.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "糖",
+        "raw_name": "白糖",
+        "amount": 15.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 20.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "葱",
+        "raw_name": "小葱",
+        "amount": 100.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 100.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      }
+    ],
+    "steps": [
+      "将 小葱 洗净，切成长段（约 5-7 cm）。葱白和葱绿可以分开。",
+      "锅中加入 100 ml 食用油，中火烧热。先放入葱白段，煸炒至微黄。",
+      "加入葱绿段，转小火，继续煸炒。",
+      "保持小火，耐心煸炒约 15-20 分钟，直至葱段变得焦黄酥脆。",
+      "将焦黄的葱段捞出（葱油保留在锅中）。",
+      "在锅中的葱油中，加入 60 ml 生抽，20 ml 老抽，15 g 白糖。小火加热并搅拌，约 1 分钟，至糖溶解，酱汁混合均匀。立即关火。将制作好的葱油酱汁倒入容器中，放凉后密封保存。",
+      "取 80 g 干面条。",
+      "锅中加入 1000 ml 饮用水，大火烧开。",
+      "放入 面条，根据面条包装说明，煮至熟透（通常 3-8 分钟，以包装说明为准）。",
+      "将 煮好的 面条 捞出，沥干水分，放入碗中。",
+      "在装有 面条 的碗中，加入 15 ml 之前做好的 葱油酱汁。",
+      "可以加入之前炸好的葱段（可选）。",
+      "用 筷子 快速搅拌均匀，即可食用。"
+    ]
+  },
+  {
+    "id": "21f69728-2073-5ee8-a98e-9353880198be",
+    "title": "炸酱面",
+    "description": "炸酱面是一道酱香浓郁、面条劲道的传统北京家常面食，搭配清爽菜码，咸甜适口。主要营养来自瘦肉蛋白质和蔬菜维生素，能为人体提供充足能量。做法对新手友好，预计制作时长约 30 分钟，熟练掌握后可通过备菜与炒酱并行进一步缩短时间。",
+    "cover_image": null,
+    "category": "主食",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 25,
+    "total_min": 30,
+    "servings": 1,
+    "calories": 1272,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E7%82%B8%E9%85%B1%E9%9D%A2.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "主食"
+    ],
+    "ingredients": [
+      {
+        "name": "肉丁",
+        "raw_name": "肉丁",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "肉末",
+        "raw_name": "肉末",
+        "amount": 150.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "面条",
+        "raw_name": "面条",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "甜面酱",
+        "raw_name": "甜面酱",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": 15.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "豆瓣酱",
+        "raw_name": "豆瓣酱",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      }
+    ],
+    "steps": [
+      "菜码切丝备用。",
+      "葱切碎。油锅烧热，下葱和肉，炒至肉完全熟透（无红色）",
+      "下豆瓣酱和甜面酱，继续炒至微微粘稠。盛出，得到*炸酱*。",
+      "取大碗，加凉水备用。",
+      "煮面条至断生（无白芯），盛入第 4 步装有凉水的碗中。",
+      "立即控水捞出，盛入干净的碗中。",
+      "取第 3 步炸酱，倒入碗中，拌匀。然后取第 1 步菜码，倒入碗中，拌匀。"
+    ]
+  },
+  {
+    "id": "d126f8dc-eeda-526e-b7ad-01cbefcb4f74",
+    "title": "蛋包饭",
+    "description": "以嫩滑蛋皮包裹茄汁炒饭，口感丰富，酸甜开胃，是一道经典的日式家庭料理。富含蛋白质、碳水和多种维生素，营养均衡。包裹蛋皮需要一点技巧，但整体难度适中，新手也可尝试，从准备到完成约需 25 分钟。",
+    "cover_image": null,
+    "category": "主食",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 20,
+    "total_min": 25,
+    "servings": 1,
+    "calories": 695,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E8%9B%8B%E5%8C%85%E9%A5%AD.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "主食"
+    ],
+    "ingredients": [
+      {
+        "name": "洋葱",
+        "raw_name": "洋葱",
+        "amount": 30.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "牛奶",
+        "raw_name": "牛奶",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "玉米",
+        "raw_name": "玉米粒",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "米饭",
+        "raw_name": "米饭",
+        "amount": 200.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "胡萝卜",
+        "raw_name": "胡萝卜",
+        "amount": 30.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "鸡胸肉",
+        "raw_name": "鸡胸肉",
+        "amount": 50.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 5
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 2.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 6
+      },
+      {
+        "name": "火腿肠",
+        "raw_name": "火腿肠",
+        "amount": null,
+        "unit": null,
+        "role": "secondary",
+        "sort_order": 7
+      },
+      {
+        "name": "番茄酱",
+        "raw_name": "番茄酱",
+        "amount": 20.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      }
+    ],
+    "steps": [
+      "洋葱、胡萝卜、火腿肠或鸡胸肉切成小丁，备用",
+      "热锅，锅中倒入 10ml 食用油，等待 10 秒加热",
+      "先放入洋葱丁翻炒 1 分钟，出香味后加入胡萝卜、玉米粒、青豆继续翻炒 2 分钟",
+      "加入火腿肠或鸡胸肉丁，炒至变色",
+      "加入米饭炒散后，加入番茄酱 20ml，翻炒均匀，炒饭完成，盛出备用",
+      "鸡蛋打散，加入 10ml 牛奶搅匀",
+      "锅中放入 5ml 食用油，倒入蛋液，轻晃锅底让蛋液均匀铺满锅面",
+      "用小火加热，待蛋液表面半熟状态时，将炒饭放入蛋液中央",
+      "用铲子将蛋皮折叠包住米饭，形成椭圆形状",
+      "用锅铲轻轻推至盘中，整理外形，可在表面挤上少量番茄酱装饰"
+    ]
+  },
+  {
+    "id": "da02da7b-b5a6-5958-9dd6-6b0e6c904c98",
+    "title": "韩式拌饭",
+    "description": "![韩式拌饭](./韩式拌饭.png) 韩式拌饭是一道色彩缤纷、口感丰富的韩国家常料理，甜辣酱汁包裹着米饭、蔬菜、牛肉和溏心蛋，拌匀后一口满足。多种蔬菜提供维生素和膳食纤维，牛肉和鸡蛋补充优质蛋白，营养均衡。制作简单但备菜步骤稍多，新手也能从容完成，从准备到上桌大约需要 45 分钟。",
+    "cover_image": null,
+    "category": "主食",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 40,
+    "total_min": 45,
+    "servings": 1,
+    "calories": 1080,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E9%9F%A9%E5%BC%8F%E6%8B%8C%E9%A5%AD/%E9%9F%A9%E5%BC%8F%E6%8B%8C%E9%A5%AD.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "主食"
+    ],
+    "ingredients": [
+      {
+        "name": "火锅牛肉卷",
+        "raw_name": "火锅牛肉卷",
+        "amount": 6.0,
+        "unit": "卷",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "米饭",
+        "raw_name": "米饭",
+        "amount": 1.0,
+        "unit": "碗",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "胡萝卜",
+        "raw_name": "胡萝卜 1",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "芝麻",
+        "raw_name": "芝麻",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "蘑菇",
+        "raw_name": "蘑菇",
+        "amount": 50.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "西葫芦",
+        "raw_name": "西葫芦",
+        "amount": 50.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 5
+      },
+      {
+        "name": "豆芽",
+        "raw_name": "豆芽",
+        "amount": 1.0,
+        "unit": "把",
+        "role": "main",
+        "sort_order": 6
+      },
+      {
+        "name": "雪碧",
+        "raw_name": "雪碧",
+        "amount": 2.0,
+        "unit": "瓶",
+        "role": "main",
+        "sort_order": 7
+      },
+      {
+        "name": "韩式辣酱",
+        "raw_name": "韩式辣酱",
+        "amount": 25.0,
+        "unit": "ml",
+        "role": "main",
+        "sort_order": 8
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 1.0,
+        "unit": "颗",
+        "role": "main",
+        "sort_order": 9
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "芝麻油",
+        "raw_name": "芝麻油",
+        "amount": 20.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 11
+      }
+    ],
+    "steps": [
+      "蔬菜清洗 切丝 放锅中翻炒 食材变软 便可称出",
+      "煮水 等沸腾时 焯牛肉卷 只需煮熟 大概三分钟即可捞出",
+      "煎[溏心蛋](../../breakfast/溏心蛋.md)",
+      "将[米饭](../../staple/米饭/电饭煲蒸米饭.md)放在一个碗里 然后倒扣在大碗",
+      "将准备好的蔬菜和肉卷依次绕圈放在米饭上面 将煎蛋放中间",
+      "备酱汁（提示：10ml 韩式辣酱（甜辣口）+ 5ml 生抽 + 两瓶盖雪碧（减肥的话 可以放无糖雪碧）+ 10g 芝麻 + 5ml 芝麻油）（提示：搅拌上述酱汁，可以再加生抽和盐）",
+      "将备好的酱汁倒在摆好盘的碗中"
+    ]
+  },
+  {
+    "id": "6fbfd38c-e857-5a2f-bb81-2b1bf9b950a7",
+    "title": "照烧鸡腿饭",
+    "description": "照烧鸡腿饭是一道甜咸适口的下饭菜，鸡腿煎得焦香后融入浓郁酱汁，口感嫩滑入味。鸡腿肉富含优质蛋白，搭配西兰花和胡萝卜能补充膳食纤维与维生素。制作稍需一点去骨技巧，但整体不复杂，新手跟着步骤也能成功。从备料到出锅，大约 30 分钟就能端上餐桌。",
+    "cover_image": null,
+    "category": "主食",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 25,
+    "total_min": 30,
+    "servings": 1,
+    "calories": 1670,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/staple/%E7%85%A7%E7%83%A7%E9%B8%A1%E8%85%BF%E9%A5%AD.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "主食"
+    ],
+    "ingredients": [
+      {
+        "name": "米饭",
+        "raw_name": "米饭",
+        "amount": 300.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "胡萝卜",
+        "raw_name": "胡萝卜",
+        "amount": 50.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "蜂蜜",
+        "raw_name": "蜂蜜",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "西兰花",
+        "raw_name": "西兰花",
+        "amount": 50.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "鸡腿",
+        "raw_name": "鸡腿",
+        "amount": 500.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "黑椒碎",
+        "raw_name": "黑椒碎",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 5
+      },
+      {
+        "name": "黑椒粉",
+        "raw_name": "黑椒粉",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 6
+      },
+      {
+        "name": "姜",
+        "raw_name": "生姜",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "水",
+        "raw_name": "清水",
+        "amount": 30.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 30.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.5,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 11
+      },
+      {
+        "name": "老抽",
+        "raw_name": "老抽",
+        "amount": 12.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 12
+      },
+      {
+        "name": "蒜",
+        "raw_name": "大蒜",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 13
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 15.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 14
+      }
+    ],
+    "steps": [
+      "取一只鸡腿，鸡皮朝下放在砧板上",
+      "用刀尖沿着鸡腿骨头的轮廓轻轻划开，从一端到另一端",
+      "用手指或刀背慢慢推开鸡肉，让骨头暴露出来。如果遇到筋膜，用刀尖切断",
+      "当鸡肉完全分离后，握住骨头一端，轻轻扭转并拔出",
+      "重复上述步骤将所有鸡腿去骨",
+      "去骨鸡腿加入黑胡椒粉、黑胡椒碎、盐、姜片腌制 5 分钟",
+      "碗里加入料酒、生抽、蜂蜜、老抽清水拌匀",
+      "蔬菜焯水 1-2 分钟煮熟捞起",
+      "热锅放油 15 ml 放入拍碎的大蒜爆香",
+      "放入鸡腿中小火煎至两面金黄，如果感觉锅中太干，补 5-10 ml 油",
+      "加入调好的酱汁，盖好盖子中小火（在燃气灶上使用小火）焖 5-10 分钟熟透，酱汁浓稠起泡即可",
+      "切件，和蔬菜一起摆在饭面，淋入煎鸡腿的酱汁就可以慢慢享用啦"
+    ]
+  },
+  {
+    "id": "85518ca2-a065-55cf-b2d1-963aa8568095",
+    "title": "西红柿鸡蛋汤",
+    "description": "西红柿鸡蛋汤是一道酸甜开胃、口感滑嫩的家常汤品，做法极简，属于老少皆宜的大众菜肴。富含番茄红素、维生素 C 和优质蛋白质，营养均衡易吸收。对新手非常友好，快手省时，预计制作时长 大约 15 分钟。",
+    "cover_image": null,
+    "category": "汤羹",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 258,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%B1%A4.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "汤羹",
+      "快手菜",
+      "汤羹"
+    ],
+    "ingredients": [
+      {
+        "name": "番茄",
+        "raw_name": "西红柿",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 15.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜共",
+        "amount": 15.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "香油",
+        "raw_name": "香油",
+        "amount": 2.0,
+        "unit": "滴",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "味精",
+        "raw_name": "味素",
+        "amount": 5.0,
+        "unit": "克",
+        "role": "optional",
+        "sort_order": 7
+      }
+    ],
+    "steps": [
+      "将西红柿洗净，切块。",
+      "葱姜蒜切碎。",
+      "鸡蛋打到碗中，用筷子（或打蛋器）搅拌均匀。",
+      "热锅，并放入 15 毫升的油，待能从油中看到冒出一丝烟时，放入葱姜蒜翻炒 30 秒。",
+      "放入西红柿翻炒 1 分钟。",
+      "倒入水，水的高度大约为锅内菜品高度的 1.2 倍，并放入盐。",
+      "待开锅后，将鸡蛋液放入，并用筷子将鸡蛋打散，放入味素和香油。",
+      "等待 30 秒，关火出锅。"
+    ]
+  },
+  {
+    "id": "e7e16d54-0754-5de0-bc1a-9fa349b4e905",
+    "title": "紫菜蛋花汤",
+    "description": "紫菜蛋花汤是一道清淡鲜美的家常汤品，属于中式简易汤菜。紫菜富含碘、钙和膳食纤维，鸡蛋提供优质蛋白质，二者搭配营养均衡。做法非常简单，对新手友好，从准备到出锅仅需约 20 分钟。",
+    "cover_image": null,
+    "category": "汤羹",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 217,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B1%A4.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "汤羹",
+      "快手菜",
+      "汤羹"
+    ],
+    "ingredients": [
+      {
+        "name": "干紫菜",
+        "raw_name": "干紫菜",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "紫菜",
+        "raw_name": "紫菜",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 2,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "水",
+        "raw_name": "水",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱花",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "食用油",
+        "raw_name": "油",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "虾仁",
+        "raw_name": "虾仁",
+        "amount": null,
+        "unit": null,
+        "role": "optional",
+        "sort_order": 7
+      }
+    ],
+    "steps": [
+      "干紫菜用清水泡 15 分钟，捞起沥干水份备用。",
+      "热锅，倒入 1.5 升清水、5ml 油、2g 盐。待水开后放入紫菜。",
+      "紫菜烧开后 3 分钟，将打好的蛋液徐徐倒入锅内，30 秒既可起锅。",
+      "撒上葱花，转小火 20 秒。",
+      "关火，出锅前放入几滴香油，也有的会放入一点虾皮，味道也不错。"
+    ]
+  },
+  {
+    "id": "c763e6be-0f37-501c-8e8b-fb035fd16206",
+    "title": "玉米排骨汤",
+    "description": "玉米排骨汤是一道鲜美清甜的家常汤品，排骨软烂，玉米和胡萝卜带来自然甜味。富含蛋白质、维生素和膳食纤维，营养均衡。做法简单，对新手友好，只需将排骨焯水煸香后慢炖约一小时即可完成。从备菜到出锅大约需要一个半小时。",
+    "cover_image": null,
+    "category": "汤羹",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 1724,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "汤羹",
+      "快手菜",
+      "汤羹"
+    ],
+    "ingredients": [
+      {
+        "name": "排骨",
+        "raw_name": "排骨",
+        "amount": 500.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "玉米",
+        "raw_name": "玉米一根",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "胡萝卜",
+        "raw_name": "胡萝卜一根",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "姜",
+        "raw_name": "生姜",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "水",
+        "raw_name": "开水",
+        "amount": 1000.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "盐",
+        "raw_name": "食用盐",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "葱",
+        "raw_name": "大葱小半根",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "醋",
+        "raw_name": "醋",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "黑胡椒粉",
+        "raw_name": "黑胡椒粉",
+        "amount": 4.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 10
+      }
+    ],
+    "steps": [
+      "大葱切成 3-4cm 的大段，用刀背拍一下",
+      "玉米剁成小块",
+      "胡箩卜切成滚刀块",
+      "生姜去皮切大片",
+      "新鲜的排骨砍成小块",
+      "排骨凉水下锅，放入大葱、生姜、料酒开始焯水，大火烧开，撇去浮沫，捞出排骨，沥干水分",
+      "热锅凉油，切大片的生姜和排骨一起下锅煸炒，待排骨表面微微焦黄，放入醋（可加速肉质软烂），继续煸炒一分钟",
+      "冲入开水，一次给足，之后就不要再加了，大火烧开",
+      "先下入玉米，放入胡椒粉，盖盖小火炖二十分钟，然后放入胡萝卜，盖盖继续小火炖四十分钟",
+      "调味很简单，出锅前三分钟，除了盐什么都不用放，最后撒上一把小葱花即可 ![玉米排骨汤-预览图-1](./玉米排骨汤.jpeg)"
+    ]
+  },
+  {
+    "id": "e5cdedcd-60e3-5c6f-ac49-a6fbdc3206be",
+    "title": "皮蛋瘦肉粥",
+    "description": "皮蛋瘦肉粥是广东经典的家常粥品，粥底绵密顺滑，皮蛋的醇香与瘦肉的鲜嫩融合，口感温润鲜美。它富含碳水化合物和优质蛋白质，搭配蔬菜，营养较为均衡，易于消化吸收。这道粥步骤虽多，但操作直观，新手跟着流程也能顺利完成，预计制作时长约 1.5 小时，借助电饭锅的预约或保温功能，作为早餐尤为方便。",
+    "cover_image": null,
+    "category": "汤羹",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 776,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E7%9A%AE%E8%9B%8B%E7%98%A6%E8%82%89%E7%B2%A5.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "汤羹",
+      "快手菜",
+      "汤羹"
+    ],
+    "ingredients": [
+      {
+        "name": "大米",
+        "raw_name": "大米",
+        "amount": 150.0,
+        "unit": "ml",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "生菜",
+        "raw_name": "生菜",
+        "amount": 4.0,
+        "unit": "叶",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "瘦肉",
+        "raw_name": "瘦肉",
+        "amount": 100.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "皮蛋",
+        "raw_name": "皮蛋",
+        "amount": 2.0,
+        "unit": "颗",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "饮用水",
+        "raw_name": "饮用水",
+        "amount": 1.0,
+        "unit": "升",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "香菜",
+        "raw_name": "香菜",
+        "amount": 1.0,
+        "unit": "棵",
+        "role": "main",
+        "sort_order": 5
+      },
+      {
+        "name": "姜",
+        "raw_name": "生姜",
+        "amount": 1.0,
+        "unit": "拇指",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "生抽",
+        "raw_name": "酱油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "胡椒粉",
+        "raw_name": "胡椒粉",
+        "amount": 1.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "葱",
+        "raw_name": "小葱",
+        "amount": 1.0,
+        "unit": "棵",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 11
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 12
+      }
+    ],
+    "steps": [
+      "大米 - 洗净 - 放入电饭锅内胆 - 加入 1 升 饮用水",
+      "瘦肉 - 洗净 - 简易晾去水分 - 加入 10ml 食用油 - 揉搓均匀 - 放入电饭锅内胆",
+      "皮蛋 - 去壳 - 洗净 - 对半切开 - 分离蛋白蛋黄 - 蛋白简单切碎块 - 蛋黄揉碎 - 放入电饭锅内胆",
+      "生姜 - 洗净 - 削皮 - 去除枯黄枯黑无法食用部分 - 切丝 - 放入电饭锅内胆",
+      "小葱 - 洗净 - 去除根部 - 去除枯黄枯黑无法食用部分 - 切碎 - 放入小碗备用",
+      "香菜 - 洗净 - 去除根部 - 去除枯黄枯黑无法食用部分 - 切碎 - 放入小碗备用",
+      "生菜 - 洗净 - 去除根部 - 去除枯黄枯黑无法食用部分 - 切碎 - 放入小碗备用",
+      "酱油 + 蚝油 + 盐 + 胡椒粉 - 搅拌均匀 - 放入小碗备用",
+      "主料 - 使用电饭锅煮粥模式煮熟",
+      "配料 - 待主料煮熟后，生菜单独过一次热水，并与其余配料一同开盖加入主料中搅拌均匀",
+      "酱料 - 待主料煮熟后，与其余配料一同开盖加入主料中搅拌均匀"
+    ]
+  },
+  {
+    "id": "3f678d45-4776-5f7b-ba73-7832146baf95",
+    "title": "番茄牛肉蛋花汤",
+    "description": "番茄牛肉蛋花汤是一道酸甜开胃的家常汤品，口感鲜嫩顺滑。牛肉富含优质蛋白和铁，番茄提供番茄红素和维生素 C，鸡蛋则补充卵磷脂。做法简单，新手也能轻松掌握，通常大约半 小时就能端上餐桌。",
+    "cover_image": null,
+    "category": "汤羹",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 262,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E7%95%AA%E8%8C%84%E7%89%9B%E8%82%89%E8%9B%8B%E8%8A%B1%E6%B1%A4.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "汤羹",
+      "快手菜",
+      "汤羹"
+    ],
+    "ingredients": [
+      {
+        "name": "牛肉",
+        "raw_name": "牛肉用量为",
+        "amount": 150.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "番茄",
+        "raw_name": "番茄用量为",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋用量为",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐用量为",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "胡椒粉",
+        "raw_name": "胡椒粉用量为",
+        "amount": 0.5,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 7
+      }
+    ],
+    "steps": [
+      "牛肉切成薄片",
+      "番茄切成小块",
+      "葱切成葱花",
+      "姜切成姜片",
+      "蒜剁成蒜泥",
+      "牛肉放入碗中",
+      "加盐、胡椒粉腌制 15-20 分钟",
+      "加水煮开",
+      "加入姜片和牛肉片，煮至牛肉变色",
+      "加入番茄块，煮至番茄变软",
+      "打散鸡蛋液，缓慢地倒入锅中，用筷子搅拌形成蛋花",
+      "加入盐和胡椒粉调味",
+      "最后加入葱花，即可出锅"
+    ]
+  },
+  {
+    "id": "d3b5551f-90f5-57de-a62a-41d72d42e009",
+    "title": "太阳蛋",
+    "description": "太阳蛋是一道用微波炉快速制成的家常早餐。口感嫩滑，蛋清凝固、蛋黄微溏，属于典型的快手菜。鸡蛋富含优质蛋白和多种维生素，易于消化吸收。做法非常简单，对新手友好。使用可控火候微波炉只需 3 分钟就能完成，不可控火候的也仅需几分钟反复加热。",
+    "cover_image": null,
+    "category": "早餐",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 3,
+    "cook_min": 5,
+    "total_min": 3,
+    "servings": 1,
+    "calories": 113,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/breakfast/%E5%A4%AA%E9%98%B3%E8%9B%8B.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "早餐",
+      "快手菜",
+      "早餐"
+    ],
+    "ingredients": [
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋的用量为",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐的用量为",
+        "amount": 1.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 1
+      },
+      {
+        "name": "食用油",
+        "raw_name": "油的用量为",
+        "amount": 5.0,
+        "unit": "mL",
+        "role": "seasoning",
+        "sort_order": 2
+      }
+    ],
+    "steps": [
+      "准备一个小碗，倒入在上一步计算好的油，撒盐，搅拌均匀。倾斜碗使油沾在碗表面。",
+      "取出一个鸡蛋，打入小碗。",
+      "蛋黄表面戳孔。牙签戳 5 个或筷子戳 1 个。",
+      "放入微波炉，中火 3 分钟。",
+      "准备一个小碗，倒入在上一步计算好的油，撒盐，搅拌均匀。倾斜碗使油沾在碗表面。",
+      "取出一个鸡蛋，打入小碗。",
+      "蛋黄表面戳孔。牙签戳 5 个或筷子戳 1 个。",
+      "放入微波炉，1 分钟。",
+      "while（太阳蛋 否 大面积成固体状） 用微波炉打(30s);"
+    ]
+  },
+  {
+    "id": "74501dff-a01b-5835-92e9-68ef701f6275",
+    "title": "美式炒蛋",
+    "description": "这是一道松软鲜嫩的美式家常蛋料理，加入牛奶后蛋花细密、口感绵润，富含优质蛋白和钙质。做法简单，对新手友好，从准备到出锅大约只需 20 分钟。",
+    "cover_image": null,
+    "category": "早餐",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 258,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/breakfast/%E7%BE%8E%E5%BC%8F%E7%82%92%E8%9B%8B.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "早餐",
+      "快手菜",
+      "早餐"
+    ],
+    "ingredients": [
+      {
+        "name": "牛奶",
+        "raw_name": "全脂牛奶",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 3.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "奶油",
+        "raw_name": "奶油",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 1.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "黄油",
+        "raw_name": "黄油",
+        "amount": 5.0,
+        "unit": "克",
+        "role": "seasoning",
+        "sort_order": 4
+      }
+    ],
+    "steps": [
+      "鸡蛋打入大碗中，加盐搅打至起泡，静置 15 分钟",
+      "黄油切小块入锅，倒入蛋液，开小火不断搅拌",
+      "黄油一融化，就快速翻动蛋液，将其打碎成细密状，在蛋液大体凝固前关火",
+      "加入牛奶搅拌 15 秒，至炒蛋湿润绵密，装盘"
+    ]
+  },
+  {
+    "id": "68723370-b099-5c1c-a714-432b5ff9ad0b",
+    "title": "牛奶燕麦",
+    "description": "一份高蛋白、高纤维的便捷营养早餐，将牛奶的滑润、燕麦的谷香与煎蛋的嫩脆巧妙结合，入口温热柔和、易于消化，饱腹感强。制作过程简单直接，对新手极为友好，全程约三分钟即可完成，搭配蔬果更添清爽。",
+    "cover_image": null,
+    "category": "早餐",
+    "cuisine": "家常菜",
+    "difficulty": "简单",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 421,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/breakfast/%E7%89%9B%E5%A5%B6%E7%87%95%E9%BA%A6.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "早餐",
+      "快手菜",
+      "早餐",
+      "新手友好"
+    ],
+    "ingredients": [
+      {
+        "name": "燕麦",
+        "raw_name": "燕麦",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "牛奶",
+        "raw_name": "牛奶",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "🍚 燕麦",
+        "raw_name": "🍚 燕麦",
+        "amount": 40.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "🍳 鸡蛋",
+        "raw_name": "🍳 鸡蛋",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "🥛 牛奶",
+        "raw_name": "🥛 牛奶",
+        "amount": 280.0,
+        "unit": "ml",
+        "role": "main",
+        "sort_order": 5
+      },
+      {
+        "name": "per",
+        "raw_name": "per",
+        "amount": null,
+        "unit": null,
+        "role": "secondary",
+        "sort_order": 6
+      }
+    ],
+    "steps": [
+      "将牛奶倒入早餐杯（冷的即可）",
+      "准备好 200ml 水，如果是直饮水直接加入燕麦，否则请烧开后加入燕麦",
+      "水沸后 2 分钟，燕麦煮好",
+      "煮好的燕麦捞出倒入牛奶中（尽量不要将煮燕麦的水也倒入牛奶，影响口感）",
+      "将燕麦替换为快煮燕麦",
+      "将牛奶倒入装有快煮燕麦的容器中并搅拌",
+      "将混合物放入微波炉中",
+      "中等火力微波 4 分钟",
+      "热锅，锅内放一层底油，油热后煎鸡蛋，每面煎 20s，考虑调底味（3g 椒盐，可选）",
+      "关火，装盘 烹饪基本 3 分钟 搞定，做完菜品都是常温，极易入口，一般每次 2 分钟吃完。 > 🥑 水果蔬菜，苏打饼干搭配食用更佳"
+    ]
+  },
+  {
+    "id": "8512f657-07f1-51b5-b371-bcb3fba94850",
+    "title": "鸡蛋三明治",
+    "description": "这是一道简单快手的西式简餐，吐司夹着绵密的鸡蛋酱和咸香培根，口感软嫩又带着焦香。鸡蛋富含优质蛋白，搭配培根和黄油能快速补充能量。操作非常友好，厨房新手也能轻松驾驭，全程只需 大约 10 分钟即可完成。",
+    "cover_image": null,
+    "category": "早餐",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 3,
+    "cook_min": 7,
+    "total_min": 10,
+    "servings": 1,
+    "calories": 560,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/breakfast/%E9%B8%A1%E8%9B%8B%E4%B8%89%E6%98%8E%E6%B2%BB.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "早餐",
+      "快手菜",
+      "早餐"
+    ],
+    "ingredients": [
+      {
+        "name": "吐司",
+        "raw_name": "吐司",
+        "amount": 2.0,
+        "unit": "片",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "培根",
+        "raw_name": "培根",
+        "amount": 2.0,
+        "unit": "片",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "蛋黄酱",
+        "raw_name": "蛋黄酱",
+        "amount": 20.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "鸡蛋",
+        "raw_name": "鸡蛋",
+        "amount": 1.0,
+        "unit": "个",
+        "role": "main",
+        "sort_order": 3
+      },
+      {
+        "name": "黑胡椒",
+        "raw_name": "黑胡椒",
+        "amount": 2.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 4
+      },
+      {
+        "name": "盐",
+        "raw_name": "盐",
+        "amount": 1.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "黄油",
+        "raw_name": "黄油",
+        "amount": 10.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 6
+      }
+    ],
+    "steps": [
+      "吐司切去四边，备用",
+      "鸡蛋煮熟，捣碎",
+      "混合鸡蛋、蛋黄酱、盐、黑胡椒",
+      "锅中加入黄油，煎熟培根",
+      "组装吐司，在两片吐司间加入制作好的鸡蛋酱及培根",
+      "四边形吐司切成三角形装盘"
+    ]
+  },
+  {
+    "id": "03267a35-67ff-56fd-b4e9-6326c6031f0a",
+    "title": "清蒸鲈鱼",
+    "description": "清蒸鲈鱼是一道粤式经典蒸菜，鱼肉细嫩爽滑，味道清淡鲜美，能最大程度保留鲈鱼的原汁原味。鲈鱼富含优质蛋白和 DHA，营养丰富且易于消化。这道菜操作简单，对新手非常友好，从备料到出锅大约只需三十分钟。",
+    "cover_image": null,
+    "category": "水产",
+    "cuisine": "家常菜",
+    "difficulty": "困难",
+    "prep_min": 5,
+    "cook_min": 15,
+    "total_min": 20,
+    "servings": 1,
+    "calories": 385,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "水产",
+      "快手菜"
+    ],
+    "ingredients": [
+      {
+        "name": "鲈鱼",
+        "raw_name": "鲈鱼 一条",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜 一块",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 1
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "盐",
+        "raw_name": "食用盐",
+        "amount": 5.0,
+        "unit": "g",
+        "role": "seasoning",
+        "sort_order": 3
+      },
+      {
+        "name": "葱",
+        "raw_name": "香葱 三根",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 4
+      },
+      {
+        "name": "蒸鱼豉油",
+        "raw_name": "蒸鱼豉油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      }
+    ],
+    "steps": [
+      "姜切片切丝、香葱的葱白切段，葱绿切丝，切丝后放入冷水浸泡备用。",
+      "鲈鱼处理好后洗净，用厨房纸擦干，两面分别划几刀，用盐洗掉鱼身的粘液，并用 10g 盐抹遍鱼身的内外，腌制 10 分钟以上。",
+      "补充一个鲈鱼改刀和摆盘的方法，改刀后可以让鲈鱼立起来蒸，均匀受热，同时吃起来更加方便，无需翻面。",
+      "![改刀](./改刀.jpg)",
+      "![清蒸鲈鱼-预览图-2](./摆盘.jpg)",
+      "鱼肚内塞上姜和葱白，鱼身也撒上姜和葱白，量为备用的一半。蒸鱼的碟子用筷子将鱼跟碟子隔开蒸",
+      "水烧热感觉到水温后放进入鱼",
+      "大火清蒸 10 分钟。",
+      "蒸好的鱼，用干净的盘子装起来并去除身上姜蒜",
+      "鱼身浇上 15ml 蒸鱼豉油",
+      "鱼身重新撒上姜和葱丝，锅内加上 10ml 食用油并烧热，将食用油淋至鱼身即可出菜 ![清蒸鲈鱼-预览图-3](./清蒸鲈鱼.jpg)"
+    ]
+  },
+  {
+    "id": "a66efdba-9d35-5583-a349-ba2e02d017cd",
+    "title": "白灼虾",
+    "description": "白灼虾是一道粤式经典快手菜，虾肉鲜甜弹嫩，原汁原味。虾本身富含优质蛋白和多种矿物质，搭配蘸料开胃不油腻。做法简单容错率高，对新手非常友好，从备料到出锅大约只需 15 分钟。",
+    "cover_image": null,
+    "category": "水产",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 519,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "水产",
+      "快手菜"
+    ],
+    "ingredients": [
+      {
+        "name": "洋葱",
+        "raw_name": "洋葱",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "活虾",
+        "raw_name": "活虾",
+        "amount": null,
+        "unit": null,
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "虾",
+        "raw_name": "虾",
+        "amount": 250.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 2
+      },
+      {
+        "name": "洋葱 一头",
+        "raw_name": "洋葱 一头",
+        "amount": null,
+        "unit": null,
+        "role": "secondary",
+        "sort_order": 3
+      },
+      {
+        "name": "芝麻",
+        "raw_name": "芝麻 一把",
+        "amount": null,
+        "unit": null,
+        "role": "secondary",
+        "sort_order": 4
+      },
+      {
+        "name": "姜",
+        "raw_name": "姜 一块",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 5
+      },
+      {
+        "name": "料酒",
+        "raw_name": "料酒",
+        "amount": 20.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 6
+      },
+      {
+        "name": "生抽",
+        "raw_name": "酱油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 7
+      },
+      {
+        "name": "葱",
+        "raw_name": "葱 一根",
+        "amount": null,
+        "unit": null,
+        "role": "seasoning",
+        "sort_order": 8
+      },
+      {
+        "name": "蒜",
+        "raw_name": "蒜",
+        "amount": 5.0,
+        "unit": "瓣",
+        "role": "seasoning",
+        "sort_order": 9
+      },
+      {
+        "name": "蚝油",
+        "raw_name": "蚝油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 10
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 11
+      },
+      {
+        "name": "香醋",
+        "raw_name": "香醋",
+        "amount": 10.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 12
+      }
+    ],
+    "steps": [
+      "洋葱切小块，姜切片，平铺平底锅。",
+      "活虾冲洗一下（去除虾线、剪刀减掉虾腿虾须子都是可选操作），控水，铺在平底锅的洋葱、姜片之上。",
+      "锅内倒入料酒，盖上锅盖，中火 1 分钟，小火 5 分钟，关火 5 分钟。",
+      "和上一步并行操作，制作蘸料：（提示：葱切成葱花、蒜切碎、倒入酱油、芝麻、香醋，搅拌之。）（提示：油烧热，淋入蘸料。）",
+      "虾出锅，用干净的盘子装好。 ![白灼虾](./白灼虾.webp)"
+    ]
+  },
+  {
+    "id": "2ba8f802-ac3f-5b3a-a579-1040c04958a7",
+    "title": "蒜蓉虾",
+    "description": "这道广东传统名菜以鲜香嫩滑著称，虾肉清甜弹牙，蒜香浓郁扑鼻。海虾富含优质蛋白和钙、硒等微量元素，搭配蒜蓉有助杀菌开胃。做法十分简单，处理虾、铺酱、蒸制、淋油几步即成，新手也能轻松驾驭，全程约需 15 分钟。",
+    "cover_image": null,
+    "category": "水产",
+    "cuisine": "家常菜",
+    "difficulty": "中等",
+    "prep_min": 5,
+    "cook_min": 10,
+    "total_min": 15,
+    "servings": 1,
+    "calories": 456,
+    "source_type": "builtin",
+    "source_url": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E8%92%9C%E8%93%89%E8%99%BE/%E8%92%9C%E8%93%89%E8%99%BE.md",
+    "source_author": "HowToCook contributors",
+    "license": "Unlicense",
+    "visibility": "public",
+    "status": "published",
+    "audit_status": "approved",
+    "is_official": true,
+    "is_featured": false,
+    "featured_weight": 1.0,
+    "season_tags": [],
+    "tags": [
+      "水产",
+      "快手菜"
+    ],
+    "ingredients": [
+      {
+        "name": "海虾",
+        "raw_name": "海虾",
+        "amount": 8.0,
+        "unit": "只",
+        "role": "main",
+        "sort_order": 0
+      },
+      {
+        "name": "蒜蓉酱",
+        "raw_name": "蒜蓉酱",
+        "amount": 50.0,
+        "unit": "g",
+        "role": "main",
+        "sort_order": 1
+      },
+      {
+        "name": "生抽",
+        "raw_name": "生抽",
+        "amount": 5.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 2
+      },
+      {
+        "name": "食用油",
+        "raw_name": "食用油",
+        "amount": 20.0,
+        "unit": "ml",
+        "role": "seasoning",
+        "sort_order": 3
+      }
+    ],
+    "steps": [
+      "用刀从虾头中间切开，切到距离虾尾 1 cm",
+      "将蒜蓉酱铺在虾身中间，放在盘子中",
+      "锅中倒入热水，将盘子放入锅中，大火蒸 3 分钟",
+      "烧热油，倒入虾盘中，倒入生抽 ![蒜蓉虾-预览图-1](./1.jpeg) ![蒜蓉虾-预览图-2](./2.jpeg)"
+    ]
+  }
+]

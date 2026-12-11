@@ -1,0 +1,39 @@
+# 云服务器部署：PostgreSQL + FastAPI。
+# 生产环境请修改数据库密码，并把 CORS_ORIGINS 收窄到自己的域名。
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: recipe
+      POSTGRES_USER: recipe
+      POSTGRES_PASSWORD: change-me-in-production
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U recipe -d recipe"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # 后端服务：首次启动会自动建表并导入 50 道菜。
+  api:
+    build:
+      context: ..
+      dockerfile: apps/api/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://recipe:change-me-in-production@postgres:5432/recipe
+      CORS_ORIGINS: "*"
+      AUTO_SEED: "true"
+      PLAZA_ENABLED: "true"
+      PLAZA_ADS_ENABLED: "false"
+      UGC_SUBMISSION_ENABLED: "false"
+    ports:
+      - "8000:8000"
+
+volumes:
+  pgdata:
