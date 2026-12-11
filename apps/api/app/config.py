@@ -17,7 +17,7 @@ DEFAULT_DB_PATH = API_DIR / "data" / "dev.db"
 class Settings(BaseSettings):
     """全局配置项：数据库、跨域、自动 seed 和功能开关。"""
 
-    app_name: str = "家里有啥 API"
+    app_name: str = "食橱有方 API"
     api_prefix: str = "/api/v1"
 
     database_url: str = f"sqlite:///{DEFAULT_DB_PATH.as_posix()}"

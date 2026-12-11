@@ -1,4 +1,4 @@
-# 家里有啥 · MVP
+# 食橱有方 · MVP
 
 家庭食材库存 + 菜单广场。微信小程序 / H5 共用一套 uni-app 代码，后端 FastAPI + PostgreSQL（本地默认 SQLite，方便先跑起来）。
 

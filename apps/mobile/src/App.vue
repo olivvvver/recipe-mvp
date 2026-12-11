@@ -3,7 +3,7 @@ import { onLaunch } from "@dcloudio/uni-app";
 
 // 应用启动时只打一条日志，具体数据由各页面按需加载。
 onLaunch(() => {
-  console.log("家里有啥 launched");
+  console.log("食橱有方 launched");
 });
 </script>
 

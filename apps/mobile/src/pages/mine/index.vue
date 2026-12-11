@@ -112,7 +112,7 @@ function goPlaza() {
     </view>
 
     <view class="about card">
-      <text class="about-title">关于「家里有啥」</text>
+      <text class="about-title">关于「食橱有方」</text>
       <text class="about-text">
         骨架版 0.1.0。菜单数据来自 HowToCook（Unlicense，公有领域）。
         库存、推荐、收藏接口已打通；入库表单、做菜扣库存、投稿审核将在后续版本补齐。

@@ -1,7 +1,7 @@
 [project]
 name = "recipe-mvp-api"
 version = "0.1.0"
-description = "家里有啥 MVP API"
+description = "食橱有方 MVP API"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115",

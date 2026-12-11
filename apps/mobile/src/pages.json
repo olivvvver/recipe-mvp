@@ -3,7 +3,7 @@
     {
       "path": "pages/index/index",
       "style": {
-        "navigationBarTitleText": "家里有啥"
+        "navigationBarTitleText": "食橱有方"
       }
     },
     {
@@ -47,7 +47,7 @@
   },
   "globalStyle": {
     "navigationBarTextStyle": "black",
-    "navigationBarTitleText": "家里有啥",
+    "navigationBarTitleText": "食橱有方",
     "navigationBarBackgroundColor": "#f6f3ee",
     "backgroundColor": "#f6f3ee"
   }
