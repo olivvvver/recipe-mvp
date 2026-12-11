@@ -19,6 +19,7 @@ from pathlib import Path
 from sqlalchemy import func
 from sqlalchemy.orm import Session
 
+from .config import settings
 from .db import SessionLocal, init_db
 from .models import (
     AppUser,
@@ -30,7 +31,9 @@ from .models import (
     Recipe,
     RecipeIngredient,
     RecipeStep,
+    UserIdentity,
 )
+from .security import hash_password
 
 ROOT = Path(__file__).resolve().parents[3]
 SEED_DIR = ROOT / "data" / "seed"
@@ -176,6 +179,27 @@ def ensure_demo_data(db: Session) -> None:
         user = AppUser(nickname="演示用户", email="demo@example.com")
         db.add(user)
         db.flush()
+
+    # 开发环境给演示账号一个可登录密码，方便 H5 联调；生产环境不设置。
+    if settings.environment == "dev":
+        if not user.password_hash:
+            user.password_hash = hash_password("demo123456")
+        identity = (
+            db.query(UserIdentity)
+            .filter(
+                UserIdentity.provider == "email",
+                UserIdentity.external_id == "demo@example.com",
+            )
+            .first()
+        )
+        if identity is None:
+            db.add(
+                UserIdentity(
+                    user_id=user.id,
+                    provider="email",
+                    external_id="demo@example.com",
+                )
+            )
 
     household = db.query(Household).filter(Household.owner_user_id == user.id).first()
     if household is None:

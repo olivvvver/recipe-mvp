@@ -22,3 +22,15 @@ def client():
     """创建 FastAPI 测试客户端，并在启动时自动建表/导入种子数据。"""
     with TestClient(app) as test_client:
         yield test_client
+
+
+@pytest.fixture(scope="session")
+def demo_auth(client):
+    """登录演示账号，返回 Authorization 头和登录响应。"""
+    response = client.post(
+        "/api/v1/auth/login",
+        json={"email": "demo@example.com", "password": "demo123456"},
+    )
+    assert response.status_code == 200, response.text
+    body = response.json()
+    return {"Authorization": f"Bearer {body['access_token']}"}, body

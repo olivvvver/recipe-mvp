@@ -78,7 +78,12 @@ async function toggleFavorite() {
     recipe.value.favorite_count = res.favorite_count;
     uni.showToast({ title: res.favorited ? "已收藏" : "已取消收藏", icon: "none" });
   } catch (e) {
-    uni.showToast({ title: e instanceof Error ? e.message : "操作失败", icon: "none" });
+    const message = e instanceof Error ? e.message : "操作失败";
+    if (message.includes("登录")) {
+      uni.navigateTo({ url: "/pages/auth/login/index" });
+      return;
+    }
+    uni.showToast({ title: message, icon: "none" });
   }
 }
 

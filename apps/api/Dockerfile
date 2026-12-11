@@ -10,7 +10,8 @@ ENV PYTHONUNBUFFERED=1 \
 # 只安装运行必需依赖，不装测试工具。
 COPY apps/api/pyproject.toml /app/pyproject.toml
 RUN pip install --no-cache-dir \
-    fastapi "uvicorn[standard]" sqlalchemy pydantic pydantic-settings "psycopg[binary]"
+    fastapi "uvicorn[standard]" sqlalchemy pydantic pydantic-settings \
+    "psycopg[binary]" "argon2-cffi" "PyJWT" "httpx"
 
 # 应用代码和种子数据。
 COPY apps/api/app /app/app

@@ -18,7 +18,10 @@
 - [x] 投稿/审核字段与开关已预留，`ugc_submission_enabled=false`
 - [x] 管理后台：概览、用户注册/登录时间、拉黑/恢复、功能开关、新增菜谱、审核菜谱
 - [x] 功能开关改为数据库存储（`app_setting`），后台修改立即生效
-- [ ] 微信登录 / H5 邮箱登录（当前是演示账号）
+- [x] 真实登录：微信小程序 `code2Session`、H5 邮箱注册/登录
+- [x] JWT access 30 分钟 + refresh 30 天，refresh 轮换、退出撤销、拉黑拦截
+- [x] 新用户自动创建家庭和预设位置；演示账号 `demo@example.com / demo123456`（仅 dev）
+- [ ] 微信真机联调：需要填 `WECHAT_APPID` / `WECHAT_SECRET`
 - [ ] 入库表单、做菜扣库存、购物清单、临期订阅消息、扫码
 - [ ] 用户投稿入口、广告 SDK
 
@@ -148,6 +151,15 @@ npm run dev:h5
 
 默认请求 `http://127.0.0.1:8000/api/v1`。如需修改，复制 `.env.example` 为 `.env`，改 `VITE_API_BASE`。
 
+H5 打开后可以用演示账号登录：
+
+```text
+邮箱：demo@example.com
+密码：demo123456
+```
+
+演示密码只在 `APP_ENV=dev` 时由 seed 写入；生产环境请改成 `APP_ENV=prod`，不要让演示账号带默认密码。
+
 ### 4. 微信小程序
 
 ```bash
@@ -165,6 +177,11 @@ npm run dev:mp-weixin
 
 | 方法 | 路径 | 说明 |
 |---|---|---|
+| POST | `/api/v1/auth/register` | 邮箱注册并返回 token |
+| POST | `/api/v1/auth/login` | 邮箱登录 |
+| POST | `/api/v1/auth/wechat/mp` | 微信小程序 code 登录 |
+| POST | `/api/v1/auth/refresh` | 刷新 token（轮换） |
+| POST | `/api/v1/auth/logout` | 撤销 refresh token |
 | GET | `/api/v1/health` | 健康检查 |
 | GET | `/api/v1/config` | 功能开关 + 菜谱数量 |
 | GET | `/api/v1/feed/recipes?limit=12&category=素菜&cursor=1` | 菜单广场加权随机 |
@@ -240,11 +257,17 @@ HOWTOCOOK_DIR=/path/to/HowToCook python scripts/fetch_howtocook.py
 | `UGC_SUBMISSION_ENABLED` | false | 用户投稿。**主体升级前保持 false** |
 | `AUTO_SEED` | true | 数据库为空时自动导入 seed |
 | `ADMIN_TOKEN` | dev-admin-token | 管理后台令牌；生产环境务必改成强随机字符串 |
+| `APP_ENV` | dev | `dev` 会给演示账号写 `demo123456`；生产设为 `prod` |
+| `JWT_SECRET` | dev-jwt-secret-change-me | access token 签名密钥，生产必须换成长随机串 |
+| `ACCESS_TOKEN_MINUTES` | 30 | access token 有效期 |
+| `REFRESH_TOKEN_DAYS` | 30 | refresh token 有效期 |
+| `WECHAT_APPID` / `WECHAT_SECRET` | 空 | 微信小程序登录配置；不填则微信登录返回 503 |
 
 ## 已知限制（骨架版）
 
-- 小程序/H5 没有真实登录，所有写操作使用演示账号/家庭；接口已按 `household_id` 预留隔离。
+- 微信小程序登录接口已完成，但需要填 `WECHAT_APPID` / `WECHAT_SECRET` 才能真机联调；未配置时返回 503。
 - 管理后台目前是单令牌认证，没有管理员账号体系和操作审计；正式运营前建议补上。
+- access token 撤销依赖短有效期；主动退出只撤销 refresh token。
 - 入库表单、做菜扣库存、购物清单、临期订阅消息、扫码、广告 SDK 尚未实现。
 - 推荐目前只判断“有没有”，未严格校验数量是否足够；单位换算后续补。
 - 食材标签由解析脚本自动生成，个别菜谱可能残留非食材词，后续在管理后台校正。

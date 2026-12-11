@@ -1,37 +1,49 @@
 """公共依赖与序列化工具。
 
-当前骨架版没有真实登录，统一使用演示用户/家庭；
-接入微信登录后，把 ``demo_user`` 替换成从 JWT 解析当前用户即可。
+``current_user`` / ``current_household`` 从 Authorization: Bearer <access_token>
+解析当前用户和家庭；所有用户数据接口都必须依赖它们。
 """
 
 from __future__ import annotations
 
 from datetime import date
 
-from fastapi import HTTPException
+from fastapi import Depends, Header, HTTPException
 from sqlalchemy.orm import Session
 
+from .auth_service import find_household
+from .db import get_db
 from .models import AppUser, Household, InventoryBatch, Recipe
+from .security import decode_access_token
 
 
-def demo_user(db: Session) -> AppUser:
-    """获取演示用户；未执行 seed 时返回 404，提示先跑种子脚本。"""
-    user = db.query(AppUser).filter(AppUser.email == "demo@example.com").first()
+def current_user(
+    db: Session = Depends(get_db),
+    authorization: str | None = Header(default=None),
+) -> AppUser:
+    """从 Bearer access token 解析当前用户；未登录/过期/被拉黑返回 401/403。"""
+    if not authorization or not authorization.lower().startswith("bearer "):
+        raise HTTPException(status_code=401, detail="请先登录")
+    token = authorization.split(" ", 1)[1].strip()
+    user_id = decode_access_token(token)
+    if not user_id:
+        raise HTTPException(status_code=401, detail="登录已过期，请重新登录")
+    user = db.get(AppUser, user_id)
     if user is None:
-        raise HTTPException(status_code=404, detail="Demo data not seeded. Run: python -m app.seed")
+        raise HTTPException(status_code=401, detail="用户不存在")
+    if user.status != "active":
+        raise HTTPException(status_code=403, detail="账号已被停用")
     return user
 
 
-def demo_household(db: Session) -> Household:
-    """获取演示用户的默认家庭；后续替换为当前登录用户的家庭。"""
-    user = demo_user(db)
-    household = None
-    if user.default_household_id:
-        household = db.get(Household, user.default_household_id)
+def current_household(
+    db: Session = Depends(get_db),
+    user: AppUser = Depends(current_user),
+) -> Household:
+    """获取当前用户的默认家庭；没有家庭时返回 404。"""
+    household = find_household(db, user)
     if household is None:
-        household = db.query(Household).filter(Household.owner_user_id == user.id).first()
-    if household is None:
-        raise HTTPException(status_code=404, detail="Demo household not found. Run: python -m app.seed")
+        raise HTTPException(status_code=404, detail="当前用户还没有家庭")
     return household
 
 

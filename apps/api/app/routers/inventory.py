@@ -1,7 +1,7 @@
 """库存与位置接口。
 
 库存按“批次”管理：同一食材可以有多批，分别放在不同位置、不同到期日。
-当前使用演示家庭；接入登录后改为当前用户所属家庭。
+所有接口都依赖当前登录用户和当前家庭。
 """
 
 from __future__ import annotations
@@ -12,8 +12,8 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 
 from ..db import get_db
-from ..deps import demo_household, inventory_item
-from ..models import ConsumptionLog, Ingredient, InventoryBatch, Location
+from ..deps import current_household, current_user, inventory_item
+from ..models import AppUser, ConsumptionLog, Household, Ingredient, InventoryBatch, Location
 from ..schemas import InventoryCreate, InventoryItemOut, InventoryUpdate, LocationOut
 
 router = APIRouter(tags=["inventory"])
@@ -30,9 +30,11 @@ def _get_location(db: Session, household_id: str, location_id: str | None) -> Lo
 
 
 @router.get("/locations", response_model=list[LocationOut])
-def list_locations(db: Session = Depends(get_db)) -> list[Location]:
+def list_locations(
+    household: Household = Depends(current_household),
+    db: Session = Depends(get_db),
+) -> list[Location]:
     """返回当前家庭的存放位置，按排序号展示。"""
-    household = demo_household(db)
     return (
         db.query(Location)
         .filter(Location.household_id == household.id)
@@ -48,10 +50,10 @@ def list_inventory(
     q: str | None = None,
     expiring_days: int | None = Query(default=None, ge=0, le=365),
     limit: int = Query(default=200, ge=1, le=500),
+    household: Household = Depends(current_household),
     db: Session = Depends(get_db),
 ) -> list[dict]:
     """库存列表：支持按位置、状态、食材名和临期天数筛选。"""
-    household = demo_household(db)
     query = db.query(InventoryBatch).filter(InventoryBatch.household_id == household.id)
     if status != "all":
         query = query.filter(InventoryBatch.status == status)
@@ -83,10 +85,10 @@ def list_inventory(
 def expiring(
     days: int = Query(default=7, ge=0, le=365),
     include_expired: bool = True,
+    household: Household = Depends(current_household),
     db: Session = Depends(get_db),
 ) -> list[dict]:
     """临期清单：默认返回 7 天内到期（含已过期）的在库批次。"""
-    household = demo_household(db)
     query = db.query(InventoryBatch).filter(
         InventoryBatch.household_id == household.id,
         InventoryBatch.status == "active",
@@ -100,9 +102,13 @@ def expiring(
 
 
 @router.post("/inventory/batches", response_model=InventoryItemOut, status_code=201)
-def create_batch(payload: InventoryCreate, db: Session = Depends(get_db)) -> dict:
+def create_batch(
+    payload: InventoryCreate,
+    household: Household = Depends(current_household),
+    user: AppUser = Depends(current_user),
+    db: Session = Depends(get_db),
+) -> dict:
     """新增库存批次：写入批次并记录一条 add 流水。"""
-    household = demo_household(db)
     ingredient = db.get(Ingredient, payload.ingredient_id)
     if ingredient is None:
         raise HTTPException(status_code=404, detail="Ingredient not found")
@@ -138,6 +144,7 @@ def create_batch(payload: InventoryCreate, db: Session = Depends(get_db)) -> dic
             delta_quantity=payload.quantity,
             unit=batch.unit,
             note=payload.note,
+            created_by=user.id,
         )
     )
     db.commit()
@@ -146,9 +153,14 @@ def create_batch(payload: InventoryCreate, db: Session = Depends(get_db)) -> dic
 
 
 @router.patch("/inventory/batches/{batch_id}", response_model=InventoryItemOut)
-def update_batch(batch_id: str, payload: InventoryUpdate, db: Session = Depends(get_db)) -> dict:
+def update_batch(
+    batch_id: str,
+    payload: InventoryUpdate,
+    household: Household = Depends(current_household),
+    user: AppUser = Depends(current_user),
+    db: Session = Depends(get_db),
+) -> dict:
     """修改批次：数量变化写 adjust 流水；数量归零自动标记为 finished。"""
-    household = demo_household(db)
     batch = (
         db.query(InventoryBatch)
         .filter(InventoryBatch.id == batch_id, InventoryBatch.household_id == household.id)
@@ -172,6 +184,7 @@ def update_batch(batch_id: str, payload: InventoryUpdate, db: Session = Depends(
                 delta_quantity=delta,
                 unit=payload.unit or batch.unit,
                 note=payload.note,
+                created_by=user.id,
             )
         )
     if payload.unit is not None:

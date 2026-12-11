@@ -135,10 +135,12 @@ async function toggleFavorite(recipe: RecipeCardType) {
     favorites.value = new Set(favorites.value);
     recipe.favorite_count = res.favorite_count;
   } catch (e) {
-    uni.showToast({
-      title: e instanceof Error ? e.message : "操作失败",
-      icon: "none",
-    });
+    const message = e instanceof Error ? e.message : "操作失败";
+    if (message.includes("登录")) {
+      uni.navigateTo({ url: "/pages/auth/login/index" });
+      return;
+    }
+    uni.showToast({ title: message, icon: "none" });
   }
 }
 </script>

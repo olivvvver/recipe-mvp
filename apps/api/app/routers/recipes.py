@@ -14,8 +14,8 @@ from sqlalchemy import or_
 from sqlalchemy.orm import Session
 
 from ..db import get_db
-from ..deps import demo_household, demo_user, recipe_card, recipe_detail
-from ..models import Ingredient, InventoryBatch, Recipe, RecipeFavorite
+from ..deps import current_household, current_user, recipe_card, recipe_detail
+from ..models import AppUser, Household, Ingredient, InventoryBatch, Recipe, RecipeFavorite
 from ..schemas import (
     FavoriteStatusOut,
     RecipeCardOut,
@@ -38,9 +38,11 @@ def _public_query(db: Session):
 
 
 @router.get("/favorites", response_model=list[RecipeCardOut])
-def list_favorites(db: Session = Depends(get_db)) -> list[dict]:
+def list_favorites(
+    user: AppUser = Depends(current_user),
+    db: Session = Depends(get_db),
+) -> list[dict]:
     """返回当前用户的收藏列表，按收藏时间倒序。"""
-    user = demo_user(db)
     rows = (
         db.query(Recipe)
         .join(RecipeFavorite, RecipeFavorite.recipe_id == Recipe.id)
@@ -54,6 +56,7 @@ def list_favorites(db: Session = Depends(get_db)) -> list[dict]:
 @router.get("/recommendations", response_model=list[RecommendationOut])
 def recommendations(
     limit: int = Query(default=10, ge=1, le=30),
+    household: Household = Depends(current_household),
     db: Session = Depends(get_db),
 ) -> list[dict]:
     """按当前家庭库存推荐菜谱。
@@ -61,7 +64,6 @@ def recommendations(
     先算主料覆盖率，再给临期食材加权，最后减去缺料惩罚；
     当前只判断“有没有”，数量是否足够留给后续版本。
     """
-    household = demo_household(db)
     batches = (
         db.query(InventoryBatch)
         .filter(InventoryBatch.household_id == household.id, InventoryBatch.status == "active")
@@ -253,12 +255,15 @@ def recipe_by_id(recipe_id: str, db: Session = Depends(get_db)) -> dict:
 
 
 @router.post("/{recipe_id}/favorite", response_model=FavoriteStatusOut)
-def favorite(recipe_id: str, db: Session = Depends(get_db)) -> FavoriteStatusOut:
+def favorite(
+    recipe_id: str,
+    user: AppUser = Depends(current_user),
+    db: Session = Depends(get_db),
+) -> FavoriteStatusOut:
     """收藏菜谱；重复收藏保持幂等。"""
     recipe = _public_query(db).filter(Recipe.id == recipe_id).first()
     if recipe is None:
         raise HTTPException(status_code=404, detail="Recipe not found")
-    user = demo_user(db)
     existing = (
         db.query(RecipeFavorite)
         .filter(RecipeFavorite.user_id == user.id, RecipeFavorite.recipe_id == recipe.id)
@@ -272,12 +277,15 @@ def favorite(recipe_id: str, db: Session = Depends(get_db)) -> FavoriteStatusOut
 
 
 @router.delete("/{recipe_id}/favorite", response_model=FavoriteStatusOut)
-def unfavorite(recipe_id: str, db: Session = Depends(get_db)) -> FavoriteStatusOut:
+def unfavorite(
+    recipe_id: str,
+    user: AppUser = Depends(current_user),
+    db: Session = Depends(get_db),
+) -> FavoriteStatusOut:
     """取消收藏；未收藏时也返回成功，方便前端重复点击。"""
     recipe = _public_query(db).filter(Recipe.id == recipe_id).first()
     if recipe is None:
         raise HTTPException(status_code=404, detail="Recipe not found")
-    user = demo_user(db)
     existing = (
         db.query(RecipeFavorite)
         .filter(RecipeFavorite.user_id == user.id, RecipeFavorite.recipe_id == recipe.id)

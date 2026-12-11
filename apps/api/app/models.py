@@ -67,6 +67,83 @@ class AppSetting(Base):
     )
 
 
+class UserIdentity(Base):
+    """登录身份表：一个用户可以有微信、邮箱、手机号等多个身份。
+
+    ``provider`` 例如 wechat_mp / email / phone；
+    ``external_id`` 对微信是 openid，对邮箱是邮箱地址。
+    """
+
+    __tablename__ = "user_identity"
+    __table_args__ = (
+        UniqueConstraint("provider", "external_id", name="uq_user_identity"),
+        {"comment": "登录身份表：微信/邮箱/手机号等登录方式"},
+    )
+
+    id: Mapped[str] = mapped_column(
+        String(36), primary_key=True, default=new_id, comment="身份 ID"
+    )
+    user_id: Mapped[str] = mapped_column(
+        String(36), ForeignKey("app_user.id"), index=True, comment="所属用户 ID"
+    )
+    provider: Mapped[str] = mapped_column(
+        String(32), comment="登录方式：wechat_mp/email/phone"
+    )
+    external_id: Mapped[str] = mapped_column(
+        String(255), comment="外部身份：微信 openid / 邮箱 / 手机号"
+    )
+    union_id: Mapped[str | None] = mapped_column(
+        String(64), comment="微信 unionid（绑定开放平台后才有）"
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utcnow, comment="绑定时间"
+    )
+    last_login_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), comment="该身份最近登录时间"
+    )
+
+
+class AuthSession(Base):
+    """登录会话表：保存 refresh token 哈希、过期时间和撤销状态。
+
+    只存哈希，不存明文 refresh token；支持 refresh 轮换和主动退出。
+    """
+
+    __tablename__ = "auth_session"
+    __table_args__ = (
+        UniqueConstraint("refresh_token_hash", name="uq_auth_session_refresh"),
+        {"comment": "登录会话表：refresh token 哈希与撤销"},
+    )
+
+    id: Mapped[str] = mapped_column(
+        String(36), primary_key=True, default=new_id, comment="会话 ID（jti）"
+    )
+    user_id: Mapped[str] = mapped_column(
+        String(36), ForeignKey("app_user.id"), index=True, comment="用户 ID"
+    )
+    refresh_token_hash: Mapped[str] = mapped_column(
+        String(64), index=True, comment="refresh token 的 SHA-256 哈希"
+    )
+    expires_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), index=True, comment="refresh token 过期时间"
+    )
+    revoked_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), comment="撤销时间；为空表示有效"
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utcnow, comment="创建时间"
+    )
+    last_used_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), comment="最近使用时间"
+    )
+    user_agent: Mapped[str | None] = mapped_column(
+        String(255), comment="登录设备/客户端标识"
+    )
+    ip: Mapped[str | None] = mapped_column(
+        String(64), comment="登录 IP"
+    )
+
+
 class AppUser(Base):
     """用户表：一个自然人在系统里的主账号。
 

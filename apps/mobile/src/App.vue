@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { onLaunch } from "@dcloudio/uni-app";
+import { ensureLogin } from "./api/auth";
 
-// 应用启动时只打一条日志，具体数据由各页面按需加载。
-onLaunch(() => {
+// 启动时恢复登录态；小程序会尝试静默 wx.login，H5 没有 token 时保持未登录。
+onLaunch(async () => {
+  await ensureLogin();
   console.log("食橱有方 launched");
 });
 </script>

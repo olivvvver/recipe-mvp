@@ -118,3 +118,24 @@ export interface FavoriteStatus {
   favorited: boolean;
   favorite_count: number;
 }
+
+/** 登录返回的家庭摘要。 */
+export interface AuthHousehold {
+  id: string;
+  name: string;
+  invite_code: string;
+}
+
+/** 登录/注册/刷新的返回结构。 */
+export interface AuthResponse {
+  access_token: string;
+  refresh_token: string;
+  token_type: string;
+  expires_in: number;
+  user: {
+    id: string;
+    nickname: string;
+    email: string | null;
+  };
+  household: AuthHousehold | null;
+}

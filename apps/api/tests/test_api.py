@@ -33,8 +33,9 @@ def test_plaza_feed(client: TestClient):
     assert all(item["title"] for item in body["items"])
 
 
-def test_recipe_detail_and_favorite(client: TestClient):
+def test_recipe_detail_and_favorite(client: TestClient, demo_auth):
     """详情应包含食材/步骤；收藏和取消收藏应幂等返回状态。"""
+    headers, _ = demo_auth
     feed = client.get("/api/v1/feed/recipes?limit=1").json()
     recipe_id = feed["items"][0]["id"]
 
@@ -44,11 +45,11 @@ def test_recipe_detail_and_favorite(client: TestClient):
     assert body["ingredients"]
     assert body["steps"]
 
-    fav = client.post(f"/api/v1/recipes/{recipe_id}/favorite")
+    fav = client.post(f"/api/v1/recipes/{recipe_id}/favorite", headers=headers)
     assert fav.status_code == 200
     assert fav.json()["favorited"] is True
 
-    unfav = client.delete(f"/api/v1/recipes/{recipe_id}/favorite")
+    unfav = client.delete(f"/api/v1/recipes/{recipe_id}/favorite", headers=headers)
     assert unfav.status_code == 200
     assert unfav.json()["favorited"] is False
 
@@ -75,19 +76,96 @@ def test_search_by_category_tag(client: TestClient):
     assert all(item["category"] == "主食" for item in body)
 
 
-def test_recommendations_and_inventory(client: TestClient):
+def test_recommendations_and_inventory(client: TestClient, demo_auth):
     """演示库存应能产生推荐，并且库存/临期接口可用。"""
-    recs = client.get("/api/v1/recipes/recommendations?limit=5")
+    headers, _ = demo_auth
+
+    recs = client.get("/api/v1/recipes/recommendations?limit=5", headers=headers)
     assert recs.status_code == 200
     assert isinstance(recs.json(), list)
 
-    inventory = client.get("/api/v1/inventory")
+    inventory = client.get("/api/v1/inventory", headers=headers)
     assert inventory.status_code == 200
     assert len(inventory.json()) >= 1
 
-    expiring = client.get("/api/v1/inventory/expiring?days=7")
+    expiring = client.get("/api/v1/inventory/expiring?days=7", headers=headers)
     assert expiring.status_code == 200
     assert isinstance(expiring.json(), list)
+
+
+def test_auth_login_refresh_and_logout(client: TestClient, demo_auth):
+    """登录后 /me 可用；刷新会轮换 refresh token，旧 token 失效。"""
+    headers, body = demo_auth
+    me = client.get("/api/v1/me", headers=headers)
+    assert me.status_code == 200
+    assert me.json()["email"] == "demo@example.com"
+
+    refreshed = client.post(
+        "/api/v1/auth/refresh",
+        json={"refresh_token": body["refresh_token"]},
+    )
+    assert refreshed.status_code == 200
+    new_body = refreshed.json()
+    assert new_body["refresh_token"] != body["refresh_token"]
+
+    reused = client.post(
+        "/api/v1/auth/refresh",
+        json={"refresh_token": body["refresh_token"]},
+    )
+    assert reused.status_code == 401
+
+    logout = client.post(
+        "/api/v1/auth/logout",
+        json={"refresh_token": new_body["refresh_token"]},
+    )
+    assert logout.status_code == 200
+
+
+def test_auth_register_new_user(client: TestClient):
+    """新邮箱注册后自动建家庭，并能访问 /me。"""
+    import uuid
+
+    email = f"user-{uuid.uuid4().hex[:8]}@example.com"
+    response = client.post(
+        "/api/v1/auth/register",
+        json={"email": email, "password": "test123456", "nickname": "测试用户"},
+    )
+    assert response.status_code == 200
+    body = response.json()
+    assert body["access_token"]
+    assert body["household"]["name"] == "我的家"
+
+    me = client.get(
+        "/api/v1/me",
+        headers={"Authorization": f"Bearer {body['access_token']}"},
+    )
+    assert me.status_code == 200
+    assert me.json()["email"] == email
+
+    inventory = client.get(
+        "/api/v1/inventory",
+        headers={"Authorization": f"Bearer {body['access_token']}"},
+    )
+    assert inventory.status_code == 200
+    assert inventory.json() == []
+
+
+def test_auth_wechat_mock(client: TestClient, monkeypatch):
+    """模拟微信 code2Session：第一次创建用户，第二次复用同一用户。"""
+    from app.routers import auth as auth_router
+
+    monkeypatch.setattr(
+        auth_router,
+        "exchange_wechat_code",
+        lambda code: {"openid": "openid-test-001", "unionid": "unionid-test-001"},
+    )
+    first = client.post("/api/v1/auth/wechat/mp", json={"code": "fake-code"})
+    assert first.status_code == 200
+    first_body = first.json()
+
+    second = client.post("/api/v1/auth/wechat/mp", json={"code": "fake-code-2"})
+    assert second.status_code == 200
+    assert second.json()["user"]["id"] == first_body["user"]["id"]
 
 
 def test_admin_requires_token(client: TestClient):

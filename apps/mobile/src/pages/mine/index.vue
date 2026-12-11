@@ -2,8 +2,11 @@
 import { ref } from "vue";
 import { onShow } from "@dcloudio/uni-app";
 import RecipeCard from "../../components/RecipeCard.vue";
+import { ensureLogin, getStoredUser, logout } from "../../api/auth";
 import { api } from "../../api/client";
 import type { AppConfig, Household, RecipeCard as RecipeCardType } from "../../api/types";
+
+const user = ref(getStoredUser());
 
 // 「我的」页数据：家庭信息、收藏列表、功能开关。
 const household = ref<Household | null>(null);
@@ -33,8 +36,21 @@ async function load() {
   }
 }
 
-// 每次进入都刷新，保证收藏和家庭信息是最新的。
-onShow(() => load());
+// 进入「我的」先确保登录；未登录跳登录页。
+onShow(async () => {
+  if (!(await ensureLogin())) {
+    uni.navigateTo({ url: "/pages/auth/login/index" });
+    return;
+  }
+  user.value = getStoredUser();
+  load();
+});
+
+/** 退出登录并回到首页。 */
+async function doLogout() {
+  await logout();
+  uni.switchTab({ url: "/pages/index/index" });
+}
 
 /** 复制家庭邀请码到剪贴板。 */
 function copyInvite() {
@@ -62,10 +78,10 @@ function goPlaza() {
       <view class="avatar">🍳</view>
       <view class="profile-main">
         <view class="profile-name-row">
-          <text class="profile-name">演示用户</text>
-          <text class="demo-badge">演示账号</text>
+          <text class="profile-name">{{ user?.nickname || "用户" }}</text>
+          <text class="demo-badge">已登录</text>
         </view>
-        <text class="profile-sub">{{ household?.name || "我的家" }} · {{ household?.member_count || 1 }} 位成员</text>
+        <text class="profile-sub">{{ user?.email || "微信账号" }} · {{ household?.name || "我的家" }} · {{ household?.member_count || 1 }} 位成员</text>
       </view>
     </view>
 
@@ -115,9 +131,11 @@ function goPlaza() {
       <text class="about-title">关于「食橱有方」</text>
       <text class="about-text">
         骨架版 0.1.0。菜单数据来自 HowToCook（Unlicense，公有领域）。
-        库存、推荐、收藏接口已打通；入库表单、做菜扣库存、投稿审核将在后续版本补齐。
+        库存、推荐、收藏、登录接口已打通；入库表单、做菜扣库存、投稿审核将在后续版本补齐。
       </text>
     </view>
+
+    <view class="btn-ghost logout-btn" @tap="doLogout">退出登录</view>
   </view>
 </template>
 
@@ -254,5 +272,9 @@ function goPlaza() {
 .retry {
   margin: 24rpx auto 0;
   width: 250rpx;
+}
+
+.logout-btn {
+  margin-top: 22rpx;
 }
 </style>

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { onShow } from "@dcloudio/uni-app";
+import { ensureLogin } from "../../api/auth";
 import { api } from "../../api/client";
 import type {
   AppConfig,
@@ -44,8 +45,14 @@ async function load() {
   }
 }
 
-// 每次回到首页都刷新，保证从库存页返回后数据是最新的。
-onShow(() => load());
+// 每次回到首页都刷新；未登录时交给错误卡片引导登录。
+onShow(async () => {
+  if (!(await ensureLogin())) {
+    error.value = "请先登录后查看库存推荐";
+    return;
+  }
+  load();
+});
 
 /** 打开菜谱详情。 */
 function openRecipe(id: string) {
@@ -60,6 +67,11 @@ function goPlaza() {
 /** 切换到库存 Tab。 */
 function goInventory() {
   uni.switchTab({ url: "/pages/inventory/index" });
+}
+
+/** 去登录页；登录成功后返回首页会自动刷新。 */
+function goLogin() {
+  uni.navigateTo({ url: "/pages/auth/login/index" });
 }
 </script>
 
@@ -92,7 +104,8 @@ function goInventory() {
 
     <view v-if="error" class="empty card">
       <text>{{ error }}</text>
-      <view class="btn-ghost retry" @tap="load">重新加载</view>
+      <view v-if="error.includes('登录')" class="btn-primary retry" @tap="goLogin">登录 / 注册</view>
+      <view v-else class="btn-ghost retry" @tap="load">重新加载</view>
     </view>
 
     <template v-else>

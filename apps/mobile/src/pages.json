@@ -7,6 +7,12 @@
       }
     },
     {
+      "path": "pages/auth/login/index",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
       "path": "pages/plaza/index",
       "style": {
         "navigationBarTitleText": "菜单广场",

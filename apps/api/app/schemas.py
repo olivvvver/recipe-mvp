@@ -177,6 +177,58 @@ class UserOut(ORMModel):
     email: str | None = None
 
 
+class RegisterIn(BaseModel):
+    """邮箱注册入参。"""
+
+    email: str = Field(min_length=3, max_length=255)
+    password: str = Field(min_length=8, max_length=128)
+    nickname: str | None = Field(default=None, max_length=64)
+
+
+class LoginIn(BaseModel):
+    """邮箱登录入参。"""
+
+    email: str = Field(min_length=3, max_length=255)
+    password: str = Field(min_length=1, max_length=128)
+
+
+class RefreshIn(BaseModel):
+    """刷新 token 入参。"""
+
+    refresh_token: str = Field(min_length=10)
+
+
+class LogoutIn(BaseModel):
+    """退出登录入参。"""
+
+    refresh_token: str = Field(min_length=10)
+
+
+class WechatLoginIn(BaseModel):
+    """微信小程序登录入参：wx.login 拿到的临时 code。"""
+
+    code: str = Field(min_length=1, max_length=256)
+
+
+class AuthHouseholdOut(BaseModel):
+    """登录返回的家庭摘要。"""
+
+    id: str
+    name: str
+    invite_code: str
+
+
+class AuthResponse(BaseModel):
+    """登录/注册/刷新成功后的 token 与用户信息。"""
+
+    access_token: str
+    refresh_token: str
+    token_type: str = "bearer"
+    expires_in: int
+    user: UserOut
+    household: AuthHouseholdOut | None = None
+
+
 class ConfigOut(BaseModel):
     """客户端配置出参：功能开关和菜谱数量。"""
 

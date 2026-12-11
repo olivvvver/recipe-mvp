@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { onPullDownRefresh, onShow } from "@dcloudio/uni-app";
+import { ensureLogin } from "../../api/auth";
 import { api } from "../../api/client";
 import type { InventoryItem, Location } from "../../api/types";
 import { daysClass, daysText } from "../../utils/presentation";
@@ -62,8 +63,14 @@ async function load() {
   }
 }
 
-// 每次进入/下拉都刷新，保证入库后数据及时更新。
-onShow(() => load());
+// 进入库存页先确保登录；未登录跳登录页，登录后返回会自动刷新。
+onShow(async () => {
+  if (!(await ensureLogin())) {
+    uni.navigateTo({ url: "/pages/auth/login/index" });
+    return;
+  }
+  load();
+});
 onPullDownRefresh(() => load());
 
 /** 新增食材：骨架版先提示，后续接入库表单。 */

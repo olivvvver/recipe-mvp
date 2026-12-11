@@ -1,13 +1,16 @@
 /**
  * uni-app 请求封装。
  *
- * 统一处理：
- * - API 基础地址（VITE_API_BASE）；
- * - JSON 请求头、超时；
- * - 2xx 成功返回、非 2xx 抛出可读错误；
- * - 查询参数拼接。
+ * 自动附加 access token；遇到 401 时尝试 refresh 一次，
+ * refresh 失败则清空登录态并抛出“请先登录”。
  */
 
+import {
+  clearTokens,
+  getAccessToken,
+  refreshAccessToken,
+} from "./auth";
+import { apiErrorMessage } from "./error";
 import type {
   AppConfig,
   FavoriteStatus,
@@ -26,35 +29,53 @@ const API_BASE =
 
 type Method = "GET" | "POST" | "PATCH" | "DELETE";
 
-/**
- * 发起一次请求。
- * @param path 以 / 开头的接口路径
- * @param method HTTP 方法
- * @param data POST/PATCH 的 JSON body
- */
-function request<T>(
+/** 发一次原始请求，不处理 401。 */
+function rawRequest<T>(
   path: string,
-  method: Method = "GET",
+  method: Method,
   data?: Record<string, unknown>,
-): Promise<T> {
+): Promise<{ statusCode: number; data: T }> {
   return new Promise((resolve, reject) => {
+    const token = getAccessToken();
+    const header: Record<string, string> = { "Content-Type": "application/json" };
+    if (token) header.Authorization = `Bearer ${token}`;
     uni.request({
       url: `${API_BASE}${path}`,
       method,
       data,
       timeout: 15000,
-      header: { "Content-Type": "application/json" },
+      header,
       success: (res) => {
-        if (res.statusCode >= 200 && res.statusCode < 300) {
-          resolve(res.data as T);
-        } else {
-          const detail = (res.data as { detail?: string })?.detail;
-          reject(new Error(detail || `请求失败（${res.statusCode}）`));
-        }
+        resolve({ statusCode: res.statusCode, data: res.data as T });
       },
       fail: (err) => reject(new Error(err.errMsg || "网络异常，请检查后端是否启动")),
     });
   });
+}
+
+/**
+ * 发起一次业务请求。
+ * 401 时先刷新 token 再重试一次；仍失败则清空登录态。
+ */
+async function request<T>(
+  path: string,
+  method: Method = "GET",
+  data?: Record<string, unknown>,
+): Promise<T> {
+  let res = await rawRequest<T>(path, method, data);
+  if (res.statusCode === 401 && !path.startsWith("/auth/")) {
+    const refreshed = await refreshAccessToken();
+    if (refreshed) {
+      res = await rawRequest<T>(path, method, data);
+    } else {
+      clearTokens();
+      throw new Error("请先登录");
+    }
+  }
+  if (res.statusCode >= 200 && res.statusCode < 300) {
+    return res.data;
+  }
+  throw new Error(apiErrorMessage(res.data, res.statusCode));
 }
 
 /** 把对象拼成查询字符串，自动跳过空值。 */
@@ -65,10 +86,7 @@ function query(params: Record<string, string | number | undefined>): string {
   return pairs.length ? `?${pairs.join("&")}` : "";
 }
 
-/**
- * 业务接口集合。
- * 页面只调用这里的方法，不直接写 URL。
- */
+/** 业务接口集合；页面只调用这里的方法。 */
 export const api = {
   /** 广场菜单：加权随机 + 分页。 */
   feed(params: { limit?: number; cursor?: string | null; category?: string; q?: string }) {
@@ -94,9 +112,7 @@ export const api = {
 
   /** 标签/食材搜索：多个词按 AND 匹配。 */
   searchRecipes(q: string, limit = 20) {
-    return request<RecipeCard[]>(
-      `/recipes/search${query({ q, limit })}`,
-    );
+    return request<RecipeCard[]>(`/recipes/search${query({ q, limit })}`);
   },
 
   /** 按库存推荐。 */
