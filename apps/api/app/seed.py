@@ -26,6 +26,8 @@ from .models import (
     Household,
     HouseholdMember,
     Ingredient,
+    IngredientPackage,
+    IngredientShelfLife,
     InventoryBatch,
     Location,
     Recipe,
@@ -172,6 +174,63 @@ def seed_recipes(db: Session) -> tuple[int, int]:
     return added_recipes, added_ingredients
 
 
+def seed_templates(db: Session) -> tuple[int, int]:
+    """导入常见食材的保质期模板和数量/包装模板，幂等。"""
+    data = _load("templates.json")
+    by_name = {i.name: i for i in db.query(Ingredient).all()}
+    shelf_rows = {
+        (row.ingredient_id, row.storage_type, row.opened_state)
+        for row in db.query(IngredientShelfLife).all()
+    }
+    package_rows = {
+        (row.ingredient_id, row.label)
+        for row in db.query(IngredientPackage).all()
+    }
+    added_shelf = 0
+    added_package = 0
+
+    for item in data.get("shelf_life", []):
+        ingredient = by_name.get(item["ingredient"])
+        if ingredient is None:
+            continue
+        key = (ingredient.id, item["storage_type"], item.get("opened_state", "unopened"))
+        if key in shelf_rows:
+            continue
+        db.add(
+            IngredientShelfLife(
+                ingredient_id=ingredient.id,
+                storage_type=item["storage_type"],
+                opened_state=item.get("opened_state", "unopened"),
+                days=int(item["days"]),
+            )
+        )
+        shelf_rows.add(key)
+        added_shelf += 1
+
+    for item in data.get("packages", []):
+        ingredient = by_name.get(item["ingredient"])
+        if ingredient is None:
+            continue
+        key = (ingredient.id, item["label"])
+        if key in package_rows:
+            continue
+        db.add(
+            IngredientPackage(
+                ingredient_id=ingredient.id,
+                label=item["label"],
+                quantity=float(item["quantity"]),
+                unit=item["unit"],
+                is_default=bool(item.get("is_default")),
+                sort_order=added_package + 1,
+            )
+        )
+        package_rows.add(key)
+        added_package += 1
+
+    db.flush()
+    return added_shelf, added_package
+
+
 def ensure_demo_data(db: Session) -> None:
     """确保演示用户、家庭、位置和库存存在；已存在时不重复创建。"""
     user = db.query(AppUser).filter(AppUser.email == "demo@example.com").first()
@@ -281,21 +340,27 @@ def ensure_demo_data(db: Session) -> None:
 
 
 def seed_database(db: Session) -> None:
-    """执行完整种子流程：菜谱 + 演示家庭/库存。"""
+    """执行完整种子流程：菜谱 + 模板 + 演示家庭/库存。"""
     added_recipes, added_ingredients = seed_recipes(db)
+    added_shelf, added_package = seed_templates(db)
     ensure_demo_data(db)
     db.commit()
-    print(f"Seeded {added_recipes} recipes and {added_ingredients} ingredients.")
+    print(
+        f"Seeded {added_recipes} recipes, {added_ingredients} ingredients, "
+        f"{added_shelf} shelf-life templates, {added_package} package templates."
+    )
 
 
 def seed_if_empty() -> None:
-    """应用启动时调用：数据库没有菜谱才导入，避免每次启动重复写入。"""
+    """应用启动时调用：数据库没有菜谱才导入；模板每次启动补齐缺失项。"""
     with SessionLocal() as db:
         count = db.query(func.count(Recipe.id)).scalar() or 0
         if count == 0:
             seed_database(db)
         else:
+            seed_templates(db)
             ensure_demo_data(db)
+            db.commit()
 
 
 def main() -> None:

@@ -21,8 +21,9 @@
 - [x] 真实登录：微信小程序 `code2Session`、H5 邮箱注册/登录
 - [x] JWT access 30 分钟 + refresh 30 天，refresh 轮换、退出撤销、拉黑拦截
 - [x] 新用户自动创建家庭和预设位置；演示账号 `demo@example.com / demo123456`（仅 dev）
+- [x] 库存写入闭环：食材搜索、私有食材、保质期/数量模板、新增/编辑/开封/用完/报废、位置管理
 - [ ] 微信真机联调：需要填 `WECHAT_APPID` / `WECHAT_SECRET`
-- [ ] 入库表单、做菜扣库存、购物清单、临期订阅消息、扫码
+- [ ] 做菜扣库存、购物清单、临期订阅消息、扫码
 - [ ] 用户投稿入口、广告 SDK
 
 ## 开发约定
@@ -192,9 +193,17 @@ npm run dev:mp-weixin
 | POST/DELETE | `/api/v1/recipes/{id}/favorite` | 收藏/取消 |
 | GET | `/api/v1/inventory` | 库存列表 |
 | GET | `/api/v1/inventory/expiring?days=7` | 临期列表 |
-| POST | `/api/v1/inventory/batches` | 新增批次（接口已通，表单待做） |
-| PATCH | `/api/v1/inventory/batches/{id}` | 调整数量/位置/到期日 |
-| GET | `/api/v1/locations` | 位置列表 |
+| GET | `/api/v1/inventory/batches/{id}` | 批次详情 |
+| POST | `/api/v1/inventory/batches` | 新增批次 |
+| PATCH | `/api/v1/inventory/batches/{id}` | 修改数量/位置/到期日/备注 |
+| POST | `/api/v1/inventory/batches/{id}/open` | 开封并重算到期日 |
+| POST | `/api/v1/inventory/batches/{id}/finish` | 用完 |
+| POST | `/api/v1/inventory/batches/{id}/discard` | 报废 |
+| GET | `/api/v1/ingredients?q=牛奶` | 食材搜索（公共 + 家庭私有） |
+| GET | `/api/v1/ingredients/{id}/templates` | 保质期/数量模板 |
+| POST | `/api/v1/ingredients/private` | 创建家庭私有食材 |
+| GET/POST | `/api/v1/locations` | 位置列表/新增 |
+| PATCH/DELETE | `/api/v1/locations/{id}` | 修改/删除位置 |
 | GET | `/api/v1/households/current` | 当前家庭 |
 | GET | `/api/v1/me` | 当前用户（演示账号） |
 
@@ -238,6 +247,12 @@ X-Admin-Token: <ADMIN_TOKEN>
 - 旧项目里的 CookLikeHOC 数据未声明许可，本 MVP 没有使用，商用前需单独取得授权。
 - 菜谱图片暂未使用，前端用分类渐变色 + emoji 占位，避免图片版权问题。
 
+已有 P0-1 的 PostgreSQL 库升级到 P0-2（补模板表、调整食材唯一索引、导入模板）：
+
+```bash
+apps/api/.venv/Scripts/python.exe scripts/migrate_p0_2.py
+```
+
 重新生成 seed：
 
 ```bash
@@ -268,7 +283,7 @@ HOWTOCOOK_DIR=/path/to/HowToCook python scripts/fetch_howtocook.py
 - 微信小程序登录接口已完成，但需要填 `WECHAT_APPID` / `WECHAT_SECRET` 才能真机联调；未配置时返回 503。
 - 管理后台目前是单令牌认证，没有管理员账号体系和操作审计；正式运营前建议补上。
 - access token 撤销依赖短有效期；主动退出只撤销 refresh token。
-- 入库表单、做菜扣库存、购物清单、临期订阅消息、扫码、广告 SDK 尚未实现。
+- 做菜扣库存、购物清单、临期订阅消息、扫码、广告 SDK 尚未实现。
 - 推荐目前只判断“有没有”，未严格校验数量是否足够；单位换算后续补。
 - 食材标签由解析脚本自动生成，个别菜谱可能残留非食材词，后续在管理后台校正。
 - 搜索目前是内存打分，适合 50–2000 道菜；规模再大再上 PostgreSQL 全文/向量检索。
@@ -278,6 +293,6 @@ HOWTOCOOK_DIR=/path/to/HowToCook python scripts/fetch_howtocook.py
 
 1. 在云服务器把 PostgreSQL 跑起来，把 `DATABASE_URL` 切过去，确认 seed 正常。
 2. 补微信登录 + H5 邮箱登录，替换演示账号。
-3. 补入库表单（食材搜索 → 模板 → 位置 → 日期），跑通完整库存闭环。
-4. 补做菜扣库存和购物清单。
+3. 做 P0-3：做菜扣库存、缺料进购物清单、买回一键入库。
+4. 做 P0-4：临期订阅消息提醒。
 5. 主体升级后再打开 `UGC_SUBMISSION_ENABLED`，接审核后台。

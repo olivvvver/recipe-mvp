@@ -73,9 +73,19 @@ onShow(async () => {
 });
 onPullDownRefresh(() => load());
 
-/** 新增食材：骨架版先提示，后续接入库表单。 */
+/** 去新增批次页面。 */
 function addFood() {
-  uni.showToast({ title: "骨架版暂未开放入库表单", icon: "none" });
+  uni.navigateTo({ url: "/pages/inventory/batch/index" });
+}
+
+/** 打开批次编辑页。 */
+function openBatch(id: string) {
+  uni.navigateTo({ url: `/pages/inventory/batch/index?id=${id}` });
+}
+
+/** 去位置管理页。 */
+function goLocations() {
+  uni.navigateTo({ url: "/pages/locations/index" });
 }
 </script>
 
@@ -130,6 +140,11 @@ function addFood() {
       </view>
     </scroll-view>
 
+    <view class="location-manage" @tap="goLocations">
+      <text>管理位置</text>
+      <text class="link">位置管理 ›</text>
+    </view>
+
     <view v-if="error" class="empty card">
       <text>{{ error }}</text>
       <view class="btn-ghost retry" @tap="load">重新加载</view>
@@ -150,7 +165,7 @@ function addFood() {
         <text class="group-count">{{ group.list.length }} 样</text>
       </view>
       <view class="list card">
-        <view v-for="item in group.list" :key="item.id" class="row">
+        <view v-for="item in group.list" :key="item.id" class="row" @tap="openBatch(item.id)">
           <view class="row-main">
             <text class="row-name">{{ item.ingredient_name }}</text>
             <text class="row-meta">{{ item.quantity }}{{ item.unit || "" }} · {{ item.category }}</text>
@@ -254,6 +269,20 @@ function addFood() {
   background: #24211e;
   border-color: #24211e;
   color: #fff;
+}
+
+.location-manage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rpx 6rpx 0;
+  font-size: 23rpx;
+  color: #6f6659;
+}
+
+.link {
+  color: #e36a35;
+  font-size: 23rpx;
 }
 
 .group {

@@ -71,6 +71,40 @@ export interface Recommendation extends RecipeCard {
   expiring_ingredients: string[];
 }
 
+/** 食材字典条目。 */
+export interface Ingredient {
+  id: string;
+  name: string;
+  category: string;
+  aliases: string[];
+  default_unit: string | null;
+  is_staple: boolean;
+  is_public: boolean;
+}
+
+/** 保质期模板。 */
+export interface ShelfLifeTemplate {
+  storage_type: string;
+  opened_state: string;
+  days: number;
+}
+
+/** 数量/包装模板。 */
+export interface PackageTemplate {
+  label: string;
+  quantity: number;
+  unit: string;
+  is_default: boolean;
+  sort_order: number;
+}
+
+/** 食材模板集合。 */
+export interface IngredientTemplates {
+  ingredient: Ingredient;
+  shelf_life: ShelfLifeTemplate[];
+  packages: PackageTemplate[];
+}
+
 /** 库存批次：已展开食材名、位置名和剩余天数。 */
 export interface InventoryItem {
   id: string;
@@ -85,6 +119,12 @@ export interface InventoryItem {
   days_left: number | null;
   status: string;
   note: string | null;
+  production_date?: string | null;
+  purchase_date?: string | null;
+  shelf_life_days?: number | null;
+  opened_at?: string | null;
+  after_opening_days?: number | null;
+  expiry_source?: string | null;
 }
 
 /** 存放位置。 */
@@ -93,6 +133,7 @@ export interface Location {
   name: string;
   type: string;
   sort_order: number;
+  is_system: boolean;
 }
 
 /** 家庭信息。 */

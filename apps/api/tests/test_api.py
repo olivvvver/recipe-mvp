@@ -168,6 +168,183 @@ def test_auth_wechat_mock(client: TestClient, monkeypatch):
     assert second.json()["user"]["id"] == first_body["user"]["id"]
 
 
+def test_ingredient_search_and_templates(client: TestClient, demo_auth):
+    """食材搜索支持别名；模板接口返回保质期和包装模板。"""
+    headers, _ = demo_auth
+    res = client.get("/api/v1/ingredients", params={"q": "西红柿"}, headers=headers)
+    assert res.status_code == 200
+    rows = res.json()
+    assert any(item["name"] == "番茄" for item in rows)
+    tomato = next(item for item in rows if item["name"] == "番茄")
+
+    templates = client.get(
+        f"/api/v1/ingredients/{tomato['id']}/templates", headers=headers
+    )
+    assert templates.status_code == 200
+    body = templates.json()
+    assert any(item["storage_type"] == "fridge" for item in body["shelf_life"])
+    assert any(item["label"] == "1 个" for item in body["packages"])
+
+
+def test_private_ingredient_rules(client: TestClient, demo_auth):
+    """私有食材：公共重名返回公共；同家庭私有重名 409。"""
+    headers, _ = demo_auth
+    created = client.post(
+        "/api/v1/ingredients/private",
+        headers=headers,
+        json={"name": "测试私有食材", "category": "蔬菜", "default_unit": "个"},
+    )
+    assert created.status_code == 201
+    assert created.json()["is_public"] is False
+
+    duplicated = client.post(
+        "/api/v1/ingredients/private",
+        headers=headers,
+        json={"name": "测试私有食材", "category": "蔬菜"},
+    )
+    assert duplicated.status_code == 409
+
+    public_match = client.post(
+        "/api/v1/ingredients/private",
+        headers=headers,
+        json={"name": "番茄", "category": "蔬菜"},
+    )
+    assert public_match.status_code == 201
+    assert public_match.json()["is_public"] is True
+
+
+def test_batch_lifecycle_and_isolation(client: TestClient, demo_auth):
+    """创建批次、开封重算到期日、用完/报废、家庭隔离。"""
+    from datetime import date, timedelta
+
+    headers, _ = demo_auth
+    milk = next(
+        item for item in client.get(
+            "/api/v1/ingredients", params={"q": "牛奶"}, headers=headers
+        ).json()
+        if item["name"] == "牛奶"
+    )
+    locations = client.get("/api/v1/locations", headers=headers).json()
+    fridge = next(loc for loc in locations if loc["type"] == "fridge")
+
+    today = date.today()
+    created = client.post(
+        "/api/v1/inventory/batches",
+        headers=headers,
+        json={
+            "ingredient_id": milk["id"],
+            "location_id": fridge["id"],
+            "quantity": 1,
+            "unit": "盒",
+            "purchase_date": today.isoformat(),
+            "shelf_life_days": 7,
+        },
+    )
+    assert created.status_code == 201
+    batch = created.json()
+    assert batch["expiry_source"] == "purchase"
+    assert batch["expiry_date"] == (today + timedelta(days=7)).isoformat()
+
+    opened = client.post(
+        f"/api/v1/inventory/batches/{batch['id']}/open",
+        headers=headers,
+        json={"opened_at": today.isoformat()},
+    )
+    assert opened.status_code == 200
+    opened_body = opened.json()
+    assert opened_body["after_opening_days"] == 2
+    assert opened_body["expiry_date"] == (today + timedelta(days=2)).isoformat()
+    assert opened_body["expiry_source"] == "opened"
+
+    finished = client.post(
+        f"/api/v1/inventory/batches/{batch['id']}/finish", headers=headers
+    )
+    assert finished.status_code == 200
+    assert finished.json()["status"] == "finished"
+    assert finished.json()["quantity"] == 0
+
+    # 报废另一个批次
+    egg = next(
+        item for item in client.get(
+            "/api/v1/ingredients", params={"q": "鸡蛋"}, headers=headers
+        ).json()
+        if item["name"] == "鸡蛋"
+    )
+    second = client.post(
+        "/api/v1/inventory/batches",
+        headers=headers,
+        json={"ingredient_id": egg["id"], "location_id": fridge["id"], "quantity": 2, "unit": "个"},
+    ).json()
+    discarded = client.post(
+        f"/api/v1/inventory/batches/{second['id']}/discard", headers=headers
+    )
+    assert discarded.status_code == 200
+    assert discarded.json()["status"] == "discarded"
+
+    # 另一个家庭不能读取这个批次
+    import uuid
+
+    other_email = f"other-{uuid.uuid4().hex[:8]}@example.com"
+    other = client.post(
+        "/api/v1/auth/register",
+        json={"email": other_email, "password": "test123456"},
+    ).json()
+    other_headers = {"Authorization": f"Bearer {other['access_token']}"}
+    hidden = client.get(
+        f"/api/v1/inventory/batches/{batch['id']}", headers=other_headers
+    )
+    assert hidden.status_code == 404
+
+
+def test_location_crud_and_delete_rule(client: TestClient, demo_auth):
+    """位置可新增/改名/排序；有在库批次时不能删除，结束后可删。"""
+    headers, _ = demo_auth
+    created = client.post(
+        "/api/v1/locations",
+        headers=headers,
+        json={"name": "测试储物柜", "type": "pantry", "sort_order": 500},
+    )
+    assert created.status_code == 201
+    loc = created.json()
+
+    renamed = client.patch(
+        f"/api/v1/locations/{loc['id']}",
+        headers=headers,
+        json={"name": "测试储物柜2", "sort_order": 501},
+    )
+    assert renamed.status_code == 200
+    assert renamed.json()["name"] == "测试储物柜2"
+
+    # 系统位置不可改
+    locations = client.get("/api/v1/locations", headers=headers).json()
+    system = next(item for item in locations if item["name"] == "未指定")
+    assert client.patch(
+        f"/api/v1/locations/{system['id']}",
+        headers=headers,
+        json={"name": "改不了"},
+    ).status_code == 400
+
+    tomato = client.get(
+        "/api/v1/ingredients", params={"q": "番茄"}, headers=headers
+    ).json()[0]
+    batch = client.post(
+        "/api/v1/inventory/batches",
+        headers=headers,
+        json={
+            "ingredient_id": tomato["id"],
+            "location_id": loc["id"],
+            "quantity": 1,
+            "unit": "个",
+        },
+    ).json()
+    blocked = client.delete(f"/api/v1/locations/{loc['id']}", headers=headers)
+    assert blocked.status_code == 409
+
+    client.post(f"/api/v1/inventory/batches/{batch['id']}/finish", headers=headers)
+    deleted = client.delete(f"/api/v1/locations/{loc['id']}", headers=headers)
+    assert deleted.status_code == 200
+
+
 def test_admin_requires_token(client: TestClient):
     """管理接口没有令牌时必须拒绝。"""
     assert client.get("/api/v1/admin/stats").status_code == 401

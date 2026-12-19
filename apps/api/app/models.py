@@ -25,6 +25,7 @@ from sqlalchemy import (
     String,
     Text,
     UniqueConstraint,
+    text,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -284,13 +285,31 @@ class Ingredient(Base):
     """
 
     __tablename__ = "ingredient"
-    __table_args__ = {"comment": "食材字典表：标准食材与别名"}
+    __table_args__ = (
+        # 公共食材名称全局唯一；家庭私有食材在同一家庭内唯一。
+        Index(
+            "uq_ingredient_public_name",
+            "name",
+            unique=True,
+            sqlite_where=text("is_public = 1"),
+            postgresql_where=text("is_public"),
+        ),
+        Index(
+            "uq_ingredient_private_name",
+            "household_id",
+            "name",
+            unique=True,
+            sqlite_where=text("is_public = 0"),
+            postgresql_where=text("NOT is_public"),
+        ),
+        {"comment": "食材字典表：标准食材与别名"},
+    )
 
     id: Mapped[str] = mapped_column(
         String(36), primary_key=True, default=new_id, comment="食材 ID"
     )
     name: Mapped[str] = mapped_column(
-        String(64), unique=True, index=True, comment="标准食材名，如番茄"
+        String(64), index=True, comment="标准食材名，如番茄"
     )
     category: Mapped[str] = mapped_column(
         String(16), default="其他", comment="食材分类：蔬菜/肉禽/水产/蛋奶/主食/调料等"
@@ -316,6 +335,59 @@ class Ingredient(Base):
     status: Mapped[str] = mapped_column(
         String(16), default="active", comment="状态：active/disabled"
     )
+
+
+class IngredientShelfLife(Base):
+    """食材保质期模板表：按食材、存放类型、是否开封给默认天数。"""
+
+    __tablename__ = "ingredient_shelf_life"
+    __table_args__ = (
+        UniqueConstraint(
+            "ingredient_id", "storage_type", "opened_state", name="uq_ingredient_shelf_life"
+        ),
+        {"comment": "食材保质期模板表"},
+    )
+
+    id: Mapped[str] = mapped_column(
+        String(36), primary_key=True, default=new_id, comment="模板 ID"
+    )
+    ingredient_id: Mapped[str] = mapped_column(
+        String(36), ForeignKey("ingredient.id"), index=True, comment="食材 ID"
+    )
+    storage_type: Mapped[str] = mapped_column(
+        String(16), comment="存放类型：fridge/freezer/pantry/seasoning/other"
+    )
+    opened_state: Mapped[str] = mapped_column(
+        String(16), default="unopened", comment="状态：unopened 未开封/opened 已开封"
+    )
+    days: Mapped[int] = mapped_column(Integer, comment="默认保质期天数")
+    note: Mapped[str | None] = mapped_column(String(255), comment="备注")
+
+
+class IngredientPackage(Base):
+    """食材数量模板表：常见包装或份量，如 1 盒鸡蛋=10 个、1 袋米=5kg。"""
+
+    __tablename__ = "ingredient_package"
+    __table_args__ = (
+        UniqueConstraint("ingredient_id", "label", name="uq_ingredient_package"),
+        {"comment": "食材数量/包装模板表"},
+    )
+
+    id: Mapped[str] = mapped_column(
+        String(36), primary_key=True, default=new_id, comment="模板 ID"
+    )
+    ingredient_id: Mapped[str] = mapped_column(
+        String(36), ForeignKey("ingredient.id"), index=True, comment="食材 ID"
+    )
+    label: Mapped[str] = mapped_column(
+        String(64), comment="模板名称，如 1 盒、1 袋"
+    )
+    quantity: Mapped[float] = mapped_column(Float, comment="数量")
+    unit: Mapped[str] = mapped_column(String(16), comment="单位")
+    is_default: Mapped[bool] = mapped_column(
+        Boolean, default=False, comment="是否默认模板"
+    )
+    sort_order: Mapped[int] = mapped_column(Integer, default=100, comment="排序号")
 
 
 class Recipe(Base):

@@ -27,6 +27,41 @@ class IngredientOut(ORMModel):
     aliases: list[str] = Field(default_factory=list)
     default_unit: str | None = None
     is_staple: bool = False
+    is_public: bool = True
+
+
+class IngredientPrivateCreate(BaseModel):
+    """创建家庭私有食材入参。"""
+
+    name: str = Field(min_length=1, max_length=64)
+    category: str = "其他"
+    default_unit: str | None = None
+
+
+class ShelfLifeTemplateOut(BaseModel):
+    """保质期模板行。"""
+
+    storage_type: str
+    opened_state: str
+    days: int
+
+
+class PackageTemplateOut(BaseModel):
+    """数量/包装模板行。"""
+
+    label: str
+    quantity: float
+    unit: str
+    is_default: bool = False
+    sort_order: int = 100
+
+
+class IngredientTemplatesOut(BaseModel):
+    """食材模板出参：保质期模板 + 数量模板。"""
+
+    ingredient: IngredientOut
+    shelf_life: list[ShelfLifeTemplateOut] = Field(default_factory=list)
+    packages: list[PackageTemplateOut] = Field(default_factory=list)
 
 
 class RecipeIngredientOut(BaseModel):
@@ -123,6 +158,12 @@ class InventoryItemOut(BaseModel):
     days_left: int | None = None
     status: str
     note: str | None = None
+    production_date: date | None = None
+    purchase_date: date | None = None
+    shelf_life_days: int | None = None
+    opened_at: datetime | None = None
+    after_opening_days: int | None = None
+    expiry_source: str | None = None
 
 
 class InventoryCreate(BaseModel):
@@ -157,6 +198,30 @@ class LocationOut(ORMModel):
     name: str
     type: str
     sort_order: int
+    is_system: bool = False
+
+
+class LocationCreate(BaseModel):
+    """新增位置入参。"""
+
+    name: str = Field(min_length=1, max_length=32)
+    type: str = "other"
+    sort_order: int | None = None
+
+
+class LocationUpdate(BaseModel):
+    """修改位置入参；为空表示不修改。"""
+
+    name: str | None = Field(default=None, min_length=1, max_length=32)
+    type: str | None = None
+    sort_order: int | None = None
+
+
+class BatchOpenIn(BaseModel):
+    """开封入参：开封日期和开封后可保存天数均可选。"""
+
+    opened_at: date | None = None
+    after_opening_days: int | None = Field(default=None, ge=0, le=3650)
 
 
 class HouseholdOut(BaseModel):

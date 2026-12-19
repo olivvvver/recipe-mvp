@@ -20,7 +20,7 @@ from .config import settings
 from .db import SessionLocal, get_db, init_db
 from .flags import ensure_default_settings, get_flags
 from .models import Recipe
-from .routers import admin, auth, feed, households, inventory, recipes
+from .routers import admin, auth, feed, households, ingredients, inventory, recipes
 from .schemas import ConfigOut, HealthOut
 from .seed import seed_if_empty
 
@@ -57,6 +57,7 @@ router = APIRouter(prefix=settings.api_prefix)
 router.include_router(auth.router)
 router.include_router(feed.router)
 router.include_router(recipes.router)
+router.include_router(ingredients.router)
 router.include_router(inventory.router)
 router.include_router(households.router)
 router.include_router(admin.router)

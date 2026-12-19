@@ -16,6 +16,8 @@ import type {
   FavoriteStatus,
   FeedResponse,
   Household,
+  Ingredient,
+  IngredientTemplates,
   InventoryItem,
   Location,
   RecipeCard,
@@ -148,6 +150,66 @@ export const api = {
   /** 位置列表。 */
   locations() {
     return request<Location[]>("/locations");
+  },
+
+  /** 新增位置。 */
+  createLocation(data: { name: string; type: string; sort_order?: number }) {
+    return request<Location>("/locations", "POST", data);
+  },
+
+  /** 修改位置。 */
+  updateLocation(id: string, data: { name?: string; type?: string; sort_order?: number }) {
+    return request<Location>(`/locations/${id}`, "PATCH", data);
+  },
+
+  /** 删除位置。 */
+  deleteLocation(id: string) {
+    return request<{ ok: boolean }>(`/locations/${id}`, "DELETE");
+  },
+
+  /** 搜索食材（公共 + 当前家庭私有）。 */
+  ingredients(q = "", limit = 20) {
+    return request<Ingredient[]>(`/ingredients${query({ q: q || undefined, limit })}`);
+  },
+
+  /** 获取食材的保质期/数量模板。 */
+  ingredientTemplates(id: string) {
+    return request<IngredientTemplates>(`/ingredients/${id}/templates`);
+  },
+
+  /** 创建家庭私有食材；公共重名会直接返回公共食材。 */
+  createPrivateIngredient(data: { name: string; category?: string; default_unit?: string | null }) {
+    return request<Ingredient>("/ingredients/private", "POST", data);
+  },
+
+  /** 新增库存批次。 */
+  createBatch(data: Record<string, unknown>) {
+    return request<InventoryItem>("/inventory/batches", "POST", data);
+  },
+
+  /** 获取单个批次详情。 */
+  batch(id: string) {
+    return request<InventoryItem>(`/inventory/batches/${id}`);
+  },
+
+  /** 修改批次：数量/位置/到期日/备注。 */
+  updateBatch(id: string, data: Record<string, unknown>) {
+    return request<InventoryItem>(`/inventory/batches/${id}`, "PATCH", data);
+  },
+
+  /** 开封批次。 */
+  openBatch(id: string, data: { opened_at?: string; after_opening_days?: number }) {
+    return request<InventoryItem>(`/inventory/batches/${id}/open`, "POST", data);
+  },
+
+  /** 用完批次。 */
+  finishBatch(id: string) {
+    return request<InventoryItem>(`/inventory/batches/${id}/finish`, "POST");
+  },
+
+  /** 报废批次。 */
+  discardBatch(id: string) {
+    return request<InventoryItem>(`/inventory/batches/${id}/discard`, "POST");
   },
 
   /** 当前家庭。 */

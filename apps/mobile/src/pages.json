@@ -27,6 +27,18 @@
       }
     },
     {
+      "path": "pages/inventory/batch/index",
+      "style": {
+        "navigationBarTitleText": "食材批次"
+      }
+    },
+    {
+      "path": "pages/locations/index",
+      "style": {
+        "navigationBarTitleText": "位置管理"
+      }
+    },
+    {
       "path": "pages/mine/index",
       "style": {
         "navigationBarTitleText": "我的"

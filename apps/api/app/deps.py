@@ -124,4 +124,10 @@ def inventory_item(batch: InventoryBatch) -> dict:
         "days_left": days_left,
         "status": batch.status,
         "note": batch.note,
+        "production_date": batch.production_date,
+        "purchase_date": batch.purchase_date,
+        "shelf_life_days": batch.shelf_life_days,
+        "opened_at": batch.opened_at,
+        "after_opening_days": batch.after_opening_days,
+        "expiry_source": batch.expiry_source,
     }
